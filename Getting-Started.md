@@ -4,7 +4,7 @@ This guide will walk you through the basics of using the app, from adding server
 
 SSH Pilot allows you to easily manage multiple SSH connections.
 
-- **Adding Servers**: To add a new server, simply click the **Add** button. This will allow you to configure the connection details for the server you wish to add.
+- **Adding Servers**: To add a new server, simply click the **Add** button or press **Ctrl+N**. This will allow you to configure the connection details for the server you wish to add.
   
 - **Connecting to a Server**: You can quickly connect to any server in your list by **double-clicking** on the server entry. This will open a new terminal tab for that server.
 
