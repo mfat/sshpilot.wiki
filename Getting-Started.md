@@ -32,9 +32,5 @@ One of the handy features of sshPilot is the ability to easily **shift focus** b
 
 - **While in the Terminal**: If you're currently working in the terminal and want to switch focus to the connection list, simply press **Ctrl + L**. This will automatically focus the connection list, allowing you to use the **arrow keys** (Up/Down) to quickly navigate through the server list and select a new server.
 
-### **Summary of Key Shortcuts**
-- **Ctrl + F4**: Close the current terminal tab and disconnect.
-- **Ctrl + Alt + Enter**: Open a new connection to the selected server.
-- **Ctrl + Enter**: Open a new connection to the selected server (while holding Ctrl).
-- **Ctrl + L**: Shift focus from the terminal widget to the connection list.
+See the [Keyboard Navigation](Keyboard-Navigation) section for more details. 
 
