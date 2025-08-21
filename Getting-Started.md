@@ -28,7 +28,7 @@ If you need to open a **new connection** to a server that is already connected:
 
 ### **4. Focus Shifting Between the Terminal and Connection List**
 
-One of the great features of SSH Pilot is the ability to easily **shift focus** between the terminal widget and the connection list.
+One of the handy features of sshPilot is the ability to easily **shift focus** between the terminal widget and the connection list.
 
 - **While in the Terminal**: If you're currently working in the terminal and want to switch focus to the connection list, simply press **Ctrl + L**. This will automatically focus the connection list, allowing you to use the **arrow keys** (Up/Down) to quickly navigate through the server list and select a new server.
 
