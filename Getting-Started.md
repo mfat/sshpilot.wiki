@@ -18,7 +18,7 @@ You can disconnect from or close any connection in two ways:
 
 ### **3. Opening a New Connection to an Already Connected Server**
 
-If you need to open a **new connection** to a server that is already connected, SSH Pilot makes it easy!
+If you need to open a **new connection** to a server that is already connected:
 
 - **Right-click** on the server entry and choose **"Open New Connection"** from the context menu.
   
