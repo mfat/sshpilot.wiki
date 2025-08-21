@@ -1,5 +1,3 @@
-# **Getting Started with SSH Pilot**
-
 This guide will walk you through the basics of using the app, from adding servers to navigating between the connection list and terminal. Let's get started!
 
 ### **1. Setting Up SSH Connections**
