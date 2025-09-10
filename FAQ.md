@@ -1,19 +1,23 @@
-### 1.Why?
-Because why not? It's great to be able to see and manage all your servers in a nice graphical interface. No need to remember those aliases anymore!
+### 1) Why use a GUI for SSH?
 
-### 2.What exactly does this app do?
-This is both an SSH connection manager (it can modify your ssh-config) and a terminal app. You can use it as a simple, local terminal too.
+Because it’s great to see and manage all your servers in one clean interface. No more memorizing aliases or long commands—click, connect, done.
 
-### 3.I don't want a third-party app to touch my SSH configuration file!
-sshPilot has an optional Isolated Mode. If activated, the app won't load of modify your ~/.ssh/config and will store it's own ssh-config file in its .config directory.
+### 2) What exactly does this app do?
 
-### 4.Does it store passwords/passphrases in plain text?
-No. sshPilot stores your passwords/passphrases in the operating system's keychain, and retrieves/inserts them securely using [sshpass](https://sourceforge.net/projects/sshpass/) and [askpass](https://man.openbsd.org/ssh-askpass.1).
+sshPilot is both an SSH connection manager (it can read/write your ssh_config) and an SSH terminal. You can also use it as a simple local terminal.
 
-### 5.Can I organize servers in groups?
-Yes. Right click on a server and select Add to Group
+### 3) I don’t want a third-party app touching my SSH config!
 
-### 6.Does this support X/Y/Z feature?
-sshPilot must support all standard SSH features as it parses ~/.ssh/config and crafts the SSh command. It uses the system's SSh executable (no python modules like paramiko) so it work exactly like running ssh host in your terminal. 
+Turn on Isolated Mode. When enabled, sshPilot won’t read or modify ~/.ssh/config. It maintains its own SSH config under your app config directory (e.g. ~/.config/sshpilot/) and leaves your system config alone.
 
+### 4) Does it store passwords or passphrases in plain text?
 
+No. sshPilot uses your operating system’s keychain (e.g. macOS Keychain, GNOME Keyring). At runtime it securely supplies credentials to OpenSSH (via askpass/sshpass when needed). Nothing is saved in plain text.
+
+### 5) Can I organize servers into groups?
+
+Yes. Right-click a server and choose Add to Group.
+
+### 6) Does it support feature X/Y/Z?
+
+If OpenSSH supports it, sshPilot likely does. It parses your ~/.ssh/config and executes the system ssh (not a Python SSH library), so it behaves like running ssh <host> in your terminal. Common options—Host patterns, IdentityFile, ProxyJump, and local/remote/dynamic port forwarding—are supported.
