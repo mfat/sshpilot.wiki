@@ -6,4 +6,4 @@ This guide helps you get the most out of sshPilot, your handy ssh connection man
 
 
 
-<img width="1167" height="744" alt="start-page" src="https://github.com/user-attachments/assets/1f0e5970-2b17-4429-9820-97bc68526333" />
+<img alt="start-page" src="https://github.com/user-attachments/assets/1f0e5970-2b17-4429-9820-97bc68526333" />
