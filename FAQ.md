@@ -26,3 +26,7 @@ If OpenSSH supports it, sshPilot likely does. It parses your ~/.ssh/config and e
 
 If you want to import your existing ssh/config file, just copy its contents, open sshPilot's main menu, select SSH Config Editor and paste your configuration. It will be automatically picked up by the application.
 
+### 8) Default shortcuts interfere with an app I use in terminal
+
+You can go to Help>Shortcut Editor and modify/disable the problematic shortcut. 
+
