@@ -13,4 +13,4 @@ Your ssh configuration file, app settings and generated keys will be stored in:
 If you want to import your existing ssh/config file, just copy its contents, open sshPilot's main menu, select SSH Config Editor and paste your configuration. It will be automatically picked up by the application. 
 
 Note on ssh keys: In Flatpak mode, newly generated keys are stored in `~/.var/app/io.github.mfat.sshpilot/config/sshpilot/`, but you also have read-only access to your keys in ~/.ssh/config. 
-To use them, edit any connection and select use specific key. Then You can press browse and select any key from ~/.ssh/. 
+To use them, edit any connection and select "Use Specific Key". Then You can press browse and select any key from ~/.ssh/. 
