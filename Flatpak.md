@@ -1,7 +1,7 @@
 For the best and most complete experience, we recommend installing SSH Pilot via DEB or RPM, or Arch packages in linux or the macOS .app bundle.
 
 
-A [Flatpak](https://flathub.org/en/apps/io.github.mfat.sshpilot) is also available from Flathub and includes most features, please but note that it does not have access to your system’s SSH config file or the ability to launch sessions in an external terminal.
+A [Flatpak](https://flathub.org/en/apps/io.github.mfat.sshpilot) is also available from Flathub and includes most features. Please note that when run in Flatpak mode, the app does not have access to your system’s SSH config file or the ability to launch sessions in an external terminal.
 
 The Flatpak runs in Isolated Mode by default and disables the Default Mode. 
 
