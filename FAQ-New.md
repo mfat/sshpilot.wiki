@@ -1,10 +1,10 @@
 ## General
 
 **What is SSH Pilot?**  
-SSH Pilot is a modern, lightweight SSH connection manager for Linux and macOS that includes an integrated terminal and productivity features such as tabbed sessions, SFTP file management, connection grouping, broadcast commands, port forwarding, SCP transfers, keypair workflows, login hooks, privacy controls, theming, and SSH config integration.
+SSH Pilot is a modern, lightweight SSH connection manager for Linux and macOS that includes an integrated terminal and productivity features such as tabbed sessions, SFTP file management, connection grouping, broadcast commands, port forwarding, SCP transfers, keypair workflows, privacy controls, theming, and SSH config integration.
 
 **Which operating systems and packages are supported?**  
-Pre-built packages are available for Debian/Ubuntu (DEB), Fedora/RHEL/CentOS (RPM), Flatpak, Arch Linux via AUR, and macOS (aarch64) in addition to running from source on Linux with recent GNOME components.
+Pre-built packages are available for Debian/Ubuntu (DEB), Fedora/RHEL/CentOS (RPM), Flatpak, Arch Linux via AUR, and macOS (aarch64).
 
 ## Installation & Startup
 
@@ -15,7 +15,7 @@ flatpak install flathub io.github.mfat.sshpilot
 ```
 
 **How do I install packages on Debian/Ubuntu or Fedora-based systems?**  
-Use the appropriate package manager to install GTK4, libadwaita, VTE, libsecret, Paramiko, Cryptography, and askpass dependencies (`apt` for Debian/Ubuntu or `dnf` for Fedora/RHEL/CentOS) before running SSH Pilot.
+Download the DEB or RPM package from the Releases section.
 
 **How do I run SSH Pilot from source?**  
 Install the Python modules from `requirements.txt`, ensure modern GNOME libraries are available, then launch:  
@@ -27,7 +27,7 @@ Append `--verbose` for detailed logging when needed.
 ## Working with Connections
 
 **How do I open or search for connections from the keyboard?**  
-Use `Ctrl/Cmd+N` to create a connection, `Ctrl/Cmd+F` to search, `Ctrl/Cmd+L` to focus the list, and `Enter` to open or focus the highlighted connection. `Ctrl/Cmd+Alt+N` forces a new tab for the selected entry and `Ctrl/Cmd+Alt+C` opens Quick Connect.
+Use `Ctrl/Cmd+N` to create a connection, `Ctrl/Cmd+F` to search, `Ctrl/Cmd+L` to focus the list, and `Enter` to open or focus the highlighted connection. `Ctrl/Cmd+Alt+N` or mouse middle-click forces a new tab for the selected entry and `Ctrl/Cmd+Alt+C` opens Quick Connect.
 
 **How do I manage tabs purely with the keyboard?**  
 Switch tabs with `Alt+Left/Right`, close the current tab with `Ctrl/Cmd+F4`, and open the overview via `Ctrl/Cmd+Shift+Tab`. Use `F9` or `Ctrl/Cmd+B` to toggle the sidebar when focusing on tab content.
@@ -42,17 +42,17 @@ You can open local terminal tabs, broadcast commands, and use standard copy/past
 
 **How do I work with remote files?**  
 SSH Pilot includes an SFTP file manager with shortcuts for focusing path entries, refreshing directories, copying, cutting, pasting, moving, and deleting selections entirely from the keyboard.
+If you use Linux, SSH Pilot opens remote servers in linux file managers (Nautilus, Dolphin, etc.) using GIO/GVFS. 
 
 ## Key Management & Authentication
 
 **How do I generate a new SSH key from the app?**  
-The key manager uses `ssh-keygen` to create `ed25519` or `rsa` keys, validates file names, ensures existing keys are not overwritten, applies passphrases if provided, and fixes permissions after generation.
-
+The key manager uses `ssh-keygen` to create `ed25519` or `rsa` keys, validates file names, ensures existing keys are not overwritten, applies passphrases if provided, and fixes permissions after generation. 
 **Will existing keys show up in the key picker?**  
 Yes. Keys with matching `.pub` files in your SSH directory are discovered and listed so they can be reused without regeneration.
 
 **How do I copy a key to a remote server?**  
-Use the SSH Copy ID workflow, accessible via the `Ctrl/Cmd+Shift+K` shortcut, which can either reuse a discovered key or generate a new one before installing it on the target host.
+Just select a server and press the key icon on the bottom toolbar or select a server and press `Ctrl/Cmd+Shift+K` shortcut, which can either reuse a discovered key or generate a new one before installing it on the target host.
 
 ## Security & Privacy
 
@@ -73,4 +73,5 @@ Yes. SSH Pilot offers a privacy toggle for hiding hostnames, light and dark them
 ## Troubleshooting & Support
 
 **Where can I ask questions or follow updates?**  
-Join the official Telegram channel for announcements and community support.
+Use the Issues or Discussions sections on the Github page to report bugs and make feature requests.
+You can also join the official Telegram channel for announcements and community support.
