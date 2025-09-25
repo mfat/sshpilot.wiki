@@ -1,5 +1,3 @@
-# SSH Pilot - Keyboard Shortcuts
-
 SSH Pilot is designed for efficient keyboard navigation. This guide covers all available keyboard shortcuts for seamless workflow management.
 
 To view/customize available shortcuts, use the Shortcuts tab in Preferences.
