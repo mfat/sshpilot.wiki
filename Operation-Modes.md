@@ -1,3 +1,6 @@
-sshPilot supports two operation modes. 
-In Default mode, it loads and saves your system’s standard SSH configuration file, so any changes you make are available to other SSH tools. 
-In isolated mode, SSH Pilot keeps its own separate configuration file, leaving your system’s SSH setup untouched — this is the mode used by default when running the Flatpak version.
+sshPilot supports two operation modes:
+In **Default mode**, the app loads and saves your system’s standard SSH configuration file (~/.ssh/config) so any changes you make are available to other SSH tools. 
+
+In **Isolated Mode**, SSH Pilot keeps its own separate configuration file, leaving your system’s SSH setup untouched. 
+
+For details on using the Isolated Mode in Flatpak, see [Flatpak wiki page](https://github.com/mfat/sshpilot/wiki/Flatpak). 
