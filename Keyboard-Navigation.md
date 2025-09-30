@@ -1,7 +1,10 @@
 SSH Pilot is designed for efficient keyboard navigation. This guide covers all available keyboard shortcuts for seamless workflow management.
 
+> [!TIP]
 To view/customize available shortcuts, use the Shortcuts tab in Preferences.
 
+> [!TIP]
+To disable shortcuts completely, use the Passthrough mode from preferences. The shortcut passthrough mode (keyboard shortcuts master switch) disables all shortcuts and passes all key events directly to the terminal. This should fix the issue with text expanders like Espanso.
 
 ## Platform Notes
 
