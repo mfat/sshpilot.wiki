@@ -1,5 +1,6 @@
-## How to diagnose key passphrase problems in flatpak:
+## How to diagnose key passphrase problems 
 
+SSH Pilot should securely retrieve private key passphrases from keyring if you have entered one in connection editor. If it fails, you can use the following instructions to diagnose the issue:
 
 ### If you are running the flatpak:
 ```
