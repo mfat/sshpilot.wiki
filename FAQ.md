@@ -10,7 +10,8 @@ SSH Pilot is a modern, lightweight SSH connection manager for Linux and macOS th
 Turn on **Isolated Mode**. When this mode is enabled, SSH Pilot won’t read or modify `~/.ssh/config`. It maintains its own SSH config under your app config directory (e.g. `~/.config/sshpilot/`) and leaves your system config alone.
 
 **Which operating systems and packages are supported?**  
-Pre-built packages are available for Debian/Ubuntu (DEB), Fedora/RHEL/CentOS (RPM), Flatpak, Arch Linux via AUR, and macOS (aarch64).
+Pre-built packages are available for Debian/Ubuntu (DEB), Fedora/RHEL/CentOS/OpenSUSE (RPM), Flatpak, Arch Linux via AUR, and macOS (aarch64).
+Windows is not yet supported.
 
 ---
 
