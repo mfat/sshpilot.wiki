@@ -78,6 +78,12 @@ Yes. Keys with matching `.pub` files in your SSH directory are discovered and li
 **How do I copy a key to a remote server?**  
 Select a server and press the key icon on the bottom toolbar, or use the `Ctrl/Cmd+Shift+K` shortcut. This can reuse a discovered key or generate a new one before installing it on the target host.
 
+**I'm still being prompted for passphrase even though it's saved!
+If you have disabled ssh-agent in your ssh configuration, you should disable BatchMode if you don't want to be prompted for passphrase every time.
+
+**My private key isn't being used for authentication!
+Your key doesn't use a standard name. In such cases you should select that specific key in connection editor, rather than using the "Automatic" option
+
 ---
 
 ## Security & Privacy
