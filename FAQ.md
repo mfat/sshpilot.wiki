@@ -7,7 +7,7 @@ Because it’s great to see and manage all your servers from one clean, unified 
 SSH Pilot is a modern, lightweight SSH connection manager for Linux and macOS that includes an integrated terminal and productivity features such as tabbed sessions, SFTP file management, connection grouping, broadcast commands, port forwarding, SCP transfers, keypair workflows, privacy controls, theming, and SSH config integration.
 
 **I don’t want a third-party app touching my SSH config!**  
-Turn on **Isolated Mode**. When enabled, SSH Pilot won’t read or modify `~/.ssh/config`. It maintains its own SSH config under your app config directory (e.g. `~/.config/sshpilot/`) and leaves your system config alone.
+Turn on **Isolated Mode**. When this mode is enabled, SSH Pilot won’t read or modify `~/.ssh/config`. It maintains its own SSH config under your app config directory (e.g. `~/.config/sshpilot/`) and leaves your system config alone.
 
 **Which operating systems and packages are supported?**  
 Pre-built packages are available for Debian/Ubuntu (DEB), Fedora/RHEL/CentOS (RPM), Flatpak, Arch Linux via AUR, and macOS (aarch64).
