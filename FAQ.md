@@ -24,7 +24,7 @@ flatpak install flathub io.github.mfat.sshpilot
 ```
 
 **How do I install packages on Debian/Ubuntu or Fedora-based systems?**  
-Download the DEB or RPM package from the Releases section.
+Download the DEB or RPM package from the Releases section, or add the repositories for updating the app with your package manager.
 
 **How do I run SSH Pilot from source?**  
 Install the Python modules from `requirements.txt`, ensure modern GNOME libraries are available, then launch:  
