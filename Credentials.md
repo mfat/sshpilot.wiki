@@ -31,6 +31,8 @@ Open **Settings > Security** to choose where SSH Pilot stores credentials.
 | **pass** | Unix traditionalists | Uses the standard Unix `pass` password store with GPG |
 | **SSH Agent Only** | Minimalists | No persistent storage. Keys stay in the SSH agent only. |
 
+> **Bitwarden / Vaultwarden users**: See the dedicated [Bitwarden & Vaultwarden](Bitwarden) page for detailed setup, the rbw backend, backup storage, and performance notes.
+
 ### Automatic Mode (Default)
 
 In **Automatic** mode, SSH Pilot probes for available backends and picks the best one. On most Linux desktops, this will be libsecret (GNOME Keyring).

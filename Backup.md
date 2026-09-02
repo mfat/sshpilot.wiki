@@ -42,7 +42,9 @@ SSH Pilot lets you back up your settings, connections, snippets, and credentials
 
 ## Cloud Sync with Bitwarden / Vaultwarden
 
-If you use SSH Pilot on multiple machines, you can keep settings in sync using Bitwarden or Vaultwarden.
+If you use SSH Pilot on multiple machines, you can keep settings in sync using Bitwarden or Vaultwarden. Backups are stored as secure notes in your vault -- separate from your credential entries.
+
+> For detailed setup, the rbw backend, and performance notes, see [Bitwarden & Vaultwarden](Bitwarden).
 
 ### Step 1 -- Set up Bitwarden
 

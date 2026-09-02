@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Keyboard Quick Reference](Keyboard-Quick-Reference)
 - [Omni-search](Omni-search)
+- [Bitwarden & Vaultwarden](Bitwarden)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Main Window](Main-Window)
