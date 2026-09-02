@@ -9,11 +9,28 @@
 
 ---
 
-## Why SSH Pilot?
+## Why SSH Pilot? I can use SSH from the commandline!
 
-Most graphical SSH clients ship their own outdated SSH implementations, meaning they break when you try to use advanced features like `ProxyJump`, hardware security keys (FIDO2/YubiKey), or complex `~/.ssh/config` rules.
+SSH Pilot is designed to work with your existing SSH workflow, not replace it. It uses your ssh_config file as the authoritative source of truth, ensuring full compatibility with standard SSH tools. Changes made directly to ssh_config automatically appear in SSH Pilot, while edits made in SSH Pilot are seamlessly synchronized back to the file.
 
-**SSH Pilot is different.** It wraps your system's native OpenSSH client in a modern GTK4 interface. If you can do it in the terminal, you can do it in SSH Pilot -- but with the added benefits of point-and-click file management, saved passwords, and visual tab organization.
+
+Here is a practical example: 
+
+Imagine you manage several servers and already have them defined in your ~/.ssh/config file:
+
+```
+Host web-prod
+    HostName 203.0.113.10
+    User admin
+
+Host db-prod
+    HostName 203.0.113.20
+    User postgres
+```
+
+SSH Pilot automatically discovers these entries and displays them in its interface. If you later add a new host using your favorite text editor, it immediately appears in SSH Pilot. Likewise, if you change the username or hostname from within SSH Pilot, the corresponding entry in ~/.ssh/config is updated automatically.
+
+This means you can continue using familiar commands such as ssh web-prod, while benefiting from SSH Pilot's graphical management, organization, and productivity features. There is no separate database to maintain and no need to keep multiple configurations in sync—your existing SSH configuration remains the single source of truth.
 
 ---
 
