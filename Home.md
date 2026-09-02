@@ -30,7 +30,7 @@ Host db-prod
 
 SSH Pilot automatically discovers these entries and displays them in its interface. If you later add a new host using your favorite text editor, it immediately appears in SSH Pilot. Likewise, if you change the username or hostname from within SSH Pilot, the corresponding entry in ~/.ssh/config is updated automatically.
 
-This means you can continue using familiar commands such as ssh web-prod, while benefiting from SSH Pilot's graphical management, organization, and productivity features. There is no separate database to maintain and no need to keep multiple configurations in sync—your existing SSH configuration remains the single source of truth.
+This means you can seamlessly switch between SSH Pilot and the commandline, while benefiting from SSH Pilot's graphical management, organization, and productivity features. There is no separate database to maintain and no need to keep multiple configurations in sync—your existing SSH configuration remains the single source of truth.
 
 ---
 
