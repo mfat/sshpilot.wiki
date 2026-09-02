@@ -58,9 +58,21 @@ The large center area is your workspace. It uses a tabbed interface where each t
 When you first open SSH Pilot (or close all tabs), you will see the welcome page. It provides:
 
 - A prominent **New Connection** button
-- Quick action buttons for local terminal and SSH config editor
-- Keyboard shortcut hints
+- Quick action buttons for local terminal, SSH config editor, Docker Console, and more
+- A search box (omni-search) in the center
 - Links to documentation and help
+
+### Start typing immediately
+
+When the welcome page is visible, the search box is already focused. You can start typing right away:
+
+1. Type a connection name, hostname, or keyword
+2. The connection list below filters to show matching entries
+3. Press `Enter` to connect to the first match
+4. Use `Arrow Up` / `Arrow Down` to navigate through the results
+5. Press `Enter` on any result to open it
+
+This means you can launch a connection without touching the mouse -- just type and press Enter.
 
 ---
 
@@ -76,6 +88,41 @@ There are several ways to open new tabs:
 | Split view | Header bar button, or drag a tab to the edge |
 | File manager | `Ctrl+Shift+O` |
 | Snippets panel | Header bar button |
+
+---
+
+## Omni-search
+
+The omni-search is a global search that finds connections, commands, and actions all at once.
+
+### Opening omni-search
+
+- **Double-tap Shift** (`Shift+Shift`) -- the default shortcut
+- Or assign a custom shortcut in **Settings > Shortcuts > Omnisearch**
+
+When the start page is visible, the omni-search is already docked in the center -- just start typing.
+
+### What it searches
+
+| Type | Examples |
+|------|----------|
+| **Connections** | By nickname, hostname, or username |
+| **Commands** | Settings, SSH config editor, local terminal, new connection |
+| **SSH commands** | Type `ssh user@host` to connect directly |
+| **Transfer intents** | Type `sftp`, `scp`, or `ssh-copy-id` to open a file transfer for a connection |
+
+### Keyboard navigation
+
+- `Arrow Up` / `Arrow Down` -- Navigate through results
+- `Enter` -- Open the selected result
+- `Escape` -- Close omni-search
+
+### Examples
+
+- Type `web` to find connections with "web" in the name
+- Type `ssh root@192.168.1.1` to connect using a raw SSH command
+- Type `sftp my` to open SFTP for a connection named "my-server"
+- Type `settings` to open the Settings window
 
 ---
 
