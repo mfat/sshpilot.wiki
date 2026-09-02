@@ -2,14 +2,6 @@
 
 This guide walks you through connecting to your first server in under a minute.
 
----
-
-## What You Need
-
-- SSH Pilot installed ([Installation](Installation))
-- A server with SSH enabled (most Linux servers have this by default)
-- Your server's hostname or IP address
-- Your username and password (or SSH key)
 
 ---
 
@@ -41,7 +33,8 @@ If your sidebar is empty, continue to Step 3 to add a new server.
    - **Name**: A friendly name for this server (e.g., "My Web Server")
    - **Hostname**: The server's IP address or domain (e.g., `192.168.1.100` or `example.com`)
    - **Username**: Your login name on the server (e.g., `root` or `ubuntu`)
-4. Click **Save** (or press `Ctrl+S` / `Cmd+S`)
+4.Configure authentication: You can coose your prefered authentication method
+5. Click **Save** (or press `Ctrl+S` / `Cmd+S`)
 
 The new connection will appear in your sidebar.
 
