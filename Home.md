@@ -67,7 +67,8 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 **Explore more:**
 
 - [Main Window](Main-Window) -- Layout, start page, and tabs
-- [Sidebar](Sidebar) -- Full/Minimal modes and plain terminal
+- [Sidebar](Sidebar) -- Full and Minimal connection list
+- [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- Create, edit, and organize your servers
 - [Groups](Groups) -- Color-coded folders and nested groups
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode

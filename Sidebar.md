@@ -12,6 +12,8 @@ The sidebar on the left is your connection list. From there you search servers, 
 - **Organize** -- Drag into [groups](Groups), or right-click for more actions
 - **Hide or show** -- Press `F9` (`Cmd+B` on macOS), or click the **sidebar toggle** in the header bar
 
+For a terminal-focused layout (auto-hide or minimize on connect), see [Plain Terminal Mode](Plain-Terminal-Mode).
+
 ---
 
 ## Full vs Minimal
@@ -35,29 +37,6 @@ In Minimal mode, **Settings → Interface → Minimized Row Style** chooses **In
 
 ---
 
-## Want a plain terminal?
-
-### Quick (this session only)
-
-1. Open a terminal
-2. Press `F9` (`Cmd+B` on macOS) or click the header **sidebar toggle**
-3. Press the same again when you need the list back
-
-### Automatic (every time you open a terminal)
-
-1. Open **Settings** (`Ctrl+,` / `Cmd+,`)
-2. Go to **Interface**
-3. Under **Sidebar behavior**, set **When a Terminal Opens** to:
-   - **Hide Sidebar** — terminal uses the full width, or
-   - **Minimize to Icons** — keep a thin icon strip
-4. Optional: turn on **Hide Sidebar on Startup**
-
-Bring the sidebar back anytime with `F9` / `Cmd+B` or the header toggle.
-
-Optional: **Show When No Tab Is Open** — show the list again when you close all tabs and return to the start page.
-
----
-
 ## Settings at a glance
 
 **Settings → Interface**
@@ -65,11 +44,10 @@ Optional: **Show When No Tab Is Open** — show the list again when you close al
 | Setting | Purpose |
 |---------|---------|
 | **Sidebar Mode** | Full or Minimal |
-| **Hide Sidebar on Startup** | Start with the list hidden |
-| **When a Terminal Opens** | Do nothing / Minimize to Icons / Hide Sidebar |
-| **Show When No Tab Is Open** | Show the list on the welcome page |
 | **Minimized Row Style** | Initials or Icon in the strip |
 | Width and display toggles | How much detail Full mode shows |
+
+Behavior options that hide or shrink the list when a terminal opens are covered in [Plain Terminal Mode](Plain-Terminal-Mode).
 
 Also see [Settings](Settings#sidebar).
 
@@ -77,6 +55,7 @@ Also see [Settings](Settings#sidebar).
 
 ## Related
 
+- [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Main Window](Main-Window) -- Overall layout
 - [Connections](Connections) -- Create and edit servers
 - [Groups](Groups) -- Folders and colors in the list

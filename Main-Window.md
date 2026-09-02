@@ -34,7 +34,7 @@ The sidebar lists your connections. Search, connect, organize into groups, or hi
 - Hide or show: `F9` (`Cmd+B` on macOS) or the header **sidebar toggle**
 - Modes: **Full** (details) or **Minimal** (icon strip)
 
-Full guide: [Sidebar](Sidebar) — including how to get a plain terminal.
+Full guide: [Sidebar](Sidebar). For a wider terminal, see [Plain Terminal Mode](Plain-Terminal-Mode).
 
 ### 3. Tab Area (Center)
 
@@ -156,7 +156,8 @@ The first tab (labeled "Start") is pinned and cannot be closed. It always shows 
 
 ## Next Steps
 
-- [Sidebar](Sidebar) -- Full/Minimal modes and plain terminal
+- [Sidebar](Sidebar) -- Full and Minimal connection list
+- [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- How to create, edit, and organize your servers
 - [Terminal](Terminal) -- Tabs, split view, and terminal features
 - [Omni-search](Omni-search) -- Global search for connections and actions

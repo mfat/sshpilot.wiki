@@ -72,7 +72,8 @@ Now that you are connected, try these common actions:
 ## What's Next?
 
 - [Main Window](Main-Window) -- Learn about the interface layout
-- [Sidebar](Sidebar) -- Hide the list or use Minimal mode
+- [Sidebar](Sidebar) -- Full and Minimal connection list
+- [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- Create, edit, and organize servers
 - [Groups](Groups) -- Organize servers into folders
 - [Terminal](Terminal) -- Master tabs, split view, and broadcast mode

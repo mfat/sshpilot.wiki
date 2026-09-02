@@ -46,7 +46,7 @@ Choose what happens when SSH Pilot starts:
 - **Show When No Tab Is Open** -- Reveal the sidebar again on the welcome/start page
 - **Minimized Row Style** -- In the icon strip: **Initials** or **Icon**
 
-For a step-by-step “plain terminal” setup (hide or minimize the connection list), see [Sidebar](Sidebar#want-a-plain-terminal).
+For a step-by-step “plain terminal” setup (hide or minimize the connection list), see [Plain Terminal Mode](Plain-Terminal-Mode).
 
 ### Header Bar Buttons
 Toggle which buttons appear in the header bar:

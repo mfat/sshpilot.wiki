@@ -3,6 +3,7 @@
 - [Quick Start](Quick-Start)
 - [Main Window](Main-Window)
 - [Sidebar](Sidebar)
+- [Plain Terminal Mode](Plain-Terminal-Mode)
 - [Connections](Connections)
 - [Groups](Groups)
 - [Terminal](Terminal)
