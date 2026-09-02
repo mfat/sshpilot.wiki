@@ -72,7 +72,7 @@ Some programs like `htop` (F10) and `mc` (F9) use function keys that SSH Pilot m
 
 **How to fix:**
 - **F10** -- Not bound by SSH Pilot. GTK's default accelerator is cleared, so F10 should work.
-- **F9** (sidebar) and **F11** (fullscreen) -- Unassign them in **Preferences > Shortcuts** or enable Terminal Pass-through mode.
+- **F9** (sidebar, or `Cmd+B` on macOS) and **F11** (fullscreen) -- Unassign them in **Preferences > Shortcuts** or enable Terminal Pass-through mode.
 
 ---
 

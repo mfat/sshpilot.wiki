@@ -151,7 +151,7 @@ You can switch between them in **Preferences > Terminal > Backend**. PyXterm.js 
 
 > **Tip:** If you use a tiling window manager or text expander (like Espanso) and experience conflicts, enable **Terminal Shortcut Pass-through** in **Preferences > Terminal > Keyboard**. This disables all SSH Pilot shortcuts and passes keys directly to the terminal.
 
-> **Tip:** Press `F9` to quickly toggle the sidebar when you need more terminal space.
+> **Tip:** Press `F9` (or `Cmd+B` on macOS) to quickly toggle the sidebar when you need more terminal space.
 
 ---
 

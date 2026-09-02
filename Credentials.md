@@ -61,6 +61,8 @@ Your credentials will now be stored in your KeePass database.
 
 **Note:** You do not enter your master password here. SSH Pilot uses the secure API.
 
+> **Warning:** The Bitwarden backend is inherently slower than local backends like libsecret or KeePass. Every credential lookup requires a network round-trip to the Bitwarden server. If you notice connections taking longer to authenticate, this is expected behavior. For the fastest experience, consider using libsecret (system keyring) or KeePass as your primary backend.
+
 ---
 
 ## Setting Up pass

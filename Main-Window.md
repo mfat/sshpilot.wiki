@@ -34,7 +34,7 @@ The sidebar lists all your SSH connections. You can:
 - **Search** -- Click the search bar or press `Ctrl+F` to filter connections by name or hostname
 - **Connect** -- Double-click a server or press `Enter` to open a terminal tab
 - **Organize** -- Right-click to create groups, assign colors, or edit connections
-- **Toggle** -- Press `F9` to show or hide the sidebar
+- **Toggle** -- Press `F9` (or `Cmd+B` on macOS) to show or hide the sidebar
 
 The sidebar has two display modes:
 - **Full** -- Shows connection names, hostnames, and status (default)

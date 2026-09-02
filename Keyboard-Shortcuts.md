@@ -41,7 +41,7 @@ The shortcuts below show both platforms where they differ.
 | SSH Config Editor | Disabled by default | `Cmd+Shift+E` |
 | Manage Files | `Ctrl+Shift+O` | `Cmd+Shift+O` |
 | Delete Connection | `Delete` or `Backspace` | `Delete` |
-| Toggle Sidebar | `F9` | `F9` |
+| Toggle Sidebar | `F9` | `F9` or `Cmd+B` |
 
 ---
 
@@ -160,7 +160,7 @@ This disables all SSH Pilot keyboard shortcuts and passes every keystroke direct
 
 ## Tips
 
-> **Tip:** F9 toggles the sidebar and F11 toggles fullscreen. If a remote program uses these keys (like `htop`), unassign them in Preferences or enable pass-through mode.
+> **Tip:** `F9` (or `Cmd+B` on macOS) toggles the sidebar and `F11` toggles fullscreen. If a remote program uses these keys (like `htop`), unassign them in Preferences or enable pass-through mode.
 
 > **Tip:** F10 is not bound by SSH Pilot. GTK's default "open application menu" accelerator is cleared so F10 can be used by programs like `htop` or `mc`.
 
