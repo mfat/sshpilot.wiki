@@ -1,29 +1,37 @@
-# Welcome to the SSH Pilot Wiki
+# Welcome to the SSH Pilot Documentation
 
-**SSH Pilot** is a user-friendly SSH and SFTP client for Linux and macOS. It acts as an advanced connection manager with an integrated tabbed interface, split view, SFTP dual-pane file manager, and more.
+**SSH Pilot** is a modern, user-friendly SSH and SFTP client designed for Linux and macOS. It acts as an advanced connection manager with an integrated tabbed interface, split view, SFTP dual-pane file manager, Docker manager, and much more.
 
-## Key Features
+Whether you're managing a single Raspberry Pi at home or hundreds of production servers across multiple cloud providers, SSH Pilot provides a beautiful GUI without compromising on the power of the native Unix `ssh` protocol.
 
-- **Respects your SSH config**: Works out of the box with your existing `~/.ssh/config`.
-- **Integrated Terminal**: Tabbed interface and split view support.
-- **Built-in SFTP Manager**: Dual-pane file manager for swift file operations.
-- **SCP Upload/Download**: Readily transfer files.
-- **Key Transfer**: Easily copy your SSH key to servers via `ssh-copy-id`.
-- **Known Hosts & Authorized Keys**: Local and remote key management.
-- **Docker Container Manager**: Graphical management of remote docker containers.
-- **Secure Storage Backends**: Supports libsecret, Keepass, Bitwarden/Vaultwarden, and `pass`.
-- **Backup & Restore**: Safeguard app settings, secrets, and keys by backing up to Bitwarden or your own servers.
-- **Snippets**: Quick execution of scripts and commands.
-- **Plugins**: Highly extensible via its plugin SDK.
+---
 
-## Table of Contents
+## 🌟 Why use SSH Pilot?
 
-- [Getting Started](Getting-Started)
-- [Interface & Navigation](Interface-&-Navigation)
-- [Connecting & Credentials](Connecting-&-Credentials)
-- [File Management](File-Management)
-- [Docker Manager](Docker-Manager)
-- [Configuration & Backup](Configuration-&-Backup)
-- [Plugins & Extensions](Plugins-&-Extensions)
-- [Coding Agents (MCP)](Coding-Agents)
-- [FAQ & Troubleshooting](FAQ-&-Troubleshooting)
+Most graphical SSH clients ship their own outdated SSH implementations, meaning they break when you try to use advanced features like `ProxyJump`, hardware security keys (FIDO2/YubiKey), or complex `~/.ssh/config` directives.
+
+**SSH Pilot is different.** It wraps your system's native OpenSSH client in a GTK4 interface. If you can do it in the terminal, you can do it in SSH Pilot—but with the added benefits of point-and-click file management, saved passwords, and visual tab organization.
+
+---
+
+## 🚀 Key Features at a Glance
+
+- **Zero Setup Required**: Instantly reads and respects your existing `~/.ssh/config`.
+- **Modern Interface**: Tabbed terminals, horizontal/vertical split views, and fully customizable keyboard shortcuts.
+- **Visual File Management**: Built-in dual-pane SFTP file manager. Just drag and drop to upload.
+- **Docker Manager**: Start, stop, and view logs of remote Docker containers securely over your SSH tunnel.
+- **Seamless Credentials**: Integrates directly with `libsecret`, `KeePass`, `Bitwarden`, and `pass` to automatically unlock your servers and keys.
+- **Cloud Sync**: Backup and restore your app settings and snippets securely to Bitwarden/Vaultwarden.
+- **Extensible**: Add new UI tabs or protocol backends using the Python Plugin SDK.
+- **AI Ready**: Ships with Model Context Protocol (MCP) servers, allowing AI coding agents to interact with your environments securely.
+
+---
+
+## 📚 Where to Start
+
+If you are new here, follow the links below to get up to speed:
+
+1. **[Getting Started](Getting-Started)**: Learn how to install SSH Pilot on your OS.
+2. **[Interface & Navigation](Interface-&-Navigation)**: Master the UI and essential keyboard shortcuts.
+3. **[Connecting & Credentials](Connecting-&-Credentials)**: See how SSH Pilot manages passwords and keys.
+4. **[FAQ & Troubleshooting](FAQ-&-Troubleshooting)**: Find solutions to common problems.
