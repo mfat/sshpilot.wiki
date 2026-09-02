@@ -39,12 +39,13 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | Feature | What it does |
 |---------|--------------|
 | **SSH Config Integration** | Reads your existing `~/.ssh/config` automatically -- no re-entering servers |
+| **Password/Passphrase autofill** | No need to type passwords or private key passphrases anymore|
 | **Tabbed Terminal** | Open multiple SSH sessions in tabs, just like a web browser |
 | **Split View** | View multiple terminals side by side in a resizable grid |
 | **SFTP File Manager** | Dual-pane file browser for drag-and-drop uploads and downloads |
 | **SCP Transfers** | Quick upload or download of individual files |
 | **Key Management** | Generate SSH keys and copy them to servers (ssh-copy-id) |
-| **Credential Storage** | Integrates with libsecret, KeePass, Bitwarden, and pass |
+| **Credential Storage** | Choose between with libsecret, KeePass, Bitwarden, and pass |
 | **Docker Manager** | Manage remote Docker containers over SSH |
 | **Command Snippets** | Save and reuse frequently run commands |
 | **Groups & Colors** | Organize servers into color-coded groups |
