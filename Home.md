@@ -68,22 +68,23 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 
 - [Main Window](Main-Window) -- Layout, start page, and tabs
 - [Sidebar](Sidebar) -- Full and Minimal connection list
-- [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- Create, edit, and organize your servers
 - [Groups](Groups) -- Color-coded folders and nested groups
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files visually
+- [Credentials](Credentials) -- Store passwords securely
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Known Hosts](Known-Hosts) -- View and remove server host-key entries
 - [Authorized Keys](Authorized-Keys) -- Edit local or remote authorized_keys
-- [Credentials](Credentials) -- Store passwords securely
-- [Security](Security) -- Why storage and autofill are designed to be safe
-- [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync
+- [Keyboard Quick Reference](Keyboard-Quick-Reference) -- The fastest way to get productive
 - [Omni-search](Omni-search) -- Find connections, commands, and actions
-- [Docker](Docker) -- Manage containers over SSH
-- [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, and Kubernetes
 - [Snippets](Snippets) -- Save and run common commands
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Every shortcut at your fingertips
+- [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
+- [Docker](Docker) -- Manage containers over SSH
+- [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, and Kubernetes
+- [Security](Security) -- Why storage and autofill are designed to be safe
+- [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync
 - [Settings](Settings) -- Customize SSH Pilot to your liking
 - [Isolated Mode](Isolated-Mode) -- Keep SSH Pilot separate from `~/.ssh`
 - [Backup](Backup) -- Save and restore your settings
