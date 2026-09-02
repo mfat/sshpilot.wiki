@@ -115,8 +115,31 @@ Press `Escape` or close the broadcast bar to stop broadcasting. After that, typi
 ## Terminal Features
 
 ### Copy and paste
-- **Copy** -- `Ctrl+Shift+C` (`Cmd+C` on macOS), or select text to auto-copy
-- **Paste** -- `Ctrl+Shift+V` (`Cmd+V` on macOS), or right-click to paste
+
+**Copy:**
+- `Ctrl+Shift+C` (`Cmd+C` on macOS) -- copy selected text
+- Or enable **Copy on selection** (below) to auto-copy when you select text
+
+**Paste:**
+- `Ctrl+Shift+V` (`Cmd+V` on macOS) -- paste from clipboard
+- Or enable **Paste on right-click** (below) to paste with right-click
+
+#### Copy on selection
+
+When enabled, text is automatically copied to the clipboard as soon as you finish selecting it. No keyboard shortcut needed -- just select and it is ready to paste elsewhere.
+
+To enable: **Settings > Terminal > Mouse > Copy on selection**
+
+#### Paste on right-click
+
+When enabled, right-clicking in the terminal pastes the clipboard contents. If you need the context menu instead, hold `Shift` and right-click.
+
+To enable: **Settings > Terminal > Mouse > Paste on right-click**
+
+| Right-click behavior | Paste on right-click OFF | Paste on right-click ON |
+|---------------------|--------------------------|------------------------|
+| Right-click | Opens context menu | Pastes from clipboard |
+| Shift + right-click | Opens context menu | Opens context menu |
 
 ### Find in terminal
 1. Press `Ctrl+Shift+F` (`Cmd+Shift+F` on macOS) to open the search bar

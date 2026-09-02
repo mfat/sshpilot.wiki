@@ -78,6 +78,8 @@ In the file manager:
 |--------|----------|
 | Copy | `Ctrl+Shift+C` |
 | Paste | `Ctrl+Shift+V` |
+| Copy on selection | Enable in Settings > Terminal > Mouse |
+| Paste on right-click | Enable in Settings > Terminal > Mouse |
 | Search in terminal | `Ctrl+Shift+F` |
 | Zoom in / out | `Ctrl+=` / `Ctrl+-` |
 | Reset zoom | `Ctrl+0` |
