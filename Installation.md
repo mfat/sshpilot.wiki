@@ -121,7 +121,7 @@ This installs all required GTK4 dependencies automatically. The first install ma
 ### macOS Notes
 
 - On macOS, SSH Pilot uses the VTE terminal backend (PyXterm.js is not available on macOS)
-- You may need to allow the app in **System Settings > Privacy & Security** on first launch
+- You may need to allow the app in **System Settings > Privacy & Security** on first launch and after each update.
 
 ---
 
