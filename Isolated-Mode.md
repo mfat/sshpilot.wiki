@@ -9,7 +9,7 @@ Isolated Mode is an alternative operation mode that keeps SSH Pilot's configurat
 | | Default Mode | Isolated Mode |
 |---|---|---|
 | **SSH config** | Reads and writes `~/.ssh/config` | Uses its own config file |
-| **Known hosts** | Uses `~/.ssh/known_hosts` | Uses its own known_hosts file |
+| **Known hosts** | Uses `~/.ssh/known_hosts` | Uses its own known_hosts file ([Known Hosts](Known-Hosts)) |
 | **SSH keys** | Uses your existing keys in `~/.ssh/` | Has its own key directory |
 | **Connections** | Built from `~/.ssh/config` hosts | Independent connection list |
 | **Groups & colors** | Stored alongside SSH config | Stored separately |

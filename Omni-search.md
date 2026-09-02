@@ -40,8 +40,8 @@ Type a command name or its alias to open settings, terminals, editors, and more.
 | `shell` or `terminal` | Local terminal |
 | `new connection` or `add server` | New Connection dialog |
 | `ssh config` or `edit ssh config` | SSH Config Editor |
-| `known hosts` | Known Hosts Editor |
-| `authorized keys` | Authorized Keys Editor |
+| `known hosts` | [Known Hosts Editor](Known-Hosts) |
+| `authorized keys` | [Authorized Keys](Authorized-Keys) (local editor) |
 
 Commands also appear by their menu label -- type `Docker Console` or `Snippets` to find plugin actions.
 

@@ -72,6 +72,8 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files visually
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
+- [Known Hosts](Known-Hosts) -- View and remove server host-key entries
+- [Authorized Keys](Authorized-Keys) -- Edit local or remote authorized_keys
 - [Credentials](Credentials) -- Store passwords securely
 - [Security](Security) -- Why storage and autofill are designed to be safe
 - [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync

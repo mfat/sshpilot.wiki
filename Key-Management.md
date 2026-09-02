@@ -94,9 +94,11 @@ PKCS#11 is an optional provider path on a key-based connection -- it is not a se
 To inspect or edit keys already installed on a server:
 
 1. Right-click the connection in the sidebar
-2. Select **Manage authorized_keys**
+2. Select **Manage authorized_keys…**
 
-This opens an editor for the remote `authorized_keys` file so you can review, remove, or adjust installed public keys.
+For the full editor (local and remote), options, and how it differs from Copy Key to Server, see [Authorized Keys](Authorized-Keys).
+
+To remove outdated **server** host keys after a rebuild, see [Known Hosts](Known-Hosts).
 
 ---
 
@@ -129,5 +131,7 @@ Exact library paths depend on your OS and the vendor package you installed.
 
 - [Security](Security) -- Why password and passphrase handling is designed to be safe
 - [Credentials](Credentials) -- Store passwords and passphrases in a vault
+- [Authorized Keys](Authorized-Keys) -- Edit local or remote authorized_keys
+- [Known Hosts](Known-Hosts) -- Fix host key verification problems
 - [Connections](Connections) -- Full connection editor reference
 - [Quick Start](Quick-Start) -- Set up your first connection

@@ -9,6 +9,8 @@
 - [Credentials](Credentials)
 - [Security](Security)
 - [Key Management](Key-Management)
+- [Known Hosts](Known-Hosts)
+- [Authorized Keys](Authorized-Keys)
 - [Keyboard Quick Reference](Keyboard-Quick-Reference)
 - [Omni-search](Omni-search)
 - [Snippets](Snippets)

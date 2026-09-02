@@ -35,11 +35,12 @@ Common causes:
 The server's host key has changed or is not yet trusted.
 
 **How to fix:**
-1. Open the **application menu** (hamburger menu on Linux, **File** menu on macOS)
-2. Go to **Known Hosts Editor** (in the SSH section)
-3. Find the old entry for that server
-4. Remove it
-5. Try connecting again -- SSH Pilot will ask you to accept the new key
+1. Open the **Known Hosts Editor** (application menu → SSH → **Known Hosts Editor**, or Omni-search `known hosts`)
+2. Search for the old entry for that server
+3. Remove it and click **Save**
+4. Try connecting again -- SSH Pilot will ask you to accept the new key
+
+Full details: [Known Hosts](Known-Hosts).
 
 ---
 
@@ -199,4 +200,6 @@ Go to [GitHub Issues](https://github.com/mfat/sshpilot/issues) and:
 
 - [Settings](Settings) -- Customize SSH Pilot
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference
+- [Known Hosts](Known-Hosts) -- Fix host key verification failures
+- [Authorized Keys](Authorized-Keys) -- Manage installed public keys
 - [Main Window](Main-Window) -- Understand the interface layout

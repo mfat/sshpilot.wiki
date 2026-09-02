@@ -190,7 +190,7 @@ Right-click a connection in the sidebar to see all available actions:
 ### File & key actions
 - **Manage Files** -- Open the SFTP file manager
 - **Copy Key to Server** -- Deploy your public key (ssh-copy-id)
-- **Manage authorized_keys** -- Edit the remote authorized_keys file
+- **Manage authorized_keys…** -- Edit the remote authorized_keys file ([Authorized Keys](Authorized-Keys))
 
 ### Network actions
 - **Wake on LAN** -- Send a magic packet to wake the server (only if a MAC address is configured)
@@ -243,6 +243,8 @@ This shows the resolved configuration as if you ran `ssh -G <hostname>`.
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
+- [Authorized Keys](Authorized-Keys) -- Local and remote authorized_keys editors
+- [Known Hosts](Known-Hosts) -- Host key fingerprints
 - [Credentials](Credentials) -- Store passwords securely
 - [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, Kubernetes
 - [Groups](Groups) -- Organize connections into folders

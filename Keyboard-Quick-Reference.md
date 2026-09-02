@@ -67,7 +67,9 @@ In the file manager:
 |--------|----------|
 | Copy key to server | `Ctrl+Shift+K` (`Cmd+Shift+K` on macOS) |
 | Edit SSH config | Right-click > Edit Connection |
-| Manage authorized_keys | Right-click > Manage authorized_keys |
+| Manage authorized_keys | Right-click > Manage authorized_keys… ([guide](Authorized-Keys)) |
+| Known Hosts Editor | Menu > SSH > Known Hosts Editor ([guide](Known-Hosts)) |
+| Local authorized_keys | Menu > SSH > Manage Local authorized_keys… |
 
 ---
 
@@ -128,12 +130,17 @@ Right-click any connection in the sidebar for:
 - **Verify Configuration** -- check SSH config
 - **Manage Files** -- open SFTP
 - **Copy Key to Server** -- deploy SSH key
-- **Manage authorized_keys** -- edit remote authorized_keys
+- **Manage authorized_keys…** -- edit remote authorized_keys ([Authorized Keys](Authorized-Keys))
 - **Wake on LAN** -- wake a powered-off server
 - **Open in System Terminal** -- open in your external terminal
 - **Move to Group** / **Copy to Group** / **Ungroup** -- organize
 - **Pin to Start Page** -- quick access from start page
 - **Delete** -- remove the connection
+
+Local SSH tools (application menu → SSH):
+
+- **Known Hosts Editor** -- [Known Hosts](Known-Hosts)
+- **Manage Local authorized_keys…** -- [Authorized Keys](Authorized-Keys)
 
 ---
 
