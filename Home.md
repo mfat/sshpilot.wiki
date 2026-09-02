@@ -51,7 +51,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | **Groups & Colors** | Organize servers into color-coded groups |
 | **Keyboard Shortcuts** | Fully customizable shortcuts for power users |
 | **Plugin System** | Extend SSH Pilot with new protocols and features |
-| **Backup & Sync** | Export settings locally or sync to Bitwarden/Vaultwarden |
+| **Backup & Restore** | Export settings/secrets/keys locally or sync to Bitwarden/Vaultwarden |
 
 ---
 
