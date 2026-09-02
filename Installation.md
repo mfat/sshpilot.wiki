@@ -125,8 +125,4 @@ This installs all required GTK4 dependencies automatically. The first install ma
 
 ---
 
-## Verify Your Installation
-
-After installing, open SSH Pilot from your application menu (Linux) or Applications folder (macOS). You should see the main window with an empty sidebar.
-
 **Next step:** [Quick Start](Quick-Start) -- Make your first connection
