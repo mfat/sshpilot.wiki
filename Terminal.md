@@ -55,7 +55,14 @@ Split view lets you view multiple terminals side by side in a grid. This is grea
 1. Right-click a tab header
 2. Select **Split Right** or **Split Down**
 
-**Method 3 -- By dragging:**
+**Method 3 -- Drag a connection into a terminal:**
+1. Drag a connection (or group) from the sidebar
+2. Drop it onto any existing terminal tab
+3. The terminal converts to a split view with the new connection added
+
+This works with both single connections and groups. Dragging a group opens all its connections in the split view.
+
+**Method 4 -- Drag a tab:**
 1. Drag a tab to the edge of the window or another tab to split
 
 ### Layout options
