@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Keyboard Quick Reference](Keyboard-Quick-Reference)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Main Window](Main-Window)

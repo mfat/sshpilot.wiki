@@ -60,7 +60,7 @@ This means you can continue using familiar commands such as ssh web-prod, while 
 
 1. **[Installation](Installation)** -- Install SSH Pilot on your system
 2. **[Quick Start](Quick-Start)** -- Make your first connection in under a minute
-3. **[Main Window](Main-Window)** -- Learn your way around the interface
+3. **[Keyboard Quick Reference](Keyboard-Quick-Reference)** -- The fastest way to get productive
 
 **Explore more:**
 
