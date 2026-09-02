@@ -67,26 +67,6 @@ The new key pair is written under your SSH directory (normally `~/.ssh`). The pu
 
 ---
 
-## Viewing Key Fingerprints
-
-There is no separate “Key Manager” window for browsing fingerprints.
-
-Fingerprints appear when you **choose keys for a connection**:
-
-1. Right-click a connection → **Edit Connection**
-2. Open the **Authentication** section
-3. Use **Add** on the identity / key list to open the key chooser
-
-The chooser has two tabs:
-
-| Tab | What you see |
-|-----|----------------|
-| **On disk** | Key name, type tag (e.g. ED25519 / RSA), **SHA256 fingerprint**, and file path |
-| **In agent** | Keys currently loaded in `ssh-agent`, with type and fingerprint |
-
-Use the fingerprint to confirm you are selecting the intended key before saving the connection.
-
-The **Copy key to Server** dropdown lists key **names** for quick pick; use the connection editor’s key chooser when you need to compare fingerprints.
 
 ---
 
