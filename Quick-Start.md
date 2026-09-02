@@ -69,10 +69,10 @@ Now that you are connected, try these common actions:
 - Hover mouse pointer over the connection until a folder icon appears. Click it or press `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) to open the SFTP file manager for the current connection
 
 ### Open a local terminal
-- Press `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) to open a terminal on your own machine
+- Click the terminal icon in the header, or press `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) to open a terminal on your own machine
 
 ### Search your connections
-- Press `Ctrl+F` (`Cmd+F` on macOS) and type to filter the sidebar list
+- Press `Ctrl+F` (`Cmd+F` on macOS) and type to filter the sidebar list. You can also press Shift twice to fire up Omnisearch.
 
 ---
 
