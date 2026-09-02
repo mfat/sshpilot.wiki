@@ -29,18 +29,12 @@ By default, you will see:
 
 ### 2. Sidebar (Left Panel)
 
-The sidebar lists all your SSH connections. You can:
+The sidebar lists your connections. Search, connect, organize into groups, or hide it for a wider terminal.
 
-- **Search** -- Click the search bar or press `Ctrl+F` to filter connections by name or hostname
-- **Connect** -- Double-click a server or press `Enter` to open a terminal tab
-- **Organize** -- Right-click to create groups, assign colors, or edit connections
-- **Toggle** -- Press `F9` (or `Cmd+B` on macOS) to show or hide the sidebar
+- Hide or show: `F9` (`Cmd+B` on macOS) or the header **sidebar toggle**
+- Modes: **Full** (details) or **Minimal** (icon strip)
 
-The sidebar has two display modes:
-- **Full** -- Shows connection names, hostnames, and status (default)
-- **Minimal** -- A narrow icon-only strip showing initials or icons
-
-You can configure the sidebar mode in **Settings > Interface > Sidebar**.
+Full guide: [Sidebar](Sidebar) — including how to get a plain terminal.
 
 ### 3. Tab Area (Center)
 
@@ -162,6 +156,7 @@ The first tab (labeled "Start") is pinned and cannot be closed. It always shows 
 
 ## Next Steps
 
+- [Sidebar](Sidebar) -- Full/Minimal modes and plain terminal
 - [Connections](Connections) -- How to create, edit, and organize your servers
 - [Terminal](Terminal) -- Tabs, split view, and terminal features
 - [Omni-search](Omni-search) -- Global search for connections and actions

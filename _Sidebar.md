@@ -2,6 +2,7 @@
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Main Window](Main-Window)
+- [Sidebar](Sidebar)
 - [Connections](Connections)
 - [Groups](Groups)
 - [Terminal](Terminal)

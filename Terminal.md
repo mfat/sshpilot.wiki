@@ -202,7 +202,7 @@ An embedded xterm.js terminal running inside a WebKitGTK 6 view. This is availab
 
 > **Tip:** If you use a tiling window manager or text expander (like Espanso) and experience conflicts, enable **Terminal Shortcut Pass-through** in **Settings > Terminal > Keyboard**. This disables all SSH Pilot shortcuts and passes keys directly to the terminal.
 
-> **Tip:** Press `F9` (or `Cmd+B` on macOS) to quickly toggle the sidebar when you need more terminal space.
+> **Tip:** Press `F9` (or `Cmd+B` on macOS) to hide or show the sidebar for a plain terminal. For Minimal mode or auto-hide on connect, see [Sidebar](Sidebar#want-a-plain-terminal).
 
 ---
 

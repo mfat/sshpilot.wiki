@@ -28,22 +28,25 @@ Choose what happens when SSH Pilot starts:
 ### Sidebar
 
 #### Display options
-- **Mode** -- Full (traditional) or Minimal (icon-only strip)
-- **Maximum width** -- Slider from 100 to 800 pixels
-- **Flat rows** -- Show connections without indentation
+- **Sidebar Mode** -- **Full** (names and details) or **Minimal** (narrow icon strip)
+- **Maximum width** -- Slider from 100 to 800 pixels (full mode)
+- **Flat Sidebar Rows** -- Show connections without indentation
 - **Display user@hostname** -- Show the username and hostname under each connection name
 - **Display connection count** -- Show the number of connections in each group
 - **Display status indicator** -- Show connection status (connected/disconnected)
 - **Display port forwarding labels** -- Show L/R/D labels for port forwards
 - **Display icons** -- Show connection and group icons
 
-#### Behavior
-- **Hide on startup** -- Start with the sidebar hidden
-- **When terminal opens** -- What to do when a terminal tab opens:
-  - Do nothing
-  - Minimize sidebar to icon strip
-  - Hide sidebar completely
-- **Show when no tab is open** -- Auto-show the sidebar when all tabs are closed
+#### Sidebar behavior
+- **Hide Sidebar on Startup** -- Start with the sidebar collapsed
+- **When a Terminal Opens** -- What happens when any session opens (including local terminals):
+  - **Do Nothing**
+  - **Minimize to Icons** -- switch to the minimal strip
+  - **Hide Sidebar** -- hide completely for a plain terminal
+- **Show When No Tab Is Open** -- Reveal the sidebar again on the welcome/start page
+- **Minimized Row Style** -- In the icon strip: **Initials** or **Icon**
+
+For a step-by-step “plain terminal” setup (hide or minimize the connection list), see [Sidebar](Sidebar#want-a-plain-terminal).
 
 ### Header Bar Buttons
 Toggle which buttons appear in the header bar:

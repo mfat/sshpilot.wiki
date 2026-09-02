@@ -105,6 +105,8 @@ In the file manager:
 | Action | Shortcut |
 |--------|----------|
 | Toggle sidebar | `F9` (or `Cmd+B` on macOS) |
+| Minimal sidebar | Settings > Interface > Sidebar Mode → Minimal ([Sidebar](Sidebar)) |
+| Plain terminal (auto-hide) | Settings > Interface → When a Terminal Opens → Hide Sidebar ([guide](Sidebar#want-a-plain-terminal)) |
 | Search sidebar | `Ctrl+F` (`Cmd+F` on macOS) |
 | Next / previous tab | `Ctrl+Page Down` / `Ctrl+Page Up` |
 | Move tab left / right | `Ctrl+Shift+Page Up` / `Ctrl+Shift+Page Down` |
@@ -169,3 +171,4 @@ Use `Arrow Up`/`Down` to navigate, `Enter` to select, `Escape` to close.
 4. **Use omni-search for everything** -- It finds connections, opens settings, runs commands, and more.
 5. **Customize shortcuts** -- Go to Settings > Shortcuts to assign your own keys for split view and other actions.
 6. **Terminal pass-through** -- If you use text expanders or tiling window managers, enable pass-through in Settings > Terminal > Keyboard.
+7. **Plain terminal** -- Hide the sidebar with `F9` / `Cmd+B`, or set **When a Terminal Opens** to **Hide Sidebar** / **Minimize to Icons** in Settings. Details: [Sidebar](Sidebar#want-a-plain-terminal).
