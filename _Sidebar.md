@@ -3,6 +3,7 @@
 - [Quick Start](Quick-Start)
 - [Main Window](Main-Window)
 - [Connections](Connections)
+- [Groups](Groups)
 - [Terminal](Terminal)
 - [File Manager](File-Manager)
 - [Credentials](Credentials)
