@@ -12,9 +12,10 @@ SSH Pilot includes a built-in dual-pane SFTP file manager and quick SCP transfer
 
 There are several ways to open it:
 
-- **Keyboard shortcut** -- Press `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) while connected
-- **Right-click** -- Right-click a server in the sidebar and select **Remote File Manager**
+- **Keyboard shortcut** -- Press `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) while a connection is selected or focused
+- **Right-click** -- Right-click a server in the sidebar and select **Manage Files**
 - **Context menu** -- Right-click a terminal tab and select **Manage Files**
+- **Hover** -- Hover a connection in the sidebar and click the folder icon
 
 ---
 
@@ -108,19 +109,20 @@ To see details about a file:
 
 ## Quick SCP Transfers
 
-For quick one-off transfers without opening the full file manager:
+For quick one-off transfers without opening the full file manager, SSH Pilot includes a **legacy SCP** transfer dialog.
 
-### Upload a file
-1. Right-click the server in the sidebar
-2. Select **Upload File (SCP)**
-3. Pick the local file to send
-4. Enter the destination path on the server (e.g., `/home/user/`)
+### How to open it
 
-### Download a file
-1. Right-click the server in the sidebar
-2. Select **Download File (SCP)**
-3. Enter the remote file path (e.g., `/var/log/syslog`)
-4. Choose where to save it locally
+- Select a connection, then click the **SCP** toolbar button (tooltip: **Legacy: Transfer files with scp**)
+- Or open Omni-search (`Shift+Shift`) and type `scp`, then choose **Transfer Files with SCP** and a connection
+
+### Upload or download
+
+1. Pick the server if needed
+2. Choose **Upload** or **Download**
+3. Select the local or remote path and start the transfer
+
+Prefer the dual-pane [file manager](#opening-the-file-manager) for browsing and drag-and-drop. SCP remains available for simple single-file transfers.
 
 ---
 

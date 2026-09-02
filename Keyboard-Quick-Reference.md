@@ -10,7 +10,7 @@ SSH Pilot has been designed with streamlined keyboard navigation in mind. When y
 
 ## Search from anywhere
 
-To connect to another server, press Ctrl+F or the Shift key twice.
+To connect to another server, press `Ctrl+F` (`Cmd+F` on macOS) or the Shift key twice.
 To access Settings, SSH config editor or any other tool, press Shift twice.
 
 ---
@@ -23,9 +23,9 @@ These five actions cover 90% of daily use:
 |---------------|--------------|
 | **Connect to a server** | Start typing on the start page, or `Shift+Shift` + type + `Enter` |
 | **Switch between servers** | Click tabs, or `Ctrl+Page Down` / `Ctrl+Page Up` |
-| **Open the file manager** | `Ctrl+Shift+O` (while on a terminal tab) |
-| **Copy a key to a server** | `Ctrl+Shift+K` |
-| **Open a local terminal** | `Ctrl+Shift+T` |
+| **Open the file manager** | `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) |
+| **Copy a key to a server** | `Ctrl+Shift+K` (`Cmd+Shift+K` on macOS) |
+| **Open a local terminal** | `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) |
 
 ---
 
@@ -36,7 +36,7 @@ These five actions cover 90% of daily use:
 | Connect (start page) | Type + `Enter` | Fastest method |
 | Connect (omni-search) | `Shift+Shift` + type + `Enter` | Works from anywhere |
 | Connect (sidebar) | `Enter` | On selected connection |
-| Force new tab | `Ctrl+Enter` | Opens even if a tab exists |
+| Force new tab | `Ctrl+Enter` (`Cmd+Enter` on macOS) | Opens even if a tab exists |
 | Middle-click connection | Middle mouse | Opens in new tab |
 | Middle-click group | Middle mouse | Opens all connections in group |
 
@@ -46,19 +46,18 @@ These five actions cover 90% of daily use:
 
 | Action | Shortcut |
 |--------|----------|
-| Open SFTP file manager | `Ctrl+Shift+O` |
-| Upload file (SCP) | Right-click > Upload File (SCP) |
-| Download file (SCP) | Right-click > Download File (SCP) |
+| Open SFTP file manager | `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) |
+| Legacy SCP transfer | Toolbar SCP button, or Omni-search `scp` |
 
 In the file manager:
 | Action | Shortcut |
 |--------|----------|
 | Switch panes | `Tab` |
 | Refresh | `F5` |
-| Copy | `Ctrl+C` |
-| Cut | `Ctrl+X` |
-| Paste | `Ctrl+V` |
-| Go to path | `Ctrl+L` |
+| Copy | `Ctrl+C` (`Cmd+C` on macOS) |
+| Cut | `Ctrl+X` (`Cmd+X` on macOS) |
+| Paste | `Ctrl+V` (`Cmd+V` on macOS) |
+| Go to path | `Ctrl+L` (`Cmd+L` on macOS) |
 
 ---
 
@@ -66,7 +65,7 @@ In the file manager:
 
 | Action | Shortcut |
 |--------|----------|
-| Copy key to server | `Ctrl+Shift+K` |
+| Copy key to server | `Ctrl+Shift+K` (`Cmd+Shift+K` on macOS) |
 | Edit SSH config | Right-click > Edit Connection |
 | Manage authorized_keys | Right-click > Manage authorized_keys |
 
@@ -76,15 +75,15 @@ In the file manager:
 
 | Action | Shortcut |
 |--------|----------|
-| Copy | `Ctrl+Shift+C` |
-| Paste | `Ctrl+Shift+V` |
+| Copy | `Ctrl+Shift+C` (`Cmd+C` on macOS) |
+| Paste | `Ctrl+Shift+V` (`Cmd+V` on macOS) |
 | Copy on selection | Enable in Settings > Terminal > Mouse |
 | Paste on right-click | Enable in Settings > Terminal > Mouse |
-| Search in terminal | `Ctrl+Shift+F` |
-| Zoom in / out | `Ctrl+=` / `Ctrl+-` |
-| Reset zoom | `Ctrl+0` |
-| Open local terminal | `Ctrl+Shift+T` |
-| Broadcast command | `Ctrl+Shift+B` |
+| Search in terminal | `Ctrl+Shift+F` (`Cmd+Shift+F` on macOS) |
+| Zoom in / out | `Ctrl+=` / `Ctrl+-` (`Cmd+=` / `Cmd+-` on macOS) |
+| Reset zoom | `Ctrl+0` (`Cmd+0` on macOS) |
+| Open local terminal | `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) |
+| Broadcast command | `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS) |
 
 ---
 
@@ -104,14 +103,14 @@ In the file manager:
 | Action | Shortcut |
 |--------|----------|
 | Toggle sidebar | `F9` (or `Cmd+B` on macOS) |
-| Search sidebar | `Ctrl+F` |
+| Search sidebar | `Ctrl+F` (`Cmd+F` on macOS) |
 | Next / previous tab | `Ctrl+Page Down` / `Ctrl+Page Up` |
 | Move tab left / right | `Ctrl+Shift+Page Up` / `Ctrl+Shift+Page Down` |
-| Tab overview | `Ctrl+Shift+Tab` |
-| Close tab | `Ctrl+Shift+W` |
+| Tab overview | `Ctrl+Shift+Tab` (`Cmd+Shift+Tab` on macOS) |
+| Close tab | `Ctrl+Shift+W` (`Cmd+Shift+W` on macOS) |
 | Fullscreen | `F11` |
-| Settings | `Ctrl+,` |
-| All shortcuts | `Ctrl+?` |
+| Settings | `Ctrl+,` (`Cmd+,` on macOS) |
+| All shortcuts | `Ctrl+?` (`Cmd+?` on macOS) |
 
 ---
 

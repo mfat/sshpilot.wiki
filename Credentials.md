@@ -55,15 +55,15 @@ Your credentials will now be stored in your KeePass database.
 ## Setting Up Bitwarden / Vaultwarden
 
 1. Open **Settings > Security**
-2. Select **Bitwarden / Vaultwarden**
-3. If using a self-hosted Vaultwarden, enter your server URL
-4. Enter your API credentials (Client ID and Client Secret)
-   - Find these in your Bitwarden Web Vault under **Settings > Security > API Key**
-5. Click **Test Connection**
+2. Select **Bitwarden / Vaultwarden** or **Bitwarden via rbw**
+3. Follow the setup wizard to sign in (email and master password, plus 2FA if enabled)
+4. Unlock the vault
 
-**Note:** You do not enter your master password here. SSH Pilot uses the secure API.
+For Vaultwarden, configure your server URL during setup. API key login is also available if you prefer it over interactive sign-in.
 
-> **Warning:** The Bitwarden backend is inherently slower than local backends like libsecret or KeePass. Every credential lookup requires a network round-trip to the Bitwarden server. If you notice connections taking longer to authenticate, this is expected behavior. For the fastest experience, consider using libsecret (system keyring) or KeePass as your primary backend.
+> **Full guide:** See [Bitwarden & Vaultwarden](Bitwarden) for rbw, backup secure notes, caching, and troubleshooting.
+
+> **Warning:** The Bitwarden backend is inherently slower than local backends like libsecret or KeePass. Every cold lookup may need a vault unlock or network sync. If you notice connections taking longer to authenticate, this is expected behavior. For the fastest experience, consider using libsecret (system keyring) or KeePass as your primary backend.
 
 ---
 
@@ -112,4 +112,5 @@ This removes cached credentials from SSH Pilot's memory. It does not delete entr
 
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Backup](Backup) -- Save and restore your settings
+- [Bitwarden & Vaultwarden](Bitwarden) -- Cloud vault setup
 - [Connections](Connections) -- Configure authentication per server

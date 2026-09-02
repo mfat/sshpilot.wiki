@@ -91,10 +91,11 @@ SSH Pilot uses its own terminal settings. To match your regular terminal:
 
 ### Changes to `~/.ssh/config` are not showing up
 
-SSH Pilot reads your SSH config when it starts. If you edit the file while SSH Pilot is running:
+SSH Pilot watches your SSH config through its daemon. External edits are usually picked up automatically after a short debounce. If the sidebar still looks stale:
 
-1. Close and reopen SSH Pilot, or
-2. The changes will be picked up on the next connection attempt
+1. Wait a moment and check again, or
+2. Close and reopen SSH Pilot, or
+3. Connect once -- the next connection attempt uses the refreshed config
 
 ---
 
@@ -133,7 +134,7 @@ If the SFTP connection drops or times out on slow networks:
 
 ---
 
-## Docker Manager Issues
+## Docker Console Issues
 
 ### "Cannot connect to Docker daemon"
 

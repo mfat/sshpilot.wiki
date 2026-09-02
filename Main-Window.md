@@ -49,7 +49,7 @@ The large center area is your workspace. It uses a tabbed interface where each t
 - A terminal session (SSH or local)
 - A split view with multiple terminals
 - A file manager
-- A plugin page (e.g., Docker manager)
+- A plugin page (e.g., Docker Console)
 
 ---
 
@@ -57,9 +57,8 @@ The large center area is your workspace. It uses a tabbed interface where each t
 
 When you first open SSH Pilot (or close all tabs), you will see the Start Page (accessed with the "home" icon). It provides:
 
-- Omnisearch - a versatile seach box that can look up connections, tools and settings, and even run ssh commands.
-- A search box (omni-search) in the center
-- Recently used connection
+- **Omni-search** -- a search box that finds connections, tools, and settings, and can run SSH commands
+- Recently used connections
 - Pinned connections
 - Links to documentation and help
 
@@ -99,7 +98,7 @@ The omni-search is a global search that finds connections, commands, and actions
 ### Opening omni-search
 
 - **Double-tap Shift** (`Shift+Shift`) -- the default shortcut
-- Or assign a custom shortcut in **Settings > Shortcuts > Omnisearch**
+- Or assign a custom shortcut in **Settings > Shortcuts > Omni-search**
 
 When the start page is visible, the omni-search is already docked in the center -- just start typing.
 
@@ -165,4 +164,5 @@ The first tab (labeled "Start") is pinned and cannot be closed. It always shows 
 
 - [Connections](Connections) -- How to create, edit, and organize your servers
 - [Terminal](Terminal) -- Tabs, split view, and terminal features
+- [Omni-search](Omni-search) -- Global search for connections and actions
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference

@@ -7,8 +7,8 @@ SSH Pilot has a plugin system that lets you add new features, protocols, and too
 ## What Can Plugins Do?
 
 Plugins can:
-- Add new connection protocols (Telnet, Serial, Mosh, Docker, Kubernetes)
-- Add new UI pages and tabs (like the Docker Manager)
+- Add new connection protocols (Telnet, Serial, Mosh, Docker/Podman, Kubernetes)
+- Add new UI pages and tabs (like the Docker Console)
 - Add tools to the Tools menu
 - React to events (when you connect, disconnect, or change settings)
 - Run commands on your server
@@ -18,19 +18,21 @@ Plugins can:
 
 ## Built-in Plugins
 
-SSH Pilot comes with several plugins already installed:
+SSH Pilot ships with these built-in plugins:
 
-| Plugin | What it does |
-|--------|--------------|
-| **SSH Protocol** | Standard SSH connections (always enabled) |
-| **Telnet Protocol** | Telnet connections |
-| **Serial Protocol** | Serial port connections |
-| **Mosh Protocol** | Mobile Shell (UDP-based, works on poor connections) |
-| **Docker Protocol** | Docker exec sessions |
-| **Kubernetes Protocol** | Kubernetes exec sessions |
-| **Docker Manager** | Full Docker container management GUI |
+| Plugin | What it does | Default |
+|--------|--------------|---------|
+| **SSH Protocol** | Standard SSH connections (required) | Always on |
+| **Telnet Protocol** | Telnet connections | On |
+| **Serial Protocol** | Serial port connections | On |
+| **Mosh Protocol** | Mobile Shell (UDP-based, works on poor connections) | On |
+| **Docker/Podman Protocol** | Exec sessions into containers | On |
+| **Kubernetes Protocol** | `kubectl exec` sessions | On |
+| **Docker Console** | Full Docker container management GUI | **Off** (opt-in) |
 
-These are enabled by default and cannot be removed.
+Built-in plugins cannot be uninstalled. You can disable optional ones in **Settings > Plugins**. The SSH protocol cannot be disabled.
+
+> **Docker Console** is off by default. Enable it under **Settings > Plugins**, then see [Docker](Docker). For Telnet, Serial, Mosh, Docker exec, and Kubernetes connections, see [Protocols](Protocols).
 
 ---
 
@@ -62,7 +64,7 @@ From **Settings > Plugins**, you can:
 | Enable a plugin | Toggle the switch to ON |
 | Disable a plugin | Toggle the switch to OFF |
 | View plugin info | Click the info button |
-| Remove a plugin | Click the remove button |
+| Remove a plugin | Click the remove button (user-installed plugins only) |
 | Install a new plugin | Click **Install from File** |
 
 ---
@@ -141,6 +143,8 @@ The source code includes example plugins:
 
 ## Next Steps
 
+- [Protocols](Protocols) -- Use built-in non-SSH connection types
+- [Docker](Docker) -- Enable and use the Docker Console
 - [Settings](Settings) -- Manage plugins from the settings
 - [Connections](Connections) -- Plugins can add new connection types
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems

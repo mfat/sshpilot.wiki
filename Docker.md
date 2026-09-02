@@ -165,5 +165,7 @@ If your user needs `sudo` to run Docker commands, SSH Pilot will prompt for your
 ## Next Steps
 
 - [Connections](Connections) -- Set up SSH connections to your servers
+- [Protocols](Protocols) -- Docker/Podman exec connections vs this console
+- [Plugins](Plugins) -- Enable or disable the Docker Console plugin
 - [Terminal](Terminal) -- Work with multiple terminals
 - [File Manager](File-Manager) -- Transfer files to and from containers

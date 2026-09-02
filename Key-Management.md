@@ -43,7 +43,7 @@ Your new key pair is created. The public key (`.pub` file) can now be deployed t
 The easiest way to enable passwordless login is to copy your public key to the server.
 
 ### Step 1 -- Open the Copy Key Dialog
-- Right-click a server in the sidebar and select **Copy SSH Key to Server**
+- Right-click a server in the sidebar and select **Copy Key to Server**
 - Or press `Ctrl+Shift+K` (`Cmd+Shift+K` on macOS)
 
 ### Step 2 -- Choose Your Key

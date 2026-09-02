@@ -33,7 +33,7 @@ If your sidebar is empty, continue to Step 3 to add a new server.
    - **Name**: A friendly name for this server (e.g., "My Web Server")
    - **Hostname**: The server's IP address or domain (e.g., `192.168.1.100` or `example.com`)
    - **Username**: Your login name on the server (e.g., `root` or `ubuntu`)
-4.Configure authentication: You can coose your prefered authentication method
+4. Configure authentication: choose your preferred authentication method
 5. Click **Save** (or press `Ctrl+S` / `Cmd+S`)
 
 The new connection will appear in your sidebar.
@@ -65,7 +65,7 @@ Now that you are connected, try these common actions:
 - Click the terminal icon in the header, or press `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) to open a terminal on your own machine
 
 ### Search your connections
-- Press `Ctrl+F` (`Cmd+F` on macOS) and type to filter the sidebar list. You can also press Shift twice to fire up Omnisearch.
+- Press `Ctrl+F` (`Cmd+F` on macOS) and type to filter the sidebar list. You can also press Shift twice to open Omni-search.
 
 ---
 
@@ -73,5 +73,7 @@ Now that you are connected, try these common actions:
 
 - [Main Window](Main-Window) -- Learn about the interface layout
 - [Connections](Connections) -- Create, edit, and organize servers
+- [Groups](Groups) -- Organize servers into folders
 - [Terminal](Terminal) -- Master tabs, split view, and broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files
+- [Keyboard Quick Reference](Keyboard-Quick-Reference) -- Speed up daily use

@@ -2,6 +2,8 @@
 
 **SSH Pilot** is a modern SSH and SFTP client for Linux and macOS. It gives you a beautiful graphical interface for managing your servers while using your system's native OpenSSH under the hood -- so every advanced SSH feature just works.
 
+> These docs describe the current SSH Pilot release. For release notes, see [GitHub Releases](https://github.com/mfat/sshpilot/releases).
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/main-window.png" alt="SSH Pilot main window" width="90%" /><br/>
 <em>Sidebar, terminal, and SFTP panes in one window</em>
@@ -11,10 +13,9 @@
 
 ## Why SSH Pilot? I can use SSH from the commandline!
 
-SSH Pilot is designed to work with your existing SSH workflow, not replace it. It uses your ssh_config file as the authoritative source of truth, ensuring full compatibility with standard SSH tools. Changes made directly to ssh_config automatically appear in SSH Pilot, while edits made in SSH Pilot are seamlessly synchronized back to the file.
+SSH Pilot is designed to work with your existing SSH workflow, not replace it. It uses your ssh_config file as the authoritative source of truth, ensuring full compatibility with standard SSH tools. Edits made in SSH Pilot are written back to `~/.ssh/config`. Changes you make directly in the file are picked up by SSH Pilot's config watcher (you may need to wait a moment, or reconnect, for the sidebar to refresh).
 
-
-Here is a practical example: 
+Here is a practical example:
 
 Imagine you manage several servers and already have them defined in your ~/.ssh/config file:
 
@@ -28,7 +29,7 @@ Host db-prod
     User postgres
 ```
 
-SSH Pilot automatically discovers these entries and displays them in its interface. If you later add a new host using your favorite text editor, it immediately appears in SSH Pilot. Likewise, if you change the username or hostname from within SSH Pilot, the corresponding entry in ~/.ssh/config is updated automatically.
+SSH Pilot discovers these entries and displays them in its interface. If you later add a new host using your favorite text editor, SSH Pilot reloads the config and shows the new host. Likewise, if you change the username or hostname from within SSH Pilot, the corresponding entry in ~/.ssh/config is updated automatically.
 
 This means you can seamlessly switch between SSH Pilot and the commandline, while benefiting from SSH Pilot's graphical management, organization, and productivity features. There is no separate database to maintain and no need to keep multiple configurations in sync—your existing SSH configuration remains the single source of truth.
 
@@ -43,10 +44,10 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | **Tabbed Terminal** | Open multiple SSH sessions in tabs, just like a web browser |
 | **Split View** | View multiple terminals side by side in a resizable grid |
 | **SFTP File Manager** | Dual-pane file browser for drag-and-drop uploads and downloads |
-| **SCP Transfers** | Quick upload or download of individual files |
+| **SCP Transfers** | Legacy quick upload or download of individual files |
 | **Key Management** | Generate SSH keys and copy them to servers (ssh-copy-id) |
-| **Credential Storage** | Choose between with libsecret, KeePass, Bitwarden, and pass |
-| **Docker Manager** | Manage remote Docker containers over SSH |
+| **Credential Storage** | Choose between libsecret, KeePass, Bitwarden, and pass |
+| **Docker Console** | Manage remote Docker containers over SSH |
 | **Command Snippets** | Save and reuse frequently run commands |
 | **Groups & Colors** | Organize servers into color-coded groups |
 | **Keyboard Shortcuts** | Fully customizable shortcuts for power users |
@@ -65,15 +66,21 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 
 **Explore more:**
 
+- [Main Window](Main-Window) -- Layout, start page, and tabs
 - [Connections](Connections) -- Create, edit, and organize your servers
+- [Groups](Groups) -- Color-coded folders and nested groups
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files visually
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Credentials](Credentials) -- Store passwords securely
+- [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync
+- [Omni-search](Omni-search) -- Find connections, commands, and actions
 - [Docker](Docker) -- Manage containers over SSH
+- [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, and Kubernetes
 - [Snippets](Snippets) -- Save and run common commands
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Every shortcut at your fingertips
 - [Settings](Settings) -- Customize SSH Pilot to your liking
+- [Isolated Mode](Isolated-Mode) -- Keep SSH Pilot separate from `~/.ssh`
 - [Backup](Backup) -- Save and restore your settings
 - [Plugins](Plugins) -- Extend SSH Pilot with add-ons
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems

@@ -179,7 +179,7 @@ The native GTK4 terminal widget. This is the default on macOS and the fallback o
 
 ### PyXterm.js
 
-An embedded xterm.js terminal running inside a WebKit 6 view. This is available on Linux only (not macOS, because WebKit is Linux-only).
+An embedded xterm.js terminal running inside a WebKitGTK 6 view. This is available on Linux only (not macOS, because WebKitGTK is not used on the macOS build).
 
 - Better compatibility with modern terminal applications (htop, vim, tmux, mc)
 - Supports multiple character encodings (selectable in Settings)

@@ -37,13 +37,18 @@ Groups can contain other groups, creating a tree structure.
 
 ### Creating a subgroup
 
-1.Drag a connection and drop it into another group.
+1. Drag a group header onto another group header
+2. The dragged group becomes a subgroup of the target
+
+You can also drag a group into a gap inside another group's tree (see Drag and Drop below).
 
 ### Ungrouping a subgroup
 
 - Right-click the subgroup header
 - Select **Ungroup**
 - The subgroup moves to the top level
+
+Dragging a subgroup to the sidebar root also ungroups it.
 
 ---
 

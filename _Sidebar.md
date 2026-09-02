@@ -13,6 +13,7 @@
 - [Snippets](Snippets)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Docker](Docker)
+- [Protocols](Protocols)
 - [Bitwarden & Vaultwarden](Bitwarden)
 - [Settings](Settings)
 - [Isolated Mode](Isolated-Mode)

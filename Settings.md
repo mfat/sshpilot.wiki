@@ -109,9 +109,9 @@ See [Keyboard Shortcuts](Keyboard-Shortcuts) for the complete reference.
 ### Appearance
 - **Color display mode** -- How group colors appear in the sidebar:
   - Colored rows -- Entire row has a colored background
-  - Color badges -- Small colored dot next to the name
+  - Color badges -- Small colored badge next to the name
   - Accent bars -- Colored bar on the left edge
-  - Color dots -- Circular colored badge
+  - Color dots -- Small colored dot next to the name
 - **Use group color for child rows** -- Connections inherit their group's color
 - **Show group color in tabs** -- Terminal tabs show a colored indicator matching the group
 - **Use group color in terminal backgrounds** -- Tint the terminal background with the group color
@@ -171,9 +171,9 @@ View and manage installed plugins:
 - Enable or disable plugins with the toggle switch
 - Install new plugins from file
 - View plugin information
-- Remove plugins
+- Remove user-installed plugins
 
-See [Plugins](Plugins) for more details.
+**Docker Console** is disabled by default -- turn it on here when you need it. See [Plugins](Plugins), [Docker](Docker), and [Protocols](Protocols).
 
 ---
 

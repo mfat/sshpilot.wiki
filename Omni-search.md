@@ -9,7 +9,7 @@ Omni-search is the fastest way to do anything in SSH Pilot. One search box, ever
 | Method | Shortcut |
 |--------|----------|
 | Double-tap Shift | `Shift+Shift` |
-| Custom shortcut | Settings > Shortcuts > Omnisearch |
+| Custom shortcut | Settings > Shortcuts > Omni-search |
 
 When the start page is visible, the search box is already visible in the center -- no shortcut needed. Just start typing.
 

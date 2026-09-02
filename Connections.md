@@ -232,7 +232,7 @@ Select multiple connections with `Ctrl+click` (or `Cmd+click` on macOS), then ri
 To see exactly how OpenSSH will connect to a server:
 
 1. Right-click the connection
-2. Select **View Effective Config**
+2. Select **Verify Configuration**
 
 This shows the resolved configuration as if you ran `ssh -G <hostname>`.
 
@@ -244,3 +244,5 @@ This shows the resolved configuration as if you ran `ssh -G <hostname>`.
 - [File Manager](File-Manager) -- Browse and transfer files
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Credentials](Credentials) -- Store passwords securely
+- [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, Kubernetes
+- [Groups](Groups) -- Organize connections into folders
