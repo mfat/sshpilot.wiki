@@ -6,11 +6,10 @@ Groups let you organize your connections into folders in the sidebar. Groups can
 
 ## Creating a Group
 
-1. Click the **+** button in the sidebar header
-2. Select **New Group**
-3. Type a name
-4. Optionally pick a color
-5. Click **Create**
+1. Click the **New Group** button in the sidebar header
+2. Type a name
+3. Optionally pick a color
+4. Click **Create**
 
 The new group appears at the bottom of the sidebar.
 
@@ -38,9 +37,7 @@ Groups can contain other groups, creating a tree structure.
 
 ### Creating a subgroup
 
-1. Create a new group
-2. In the edit dialog, set the **Parent Group** field
-3. The subgroup appears indented under its parent
+1.Drag a connection and drop it into another group.
 
 ### Ungrouping a subgroup
 
@@ -131,7 +128,6 @@ Right-click a group header for these actions:
 ## Middle-Click
 
 - **Middle-click a group** -- opens all connections in that group, each in a new tab
-- **Middle-click a connection** -- opens that connection in a new tab
 
 ---
 
@@ -140,4 +136,3 @@ Right-click a group header for these actions:
 - **Colors propagate**: Turn on "Use Group Color for Child Rows" to color an entire branch of your hierarchy with one color
 - **Quick access**: Middle-click a group to open all its servers at once
 - **Nesting limit**: There is no limit to nesting depth, but 2-3 levels is usually enough
-- **Ungrouping**: Deleting a group does not delete its connections -- they just move to the top level
