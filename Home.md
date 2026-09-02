@@ -89,6 +89,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Isolated Mode](Isolated-Mode) -- Keep SSH Pilot separate from `~/.ssh`
 - [Backup](Backup) -- Save and restore your settings
 - [Plugins](Plugins) -- Extend SSH Pilot with add-ons
+- [FAQ](FAQ) -- Common questions, short answers
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems
 
 ---

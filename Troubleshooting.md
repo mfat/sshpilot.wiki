@@ -2,6 +2,8 @@
 
 Solutions to the most common issues with SSH Pilot.
 
+For broader “how does this work?” questions, see the [FAQ](FAQ).
+
 ---
 
 ## Connection Issues
@@ -198,6 +200,7 @@ Go to [GitHub Issues](https://github.com/mfat/sshpilot/issues) and:
 
 ## Next Steps
 
+- [FAQ](FAQ) -- Common questions, short answers
 - [Settings](Settings) -- Customize SSH Pilot
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference
 - [Known Hosts](Known-Hosts) -- Fix host key verification failures

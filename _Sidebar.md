@@ -24,4 +24,5 @@
 - [Isolated Mode](Isolated-Mode)
 - [Backup](Backup)
 - [Plugins](Plugins)
+- [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)

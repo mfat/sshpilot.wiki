@@ -79,3 +79,4 @@ Now that you are connected, try these common actions:
 - [Terminal](Terminal) -- Master tabs, split view, and broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files
 - [Keyboard Quick Reference](Keyboard-Quick-Reference) -- Speed up daily use
+- [FAQ](FAQ) -- Common questions, short answers
