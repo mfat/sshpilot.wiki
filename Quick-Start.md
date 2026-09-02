@@ -62,11 +62,11 @@ You are now connected to your server.
 
 Now that you are connected, try these common actions:
 
-### Open a second connection
-- Double-click another server in the sidebar, or press `Ctrl+Enter` to force a new tab for the same server
+### Open a new connection to the same server
+- Middle click the connection or select it and press `Ctrl+Enter` to force a new tab for the same server
 
 ### Open the file manager
-- Press `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) to open the SFTP file manager for the current connection
+- Hover mouse pointer over the connection until a folder icon appears. Click it or press `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) to open the SFTP file manager for the current connection
 
 ### Open a local terminal
 - Press `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) to open a terminal on your own machine
