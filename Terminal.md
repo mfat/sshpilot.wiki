@@ -8,7 +8,7 @@ SSH Pilot's terminal is where you interact with your servers. It supports tabs, 
 
 - **SSH connection** -- Double-click a server in the sidebar, or select it and press `Enter`
 - **Local terminal** -- Press `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS), or click the local terminal button in the header bar
-- **New tab for same server** -- Press `Ctrl+Enter` (`Cmd+Enter` on macOS)
+- **New tab for same server** -- Press `Ctrl+Enter` (`Cmd+Enter` on macOS). You can do the same thing by a middle-click or 3-finger tap.
 
 Each connection opens in its own tab at the top of the window.
 
@@ -21,10 +21,10 @@ Each connection opens in its own tab at the top of the window.
 - Press `Ctrl+Page Down` / `Ctrl+Page Up` to go to the next/previous tab
 
 ### Closing a tab
-- Click the **x** on the tab, or press `Ctrl+Shift+W` (`Cmd+Shift+W` on macOS)
+- Click the **x** on the tab, or press `Ctrl+Shift+W` (`Cmd+Shift+W` on macOS). You can also close a tab by middle-clicking it.
 
 ### Renaming a tab
-- Right-click the tab and select **Rename**
+- Right-click the tab and select **Rename** - Double clicking a tab title also allows you to rename.
 - Type a new name and press Enter
 
 ### Moving tabs
@@ -62,13 +62,11 @@ Split view lets you view multiple terminals side by side in a grid. This is grea
 
 This works with both single connections and groups. Dragging a group opens all its connections in the split view.
 
-**Method 4 -- Drag a tab:**
-1. Drag a tab to the edge of the window or another tab to split
 
 ### Layout options
 
 Split view supports two layouts:
-- **Side by side** -- Terminals arranged in columns
+- **Side by side** -- Terminals arranged in columns - This turns into a grid automatically if you open more than 2 tabs.
 - **Top and bottom** -- Terminals arranged in rows
 
 Toggle between layouts using the buttons in the split view header.
