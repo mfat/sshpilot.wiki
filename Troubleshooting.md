@@ -1,0 +1,200 @@
+# Troubleshooting
+
+Solutions to the most common issues with SSH Pilot.
+
+---
+
+## Connection Issues
+
+### Connection fails but `ssh user@host` works in the terminal
+
+This is usually the graphical password dialog (Askpass) failing to display.
+
+**How to fix:**
+
+1. Open a terminal and run SSH Pilot in verbose mode:
+   ```bash
+   sshpilot --verbose
+   ```
+2. Try connecting to the failing server
+3. Look at the log output for lines starting with `ASKPASS:` -- they will tell you why it failed
+
+You can also check the askpass log directly:
+```bash
+cat $XDG_RUNTIME_DIR/sshpilot-askpass.log
+```
+
+Common causes:
+- Wayland/X11 environment variables not passed to the daemon
+- Display server not available
+
+---
+
+### "Host key verification failed"
+
+The server's host key has changed or is not yet trusted.
+
+**How to fix:**
+1. Go to **Tools > Known Hosts**
+2. Find the old entry for that server
+3. Remove it
+4. Try connecting again -- SSH Pilot will ask you to accept the new key
+
+---
+
+### Connection is slow to establish
+
+If the first connection is slow but subsequent ones are fast, SSH multiplexing may help:
+
+1. Open **Preferences > SSH Options**
+2. Enable **SSH Multiplexing (ControlMaster)**
+3. Connections after the first one will reuse the existing connection and open instantly
+
+---
+
+## Terminal Issues
+
+### Text expander (Espanso, etc.) does not work
+
+SSH Pilot captures keyboard shortcuts before they reach the terminal. This can interfere with text expanders.
+
+**How to fix:**
+1. Go to **Preferences > Terminal > Keyboard**
+2. Enable **Terminal Shortcut Pass-through**
+
+This disables all SSH Pilot keyboard shortcuts and passes keys directly to the terminal.
+
+---
+
+### Function keys (F10, F9, etc.) do not work in remote programs
+
+Some programs like `htop` (F10) and `mc` (F9) use function keys that SSH Pilot may capture.
+
+**How to fix:**
+- **F10** -- Not bound by SSH Pilot. GTK's default accelerator is cleared, so F10 should work.
+- **F9** (sidebar) and **F11** (fullscreen) -- Unassign them in **Preferences > Shortcuts** or enable Terminal Pass-through mode.
+
+---
+
+### Terminal looks different from my regular terminal
+
+SSH Pilot uses its own terminal settings. To match your regular terminal:
+
+1. Go to **Preferences > Terminal > Appearance**
+2. Choose the same font you use in your regular terminal
+3. Pick a matching color scheme
+
+---
+
+## SSH Config Issues
+
+### Changes to `~/.ssh/config` are not showing up
+
+SSH Pilot reads your SSH config when it starts. If you edit the file while SSH Pilot is running:
+
+1. Close and reopen SSH Pilot, or
+2. The changes will be picked up on the next connection attempt
+
+---
+
+### Hostname shows a different IP than expected
+
+SSH Pilot uses `ssh -G <hostname>` to resolve the actual connection details. This is the definitive source.
+
+To check what OpenSSH resolves:
+```bash
+ssh -G your-hostname | grep hostname
+```
+
+If this shows a different result than expected, the issue is in your SSH config, not SSH Pilot.
+
+---
+
+## File Manager Issues
+
+### Permission denied in the SFTP file manager
+
+The file manager uses the permissions of the user you connected as. If you connect as a standard user, you cannot modify system files (`/etc/`, `/var/`, etc.).
+
+**Workaround:**
+- Connect as a user with the right permissions, or
+- Use the terminal tab with `sudo` for privileged operations
+
+---
+
+### SFTP connection times out
+
+If the SFTP connection drops or times out on slow networks:
+
+1. Open **Preferences > File Management**
+2. Increase the **SFTP keepalive interval** (e.g., 30 seconds)
+3. Increase the **SFTP connection timeout** (e.g., 60 seconds)
+
+---
+
+## Docker Manager Issues
+
+### "Cannot connect to Docker daemon"
+
+1. Make sure Docker is running on the server:
+   ```bash
+   systemctl status docker
+   ```
+2. Make sure your user is in the `docker` group:
+   ```bash
+   groups
+   ```
+   Look for `docker` in the output.
+
+### "Permission denied" when managing containers
+
+Add your user to the docker group:
+```bash
+sudo usermod -aG docker $USER
+```
+Then log out and back in.
+
+---
+
+## Backup Issues
+
+### Backup import fails
+
+- Make sure you are importing a backup made with the same or older version of SSH Pilot
+- Check that the backup file is not corrupted
+
+---
+
+## Reporting Bugs
+
+If you encounter a bug, please report it with diagnostic information:
+
+### Step 1 -- Generate diagnostics
+Run SSH Pilot with the diagnostics flag:
+```bash
+sshpilot --diagnostics
+```
+
+This creates a `.zip` file containing sanitized logs (no passwords or private keys are included).
+
+### Step 2 -- Open an issue
+Go to [GitHub Issues](https://github.com/mfat/sshpilot/issues) and:
+1. Describe the problem
+2. Attach the diagnostics `.zip` file
+3. Include your OS and SSH Pilot version
+
+---
+
+## Getting Help
+
+- **Documentation** -- Press `F1` in SSH Pilot to open this wiki
+- **Telegram** -- Join the community at [t.me/sshpilot](https://t.me/sshpilot)
+- **GitHub** -- [github.com/mfat/sshpilot](https://github.com/mfat/sshpilot)
+
+---
+
+## Next Steps
+
+- [Preferences](Preferences) -- Customize SSH Pilot
+- [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference
+- [Main Window](Main-Window) -- Understand the interface layout

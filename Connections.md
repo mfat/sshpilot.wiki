@@ -1,0 +1,182 @@
+# Connections
+
+This guide covers everything about creating, editing, organizing, and managing your SSH connections in SSH Pilot.
+
+---
+
+## How Connections Work
+
+SSH Pilot reads your existing `~/.ssh/config` file to discover servers. When you connect, it uses your system's native OpenSSH client. This means every SSH feature you use in the terminal -- `ProxyJump`, custom keys, port forwarding -- works automatically in SSH Pilot.
+
+---
+
+## Creating a New Connection
+
+### Step 1 -- Open the Connection Editor
+
+Click the **+** button at the top of the sidebar, or press `Ctrl+Shift+N` (`Cmd+N` on macOS).
+
+### Step 2 -- Fill in the Details
+
+The connection editor has several tabs. At minimum, fill in the **General** tab:
+
+| Field | What to enter | Example |
+|-------|---------------|---------|
+| **Name** | A friendly nickname | `My Web Server` |
+| **Hostname** | Server IP or domain | `192.168.1.100` or `example.com` |
+| **Username** | Your login name | `ubuntu` or `root` |
+| **Port** | SSH port (default: 22) | `22` |
+
+### Step 3 -- Save
+
+Click **Save** or press `Ctrl+S` (`Cmd+S` on macOS). The connection appears in your sidebar.
+
+---
+
+## Editing a Connection
+
+1. Right-click the connection in the sidebar
+2. Select **Edit Connection**
+3. Make your changes
+4. Click **Save**
+
+---
+
+## Connection Editor Tabs
+
+The connection editor has several tabs for advanced configuration:
+
+### Authentication
+
+Choose how SSH Pilot logs in to the server:
+
+- **Password** -- Enter and save a password (stored securely in your credential manager)
+- **Public Key** -- Select an SSH key file for key-based authentication
+- **Certificate** -- Optionally provide a certificate file
+- **PKCS#11 Provider** -- For hardware security keys (YubiKey, etc.)
+
+### Forwarding
+
+Configure what gets forwarded through the SSH connection:
+
+- **Agent Forwarding** -- Forward your SSH agent to the remote server
+- **X11 Forwarding** -- Forward X11 display for graphical apps
+- **Port Forwarding** -- Set up local, remote, or dynamic (SOCKS) port forwards
+
+### Proxy
+
+Set up multi-hop connections using `ProxyJump`:
+
+1. Click **Add Proxy Hop**
+2. Select an existing connection as the jump host
+3. Add multiple hops if needed
+
+### Advanced
+
+For power users:
+
+- **Pre-command** -- Command to run before connecting
+- **Local command** -- Command to run on your machine after connecting
+- **Remote command** -- Command to run on the server after connecting
+- **Extra SSH config** -- Additional SSH options for this connection
+- **Aliases** -- Alternative hostnames for this connection
+
+---
+
+## Organizing Connections
+
+### Groups
+
+Groups let you organize connections into folders:
+
+1. Right-click a connection in the sidebar
+2. Select **Move to Group** > **New Group**
+3. Enter a group name and pick a color
+
+**Tips:**
+- Groups can be nested (group within a group)
+- You can drag connections between groups
+- Right-click a group to rename it, change its color, or collapse it
+
+### Colors
+
+Each group can have a color (red, blue, green, orange, purple, cyan, or gray). The color appears as:
+- A badge next to the group name
+- A colored bar behind connections in that group
+- Optionally, a tinted terminal background
+
+Configure group colors in **Preferences > Groups**.
+
+### Tags
+
+Tags create virtual groups without moving connections:
+
+1. Right-click a connection
+2. Select **Add Tag**
+3. Enter a tag name
+
+Tags appear as filter buttons in the sidebar. Click a tag to show only connections with that tag.
+
+---
+
+## Sorting Connections
+
+Click the sort button at the bottom of the sidebar to cycle through sort modes:
+
+- **Manual** -- Your custom order (drag to reorder)
+- **Alphabetical** -- Sort by name
+- **By Host** -- Sort by hostname
+- **By Group** -- Group connections together
+
+---
+
+## Searching Connections
+
+Press `Ctrl+F` (`Cmd+F` on macOS) to focus the sidebar search bar. Type to filter connections by name, hostname, or tags.
+
+You can also use the **Omni-search** by pressing `Shift+Shift` (double-tap Shift) to search connections, snippets, and actions all at once.
+
+---
+
+## Deleting Connections
+
+1. Right-click the connection in the sidebar
+2. Select **Delete**
+3. Confirm the deletion
+
+You can also select multiple connections with `Ctrl+click` and press `Delete` to remove them all at once.
+
+---
+
+## Opening Files on the Server
+
+Right-click a connection to access:
+
+- **Open Terminal** -- Connect in a new terminal tab
+- **Open in New Tab** -- Force a new tab for this connection
+- **Remote File Manager** -- Open the SFTP file manager
+- **Upload File (SCP)** -- Upload a file to the server
+- **Download File (SCP)** -- Download a file from the server
+- **Copy SSH Key to Server** -- Deploy your public key (ssh-copy-id)
+- **Manage Docker Containers** -- Open the Docker manager
+- **Edit Connection** -- Open the connection editor
+
+---
+
+## Viewing Effective SSH Config
+
+To see exactly how OpenSSH will connect to a server:
+
+1. Right-click the connection
+2. Select **View Effective Config**
+
+This shows the resolved configuration as if you ran `ssh -G <hostname>`.
+
+---
+
+## Next Steps
+
+- [Terminal](Terminal) -- Tabs, split view, broadcast mode
+- [File Manager](File-Manager) -- Browse and transfer files
+- [Key Management](Key-Management) -- Generate and deploy SSH keys
+- [Credentials](Credentials) -- Store passwords securely

@@ -1,0 +1,84 @@
+# Quick Start
+
+This guide walks you through connecting to your first server in under a minute.
+
+---
+
+## What You Need
+
+- SSH Pilot installed ([Installation](Installation))
+- A server with SSH enabled (most Linux servers have this by default)
+- Your server's hostname or IP address
+- Your username and password (or SSH key)
+
+---
+
+## Step 1 -- Launch SSH Pilot
+
+Open SSH Pilot from your application menu (Linux) or Applications folder (macOS).
+
+You will see the main window with a sidebar on the left and a welcome page in the center.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/main-window.png" alt="Main window" width="90%" />
+</p>
+
+---
+
+## Step 2 -- Discover Existing Servers
+
+If you already have servers defined in your `~/.ssh/config` file, they will appear automatically in the sidebar. No setup needed.
+
+If your sidebar is empty, continue to Step 3 to add a new server.
+
+---
+
+## Step 3 -- Add a New Connection
+
+1. Click the **+** button at the top of the sidebar (or press `Ctrl+Shift+N` / `Cmd+N` on macOS)
+2. A connection editor dialog will open
+3. Fill in the details:
+   - **Name**: A friendly name for this server (e.g., "My Web Server")
+   - **Hostname**: The server's IP address or domain (e.g., `192.168.1.100` or `example.com`)
+   - **Username**: Your login name on the server (e.g., `root` or `ubuntu`)
+4. Click **Save** (or press `Ctrl+S` / `Cmd+S`)
+
+The new connection will appear in your sidebar.
+
+---
+
+## Step 4 -- Connect
+
+1. Double-click the server in the sidebar, or select it and press `Enter`
+2. A new terminal tab will open in the main window
+3. If the server requires a password, SSH Pilot will show a secure dialog asking for it
+4. If you check "Save password", SSH Pilot will remember it for next time
+
+You are now connected to your server.
+
+---
+
+## Step 5 -- Try the Basics
+
+Now that you are connected, try these common actions:
+
+### Open a second connection
+- Double-click another server in the sidebar, or press `Ctrl+Enter` to force a new tab for the same server
+
+### Open the file manager
+- Press `Ctrl+Shift+O` (`Cmd+Shift+O` on macOS) to open the SFTP file manager for the current connection
+
+### Open a local terminal
+- Press `Ctrl+Shift+T` (`Cmd+Shift+T` on macOS) to open a terminal on your own machine
+
+### Search your connections
+- Press `Ctrl+F` (`Cmd+F` on macOS) and type to filter the sidebar list
+
+---
+
+## What's Next?
+
+- [Main Window](Main-Window) -- Learn about the interface layout
+- [Connections](Connections) -- Create, edit, and organize servers
+- [Terminal](Terminal) -- Master tabs, split view, and broadcast mode
+- [File Manager](File-Manager) -- Browse and transfer files
