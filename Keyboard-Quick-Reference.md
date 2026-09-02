@@ -1,20 +1,17 @@
 # Keyboard Quick Reference
 
-This page is your cheat sheet for navigating SSH Pilot at full speed. Learn the core flow, then add the shortcuts that matter to you.
-
----
+SSH Pilot has been designed with streamlined keyboard navigation in mind. When you launch the app, here's how you can quickly connect to any server:
 
 ## The 3-Second Connection
 
-The fastest way to connect to a server:
+1. Launch SSH Pilot
+2. Start typing a server's alias, hostname or IP address. (You do NOT need to click search or type any shortcuts.)
+3. Search is done automatically, and you can press Enter to connect to the first matching entry.
 
-1. Launch SSH Pilot -- the search box is already focused
-2. Type a few letters of the server name
-3. Press `Enter`
+## Search from anywhere
 
-You are connected. No mouse needed.
-
-This works on the start page and from omni-search (`Shift+Shift`) at any time.
+To connect to another server, press Ctrl+F or the Shift key twice.
+To access Settings, SSH config editor or any other tool, press Shift twice.
 
 ---
 
