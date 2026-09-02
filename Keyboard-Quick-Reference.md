@@ -152,6 +152,8 @@ Open with `Shift+Shift` (double-tap Shift). Type to search:
 
 Use `Arrow Up`/`Down` to navigate, `Enter` to select, `Escape` to close.
 
+> **[Full Omni-search guide](Omni-search)** -- detailed examples, ranking, and tips.
+
 ---
 
 ## Tips for Speed

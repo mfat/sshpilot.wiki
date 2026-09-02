@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Keyboard Quick Reference](Keyboard-Quick-Reference)
+- [Omni-search](Omni-search)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Main Window](Main-Window)
