@@ -192,8 +192,36 @@ See [Snippets](Snippets) for how to create and manage snippets (done in the snip
 ## Advanced
 
 ### Operation Mode
-- **Default Mode** -- Uses your `~/.ssh/config` file (recommended)
-- **Isolated Mode** -- SSH Pilot uses its own SSH config, connections, folders, and host keys. Passwords are shared with default mode. Use this for testing or if you want to keep SSH Pilot's configuration separate.
+
+SSH Pilot supports two operation modes. Select one by clicking the radio button.
+
+#### Default Mode (recommended)
+
+SSH Pilot reads and modifies your `~/.ssh/config` file directly. All hosts defined there appear in the sidebar. This is the standard mode for most users.
+
+Files used:
+- `~/.ssh/config` -- your SSH configuration
+- `~/.ssh/known_hosts` -- host key fingerprints
+- `~/.ssh/` -- your existing SSH keys
+
+#### Isolated Mode
+
+SSH Pilot uses its own separate SSH configuration, connections, folders, and host keys. Your `~/.ssh/config` is not touched.
+
+Files used (all owned by SSH Pilot):
+- Its own SSH config file
+- Its own known_hosts file
+- Its own connection list and groups
+
+**What is shared with Default Mode:**
+- Saved passwords and passphrases (stored in your credential manager)
+
+**When to use Isolated Mode:**
+- You want to keep SSH Pilot's configuration completely separate from your terminal SSH config
+- You are testing SSH Pilot and don't want it to modify your real SSH setup
+- You manage different sets of servers in SSH Pilot vs. the command line
+
+You can expand each mode row to see the exact file paths it uses.
 
 ### Application Behavior
 - **Confirm before disconnecting** -- Ask for confirmation before closing a terminal with an active connection

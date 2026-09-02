@@ -83,6 +83,17 @@ For power users:
 
 ---
 
+## Middle-Click Shortcuts
+
+You can use the middle mouse button for quick actions in the sidebar:
+
+- **Middle-click a connection** -- Opens the connection in a new tab (same as `Ctrl+Enter`)
+- **Middle-click a group** -- Opens all connections in that group, each in its own tab. If the group has many connections, you will be asked to confirm first.
+
+This works anywhere in the connection list without needing to open a context menu.
+
+---
+
 ## Organizing Connections
 
 ### Groups

@@ -138,12 +138,35 @@ Go to **Preferences > Terminal > Font** to choose your preferred monospace font.
 
 ## Terminal Backend
 
-SSH Pilot supports two terminal backends:
+SSH Pilot supports two terminal backends. You can switch between them in **Preferences > Terminal > Backend**.
 
-- **VTE** -- The default on macOS. A native GTK terminal widget.
-- **PyXterm.js** -- The default on Linux. An xterm.js terminal running in a WebKit view.
+### VTE (default)
 
-You can switch between them in **Preferences > Terminal > Backend**. PyXterm.js generally has better compatibility with modern terminal applications.
+The native GTK4 terminal widget. This is the default on macOS and the fallback on Linux.
+
+- Lightweight and fast
+- Native GTK4 integration
+- UTF-8 only (no encoding selector needed)
+- Best for most users
+
+### PyXterm.js
+
+An embedded xterm.js terminal running inside a WebKit 6 view. This is available on Linux only (not macOS, because WebKit is Linux-only).
+
+- Better compatibility with modern terminal applications (htop, vim, tmux, mc)
+- Supports multiple character encodings (selectable in Preferences)
+- Command autocomplete from local history and snippets
+- Slightly heavier than VTE (uses WebKit)
+
+**Requirements:** WebKit 6.0 and the xterm.js assets (bundled or from your system's `libjs-xterm` package).
+
+### Switching backends
+
+1. Open **Preferences > Terminal > Backend**
+2. Select your preferred backend
+3. If you have open terminal tabs, the change applies to new tabs only. Existing tabs keep their current backend.
+
+> **Note:** On macOS, only VTE is available. PyXterm.js will not appear as an option.
 
 ---
 
