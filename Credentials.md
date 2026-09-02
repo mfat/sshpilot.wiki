@@ -17,7 +17,7 @@ When you connect to a server:
 
 ## Choosing a Credential Backend
 
-Open **Preferences > Security** to choose where SSH Pilot stores credentials.
+Open **Settings > Security** to choose where SSH Pilot stores credentials.
 
 ### Available Backends
 
@@ -39,7 +39,7 @@ In **Automatic** mode, SSH Pilot probes for available backends and picks the bes
 
 ## Setting Up KeePass
 
-1. Open **Preferences > Security**
+1. Open **Settings > Security**
 2. Select **KeePass** as the backend
 3. Click **Browse** to select your `.kdbx` database file
 4. If your database uses a key file, browse for that too
@@ -52,7 +52,7 @@ Your credentials will now be stored in your KeePass database.
 
 ## Setting Up Bitwarden / Vaultwarden
 
-1. Open **Preferences > Security**
+1. Open **Settings > Security**
 2. Select **Bitwarden / Vaultwarden**
 3. If using a self-hosted Vaultwarden, enter your server URL
 4. Enter your API credentials (Client ID and Client Secret)
@@ -67,7 +67,7 @@ Your credentials will now be stored in your KeePass database.
 
 ## Setting Up pass
 
-1. Open **Preferences > Security**
+1. Open **Settings > Security**
 2. Select **pass**
 3. Ensure the `pass` command is installed and initialized on your system
 4. SSH Pilot will use your default GPG key for encryption
@@ -78,7 +78,7 @@ Your credentials will now be stored in your KeePass database.
 
 To automatically lock credentials after a period of inactivity:
 
-1. Open **Preferences > Security**
+1. Open **Settings > Security**
 2. Set the **Vault lock timeout** (in minutes)
 3. After this many minutes of inactivity, credentials will be locked and you will need to re-enter your master password
 
@@ -88,7 +88,7 @@ To automatically lock credentials after a period of inactivity:
 
 If you want to clear all saved credentials:
 
-1. Open **Preferences > Security**
+1. Open **Settings > Security**
 2. Click **Forget Saved Master Password**
 3. Confirm the action
 

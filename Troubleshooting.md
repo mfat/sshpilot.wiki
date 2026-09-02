@@ -47,7 +47,7 @@ The server's host key has changed or is not yet trusted.
 
 If the first connection is slow but subsequent ones are fast, SSH multiplexing may help:
 
-1. Open **Preferences > SSH Options**
+1. Open **Settings > SSH Options**
 2. Enable **SSH Multiplexing (ControlMaster)**
 3. Connections after the first one will reuse the existing connection and open instantly
 
@@ -60,7 +60,7 @@ If the first connection is slow but subsequent ones are fast, SSH multiplexing m
 SSH Pilot captures keyboard shortcuts before they reach the terminal. This can interfere with text expanders.
 
 **How to fix:**
-1. Go to **Preferences > Terminal > Keyboard**
+1. Go to **Settings > Terminal > Keyboard**
 2. Enable **Terminal Shortcut Pass-through**
 
 This disables all SSH Pilot keyboard shortcuts and passes keys directly to the terminal.
@@ -73,7 +73,7 @@ Some programs like `htop` (F10) and `mc` (F9) use function keys that SSH Pilot m
 
 **How to fix:**
 - **F10** -- Not bound by SSH Pilot. GTK's default accelerator is cleared, so F10 should work.
-- **F9** (sidebar, or `Cmd+B` on macOS) and **F11** (fullscreen) -- Unassign them in **Preferences > Shortcuts** or enable Terminal Pass-through mode.
+- **F9** (sidebar, or `Cmd+B` on macOS) and **F11** (fullscreen) -- Unassign them in **Settings > Shortcuts** or enable Terminal Pass-through mode.
 
 ---
 
@@ -81,7 +81,7 @@ Some programs like `htop` (F10) and `mc` (F9) use function keys that SSH Pilot m
 
 SSH Pilot uses its own terminal settings. To match your regular terminal:
 
-1. Go to **Preferences > Terminal > Appearance**
+1. Go to **Settings > Terminal > Appearance**
 2. Choose the same font you use in your regular terminal
 3. Pick a matching color scheme
 
@@ -127,7 +127,7 @@ The file manager uses the permissions of the user you connected as. If you conne
 
 If the SFTP connection drops or times out on slow networks:
 
-1. Open **Preferences > File Management**
+1. Open **Settings > File Management**
 2. Increase the **SFTP keepalive interval** (e.g., 30 seconds)
 3. Increase the **SFTP connection timeout** (e.g., 60 seconds)
 
@@ -196,6 +196,6 @@ Go to [GitHub Issues](https://github.com/mfat/sshpilot/issues) and:
 
 ## Next Steps
 
-- [Preferences](Preferences) -- Customize SSH Pilot
+- [Settings](Settings) -- Customize SSH Pilot
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference
 - [Main Window](Main-Window) -- Understand the interface layout

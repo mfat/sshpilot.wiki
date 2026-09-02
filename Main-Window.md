@@ -14,7 +14,7 @@ SSH Pilot's window has three main areas:
 
 ### 1. Header Bar (Top)
 
-The bar at the very top of the window contains quick-access buttons. You can customize which buttons appear in **Preferences > Interface**.
+The bar at the very top of the window contains quick-access buttons. You can customize which buttons appear in **Settings > Interface**.
 
 By default, you will see:
 
@@ -40,7 +40,7 @@ The sidebar has two display modes:
 - **Full** -- Shows connection names, hostnames, and status (default)
 - **Minimal** -- A narrow icon-only strip showing initials or icons
 
-You can configure the sidebar mode in **Preferences > Interface > Sidebar**.
+You can configure the sidebar mode in **Settings > Interface > Sidebar**.
 
 ### 3. Tab Area (Center)
 

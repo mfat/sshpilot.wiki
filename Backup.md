@@ -46,7 +46,7 @@ If you use SSH Pilot on multiple machines, you can keep settings in sync using B
 
 ### Step 1 -- Set up Bitwarden
 
-1. Open **Preferences > Security**
+1. Open **Settings > Security**
 2. Select **Bitwarden / Vaultwarden** as your credential backend
 3. If using self-hosted Vaultwarden, enter your server URL
 4. Enter your API credentials:
@@ -110,5 +110,5 @@ Backups include version information so SSH Pilot knows what format they are in.
 ## Next Steps
 
 - [Credentials](Credentials) -- Set up the credential backend for your backups
-- [Preferences](Preferences) -- Customize SSH Pilot
+- [Settings](Settings) -- Customize SSH Pilot
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems

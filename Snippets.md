@@ -135,4 +135,4 @@ Your snippets library is automatically included when you back up your SSH Pilot 
 
 - [Terminal](Terminal) -- Work with multiple terminals
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Customize shortcuts
-- [Preferences](Preferences) -- Configure snippet behavior
+- [Settings](Settings) -- Configure snippet behavior

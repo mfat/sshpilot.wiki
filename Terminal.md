@@ -80,7 +80,7 @@ Use the regular close tab shortcut (`Ctrl+Shift+W`) to close the focused pane.
 
 ### Keyboard navigation
 
-Assign shortcuts in **Preferences > Shortcuts > Split View** to:
+Assign shortcuts in **Settings > Shortcuts > Split View** to:
 - Focus adjacent panes (left, right, up, down)
 - Resize panes with the keyboard
 - Add new panes
@@ -132,13 +132,13 @@ Hold `Ctrl` and click a URL in the terminal to open it in your default browser.
 Click the terminal theme button in the header bar to pick a different color scheme. Choose from dark, light, dracula, monokai, solarized, and more.
 
 ### Change terminal font
-Go to **Preferences > Terminal > Font** to choose your preferred monospace font.
+Go to **Settings > Terminal > Font** to choose your preferred monospace font.
 
 ---
 
 ## Terminal Backend
 
-SSH Pilot supports two terminal backends. You can switch between them in **Preferences > Terminal > Backend**.
+SSH Pilot supports two terminal backends. You can switch between them in **Settings > Terminal > Backend**.
 
 ### VTE (default)
 
@@ -154,7 +154,7 @@ The native GTK4 terminal widget. This is the default on macOS and the fallback o
 An embedded xterm.js terminal running inside a WebKit 6 view. This is available on Linux only (not macOS, because WebKit is Linux-only).
 
 - Better compatibility with modern terminal applications (htop, vim, tmux, mc)
-- Supports multiple character encodings (selectable in Preferences)
+- Supports multiple character encodings (selectable in Settings)
 - Command autocomplete from local history and snippets
 - Slightly heavier than VTE (uses WebKit)
 
@@ -162,7 +162,7 @@ An embedded xterm.js terminal running inside a WebKit 6 view. This is available 
 
 ### Switching backends
 
-1. Open **Preferences > Terminal > Backend**
+1. Open **Settings > Terminal > Backend**
 2. Select your preferred backend
 3. If you have open terminal tabs, the change applies to new tabs only. Existing tabs keep their current backend.
 
@@ -172,7 +172,7 @@ An embedded xterm.js terminal running inside a WebKit 6 view. This is available 
 
 ## Tips
 
-> **Tip:** If you use a tiling window manager or text expander (like Espanso) and experience conflicts, enable **Terminal Shortcut Pass-through** in **Preferences > Terminal > Keyboard**. This disables all SSH Pilot shortcuts and passes keys directly to the terminal.
+> **Tip:** If you use a tiling window manager or text expander (like Espanso) and experience conflicts, enable **Terminal Shortcut Pass-through** in **Settings > Terminal > Keyboard**. This disables all SSH Pilot shortcuts and passes keys directly to the terminal.
 
 > **Tip:** Press `F9` (or `Cmd+B` on macOS) to quickly toggle the sidebar when you need more terminal space.
 

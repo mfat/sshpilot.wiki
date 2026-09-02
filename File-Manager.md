@@ -126,7 +126,7 @@ For quick one-off transfers without opening the full file manager:
 
 ## File Manager Settings
 
-You can customize file manager behavior in **Preferences > File Management**:
+You can customize file manager behavior in **Settings > File Management**:
 
 | Setting | What it does |
 |---------|--------------|

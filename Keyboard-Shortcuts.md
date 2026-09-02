@@ -22,7 +22,7 @@ The shortcuts below show both platforms where they differ.
 | Action | Linux | macOS |
 |--------|-------|-------|
 | Quit | `Ctrl+Shift+Q` | `Cmd+Shift+Q` |
-| Preferences | `Ctrl+,` | `Cmd+,` |
+| Settings | `Ctrl+,` | `Cmd+,` |
 | Keyboard Shortcuts | `Ctrl+?` | `Cmd+?` |
 | Documentation | `F1` | `F1` |
 
@@ -80,7 +80,7 @@ The shortcuts below show both platforms where they differ.
 
 ## Split View
 
-These are **disabled by default**. Assign your own keys in **Preferences > Shortcuts > Split View**.
+These are **disabled by default**. Assign your own keys in **Settings > Shortcuts > Split View**.
 
 | Action | Description |
 |--------|-------------|
@@ -130,7 +130,7 @@ Press `Shift+Shift` (double-tap Shift) to open the global search. This searches:
 ## Customizing Shortcuts
 
 ### Step 1 -- Open the Shortcuts Editor
-Press `Ctrl+?` (`Cmd+?` on macOS), or go to **Preferences > Shortcuts**.
+Press `Ctrl+?` (`Cmd+?` on macOS), or go to **Settings > Shortcuts**.
 
 ### Step 2 -- Find the Shortcut
 Browse the list or use the search bar to find the action you want to change.
@@ -151,7 +151,7 @@ Shortcuts are saved per user and persist across application restarts.
 
 If you use text expanders (like Espanso), tiling window managers, or terminal programs that need function keys (F10 for htop, F9 for mc):
 
-1. Go to **Preferences > Terminal > Keyboard**
+1. Go to **Settings > Terminal > Keyboard**
 2. Enable **Terminal Shortcut Pass-through**
 
 This disables all SSH Pilot keyboard shortcuts and passes every keystroke directly to the terminal. You can still use the header bar buttons with the mouse.
@@ -160,7 +160,7 @@ This disables all SSH Pilot keyboard shortcuts and passes every keystroke direct
 
 ## Tips
 
-> **Tip:** `F9` (or `Cmd+B` on macOS) toggles the sidebar and `F11` toggles fullscreen. If a remote program uses these keys (like `htop`), unassign them in Preferences or enable pass-through mode.
+> **Tip:** `F9` (or `Cmd+B` on macOS) toggles the sidebar and `F11` toggles fullscreen. If a remote program uses these keys (like `htop`), unassign them in Settings or enable pass-through mode.
 
 > **Tip:** F10 is not bound by SSH Pilot. GTK's default "open application menu" accelerator is cleared so F10 can be used by programs like `htop` or `mc`.
 
@@ -168,6 +168,6 @@ This disables all SSH Pilot keyboard shortcuts and passes every keystroke direct
 
 ## Next Steps
 
-- [Preferences](Preferences) -- Customize every aspect of SSH Pilot
+- [Settings](Settings) -- Customize every aspect of SSH Pilot
 - [Terminal](Terminal) -- Learn about terminal features
 - [Main Window](Main-Window) -- Understand the interface layout

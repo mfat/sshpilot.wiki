@@ -29,7 +29,7 @@ Before using the Docker Console, make sure:
 
 ### Enabling the Docker Console plugin
 
-1. Open **Preferences** (`Ctrl+,` / `Cmd+,`)
+1. Open **Settings** (`Ctrl+,` / `Cmd+,`)
 2. Go to **Plugins**
 3. Find **Docker Console** in the list and toggle it ON
 

@@ -55,7 +55,7 @@ Most graphical SSH clients ship their own outdated SSH implementations, meaning 
 - [Docker](Docker) -- Manage containers over SSH
 - [Snippets](Snippets) -- Save and run common commands
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Every shortcut at your fingertips
-- [Preferences](Preferences) -- Customize SSH Pilot to your liking
+- [Settings](Settings) -- Customize SSH Pilot to your liking
 - [Backup](Backup) -- Save and restore your settings
 - [Plugins](Plugins) -- Extend SSH Pilot with add-ons
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems

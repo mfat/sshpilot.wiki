@@ -40,7 +40,7 @@ These are enabled by default and cannot be removed.
 Plugin files are typically `.zip` or `.py` packages. You can find community plugins or create your own.
 
 ### Step 2 -- Open Plugins settings
-1. Open **Preferences** (`Ctrl+,` / `Cmd+,`)
+1. Open **Settings** (`Ctrl+,` / `Cmd+,`)
 2. Go to **Plugins**
 
 ### Step 3 -- Install
@@ -55,7 +55,7 @@ Toggle the switch next to the plugin to enable or disable it.
 
 ## Managing Plugins
 
-From **Preferences > Plugins**, you can:
+From **Settings > Plugins**, you can:
 
 | Action | How |
 |--------|-----|
@@ -141,6 +141,6 @@ The source code includes example plugins:
 
 ## Next Steps
 
-- [Preferences](Preferences) -- Manage plugins from the settings
+- [Settings](Settings) -- Manage plugins from the settings
 - [Connections](Connections) -- Plugins can add new connection types
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems

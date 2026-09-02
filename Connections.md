@@ -116,7 +116,7 @@ Each group can have a color (red, blue, green, orange, purple, cyan, or gray). T
 - A colored bar behind connections in that group
 - Optionally, a tinted terminal background
 
-Configure group colors in **Preferences > Groups**.
+Configure group colors in **Settings > Groups**.
 
 ### Tags
 

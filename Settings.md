@@ -1,8 +1,8 @@
-# Preferences
+# Settings
 
-SSH Pilot's preferences let you customize every aspect of the application. Open them with `Ctrl+,` (`Cmd+,` on macOS) or from the header bar menu.
+SSH Pilot's settings let you customize every aspect of the application. Open them with `Ctrl+,` (`Cmd+,` on macOS) or from the application menu (hamburger menu on Linux, **File** menu on macOS).
 
-The preferences window has a sidebar with categories on the left and settings on the right.
+The settings window has a sidebar with categories on the left and settings on the right.
 
 ---
 
@@ -185,7 +185,7 @@ Configure snippet behavior:
 - **Insert Only (no execute)** -- Paste the command into the terminal without running it
 - **Close After Sending** -- Close the snippets panel after sending a command
 
-See [Snippets](Snippets) for how to create and manage snippets (done in the snippets panel itself, not in Preferences).
+See [Snippets](Snippets) for how to create and manage snippets (done in the snippets panel itself, not in Settings).
 
 ---
 
@@ -193,35 +193,10 @@ See [Snippets](Snippets) for how to create and manage snippets (done in the snip
 
 ### Operation Mode
 
-SSH Pilot supports two operation modes. Select one by clicking the radio button.
+SSH Pilot supports two operation modes. See [Isolated Mode](Isolated-Mode) for a detailed comparison.
 
-#### Default Mode (recommended)
-
-SSH Pilot reads and modifies your `~/.ssh/config` file directly. All hosts defined there appear in the sidebar. This is the standard mode for most users.
-
-Files used:
-- `~/.ssh/config` -- your SSH configuration
-- `~/.ssh/known_hosts` -- host key fingerprints
-- `~/.ssh/` -- your existing SSH keys
-
-#### Isolated Mode
-
-SSH Pilot uses its own separate SSH configuration, connections, folders, and host keys. Your `~/.ssh/config` is not touched.
-
-Files used (all owned by SSH Pilot):
-- Its own SSH config file
-- Its own known_hosts file
-- Its own connection list and groups
-
-**What is shared with Default Mode:**
-- Saved passwords and passphrases (stored in your credential manager)
-
-**When to use Isolated Mode:**
-- You want to keep SSH Pilot's configuration completely separate from your terminal SSH config
-- You are testing SSH Pilot and don't want it to modify your real SSH setup
-- You manage different sets of servers in SSH Pilot vs. the command line
-
-You can expand each mode row to see the exact file paths it uses.
+- **Default Mode** (recommended) -- Uses your `~/.ssh/config` file
+- **Isolated Mode** -- SSH Pilot uses its own SSH config, connections, folders, and host keys. Passwords are shared.
 
 ### Application Behavior
 - **Confirm before disconnecting** -- Ask for confirmation before closing a terminal with an active connection
@@ -235,4 +210,5 @@ You can expand each mode row to see the exact file paths it uses.
 
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference
 - [Credentials](Credentials) -- Set up password storage
+- [Isolated Mode](Isolated-Mode) -- Learn about operation modes
 - [Backup](Backup) -- Save and restore your settings
