@@ -81,30 +81,6 @@ Type a transfer command to open SFTP, SCP, or key deployment for a connection.
 
 When omni-search is closed and you press `Enter`, it opens with recent/pinned connections and common commands pre-populated.
 
----
-
-## When the Search Box Is Empty
-
-Open omni-search without typing anything to see:
-
-1. **Pinned connections** -- servers you right-clicked and pinned to the start page
-2. **Recent connections** -- servers you connected to recently, sorted by last use
-3. **Common commands** -- New Connection, Local Terminal, Settings, SSH Config Editor
-
-This is useful for quick access to your most-used servers without typing anything.
-
----
-
-## Ranking
-
-Results are ranked by relevance:
-
-- **Exact match** -- highest priority
-- **Starts with your query** -- high priority
-- **All query tokens appear** in the name -- medium priority
-- **Fuzzy match** -- for typos and partial matches (requires 4+ characters)
-
-Connections with matching nicknames rank higher than hostnames. Pinned and recently used connections get a boost.
 
 ---
 
@@ -114,4 +90,3 @@ Connections with matching nicknames rank higher than hostnames. Pinned and recen
 2. **Use aliases** -- `shell` finds Local Terminal, `options` finds Settings, `add server` finds New Connection.
 3. **Chain commands** -- Type `sftp web` to skip the connection picker and open SFTP directly.
 4. **SSH from anywhere** -- `Shift+Shift`, type `ssh root@myserver`, `Enter` -- connected.
-5. **Pin your servers** -- Right-click a connection > Pin to Start Page. They appear first when omni-search is empty.
