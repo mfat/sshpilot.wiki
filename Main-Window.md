@@ -55,7 +55,7 @@ The large center area is your workspace. It uses a tabbed interface where each t
 
 ## The Start Page
 
-When you first open SSH Pilot (or close all tabs), you will see the Start Page (toggled with the "home" icon). It provides:
+When you first open SSH Pilot (or close all tabs), you will see the Start Page (accessed with the "home" icon). It provides:
 
 - A prominent **New Connection** button
 - Quick action buttons for local terminal, SSH config editor, Docker Console, and more
