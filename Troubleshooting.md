@@ -35,10 +35,11 @@ Common causes:
 The server's host key has changed or is not yet trusted.
 
 **How to fix:**
-1. Go to **Tools > Known Hosts**
-2. Find the old entry for that server
-3. Remove it
-4. Try connecting again -- SSH Pilot will ask you to accept the new key
+1. Open the **application menu** (hamburger menu on Linux, **File** menu on macOS)
+2. Go to **Known Hosts Editor** (in the SSH section)
+3. Find the old entry for that server
+4. Remove it
+5. Try connecting again -- SSH Pilot will ask you to accept the new key
 
 ---
 

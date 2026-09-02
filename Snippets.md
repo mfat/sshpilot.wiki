@@ -54,8 +54,8 @@ SSH Pilot ships with snippets organized into folders:
 
 ## Creating a Snippet
 
-### Step 1 -- Open the Snippets Manager
-Go to **Tools > Snippets Manager** from the menu bar.
+### Step 1 -- Open the Snippets Panel
+Click the snippets button in the header bar, or press the keyboard shortcut assigned to snippets.
 
 ### Step 2 -- Create a New Snippet
 1. Click the **+** button or **New Snippet**

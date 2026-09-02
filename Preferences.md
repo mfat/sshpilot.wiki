@@ -177,11 +177,15 @@ See [Plugins](Plugins) for more details.
 
 ---
 
-## Snippets
+## Command Snippets
 
-Manage your command snippets library directly from Preferences. This is the same interface as the snippets panel.
+Configure snippet behavior:
 
-See [Snippets](Snippets) for how to create and organize snippets.
+- **Open on Startup** -- Automatically open the snippets panel when the window starts
+- **Insert Only (no execute)** -- Paste the command into the terminal without running it
+- **Close After Sending** -- Close the snippets panel after sending a command
+
+See [Snippets](Snippets) for how to create and manage snippets (done in the snippets panel itself, not in Preferences).
 
 ---
 

@@ -1,12 +1,12 @@
-# Docker Manager
+# Docker Console
 
-SSH Pilot includes a graphical Docker container manager. It connects to the Docker daemon on your remote server and lets you view and control containers -- all securely over SSH.
+SSH Pilot includes a graphical Docker container manager plugin called **Docker Console**. It connects to the Docker daemon on your remote server and lets you view and control containers -- all securely over SSH.
 
 ---
 
 ## What It Does
 
-The Docker Manager lets you:
+The Docker Console lets you:
 - View all containers (running, stopped, paused)
 - Start, stop, restart, and delete containers
 - View live container logs
@@ -21,24 +21,40 @@ The Docker Manager lets you:
 
 ## Prerequisites
 
-Before using the Docker Manager, make sure:
+Before using the Docker Console, make sure:
 
 1. Docker is installed and running on the remote server
 2. The user you connect as has permission to use Docker (they must be in the `docker` group, or you connect as `root`)
+3. The Docker Console plugin is enabled (it is disabled by default)
+
+### Enabling the Docker Console plugin
+
+1. Open **Preferences** (`Ctrl+,` / `Cmd+,`)
+2. Go to **Plugins**
+3. Find **Docker Console** in the list and toggle it ON
 
 ---
 
-## Opening the Docker Manager
+## Opening the Docker Console
 
+There are two ways to open it:
+
+### From the application menu
+1. Open the **application menu** (hamburger menu on Linux, **File** menu on macOS)
+2. Go to **Tools**
+3. Click **Docker Console**
+4. Select the server you want to manage (or use the local Docker)
+
+### From the sidebar
 1. Right-click a server in the sidebar
-2. Select **Manage Docker Containers**
+2. Select **Docker Console**
 3. A new tab opens showing the Docker dashboard
 
 ---
 
 ## Managing Containers
 
-The Docker Manager has several tabs:
+The Docker Console has several tabs:
 
 ### Containers Tab
 
@@ -114,10 +130,9 @@ If Docker Compose is installed, manage your compose stacks from here.
 
 You can manage Docker on a different server than the one you are connected to:
 
-1. Open the Docker Manager
-2. Click the host picker at the top
-3. Select a different SSH connection as the Docker host
-4. Docker commands will run over that SSH connection
+1. Open the Docker Console
+2. Use the host picker at the top to select a different SSH connection
+3. Docker commands will run over that SSH connection
 
 This is useful for managing Docker on servers where you don't want to expose the Docker socket.
 

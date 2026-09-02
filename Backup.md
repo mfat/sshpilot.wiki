@@ -24,18 +24,19 @@ SSH Pilot lets you back up your settings, connections, snippets, and credentials
 
 ### Export your settings
 
-1. Open **Preferences** (`Ctrl+,` / `Cmd+,`)
-2. Go to the **Backup** section (or look for backup options in the Advanced or Security pages)
+1. Open the **application menu** (hamburger menu on Linux, **File** menu on macOS)
+2. Go to **Import/Export**
 3. Click **Export Configuration**
 4. Choose a location to save the backup file
 5. The backup is saved as an archive
 
 ### Import settings
 
-1. Open **Preferences**
-2. Click **Import Configuration**
-3. Select your backup file
-4. SSH Pilot applies the settings and restarts if needed
+1. Open the **application menu**
+2. Go to **Import/Export**
+3. Click **Import Configuration**
+4. Select your backup file
+5. SSH Pilot applies the settings and restarts if needed
 
 ---
 

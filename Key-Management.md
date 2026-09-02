@@ -18,19 +18,22 @@ An SSH key is a pair of cryptographic files that prove your identity to a server
 
 If you don't have an SSH key yet, you can create one in SSH Pilot.
 
-### Step 1 -- Open the Key Manager
-Go to **Tools > SSH Key Manager** from the menu bar.
+### Step 1 -- Open the Copy Key Dialog
+- Right-click a server in the sidebar and select **Copy Key to Server**
+- Or press `Ctrl+Shift+K` (`Cmd+Shift+K` on macOS)
 
-### Step 2 -- Generate
-1. Click **Generate Key**
-2. Choose a key type:
-   - **ED25519** (recommended) -- Fast, secure, and widely supported
-   - **RSA 3072+** -- Good compatibility with older systems
-   - **ECDSA** -- Compact keys
-3. Enter a passphrase (optional but recommended for extra security)
-4. Click **Generate**
+### Step 2 -- Choose to Generate
+In the dialog, select **Generate new key** instead of using an existing key.
 
-### Step 3 -- Done
+### Step 3 -- Choose a key type
+- **ED25519** (recommended) -- Fast, secure, and widely supported
+- **RSA 3072+** -- Good compatibility with older systems
+- **ECDSA** -- Compact keys
+
+4. Enter a passphrase (optional but recommended for extra security)
+5. Click **Generate**
+
+### Step 4 -- Done
 Your new key pair is created. The public key (`.pub` file) can now be deployed to any server.
 
 ---
@@ -63,16 +66,12 @@ Disconnect and reconnect. You should no longer be asked for a password.
 
 ## Managing Your Keys
 
-Open **Tools > SSH Key Manager** to see all keys the daemon manages.
+SSH Pilot discovers and lists the SSH keys that your daemon manages. You can see available keys in the **Copy Key to Server** dialog when selecting which key to deploy.
 
-From here you can:
-
-| Action | What it does |
-|--------|--------------|
-| **View** | See key details (type, fingerprint, file path) |
-| **Generate** | Create new key pairs |
-| **Delete** | Remove a key pair |
-| **Copy to Server** | Deploy a key to a server |
+From there you can:
+- See key details (type, fingerprint, file path)
+- Select a key to deploy to a server
+- Generate new keys
 
 ---
 

@@ -158,7 +158,7 @@ Right-click a connection to access:
 - **Upload File (SCP)** -- Upload a file to the server
 - **Download File (SCP)** -- Download a file from the server
 - **Copy SSH Key to Server** -- Deploy your public key (ssh-copy-id)
-- **Manage Docker Containers** -- Open the Docker manager
+- **Docker Console** -- Open the Docker container manager (plugin must be enabled)
 - **Edit Connection** -- Open the connection editor
 
 ---
