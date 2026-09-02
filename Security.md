@@ -54,8 +54,6 @@ OpenSSH needs a password or key passphrase at connect time. SSH Pilot supplies i
 - **OTP / MFA still work.** When OpenSSH asks for a verification code, askpass shows a challenge dialog instead of inventing a stored password.
 - **Hardware keys and agents.** PKCS#11 and SSH agent flows stay on the OpenSSH path; see [Key Management](Key-Management).
 
-You can disable askpass in settings if you want OpenSSH to behave differently, but the default design is intentional: **prefer askpass so the app can autofill safely and still prompt when needed.**
-
 ---
 
 ## What Is Never Done
