@@ -40,7 +40,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | Feature | What it does |
 |---------|--------------|
 | **SSH Config Integration** | Reads your existing `~/.ssh/config` automatically -- no re-entering servers |
-| **Password/Passphrase autofill** | No need to type passwords or private key passphrases anymore|
+| **Password/Passphrase autofill** | Secure askpass autofill from your credential vault ([Security](Security)) |
 | **Tabbed Terminal** | Open multiple SSH sessions in tabs, just like a web browser |
 | **Split View** | View multiple terminals side by side in a resizable grid |
 | **SFTP File Manager** | Dual-pane file browser for drag-and-drop uploads and downloads |
@@ -73,6 +73,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [File Manager](File-Manager) -- Browse and transfer files visually
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Credentials](Credentials) -- Store passwords securely
+- [Security](Security) -- Why storage and autofill are designed to be safe
 - [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync
 - [Omni-search](Omni-search) -- Find connections, commands, and actions
 - [Docker](Docker) -- Manage containers over SSH

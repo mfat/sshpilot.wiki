@@ -7,6 +7,7 @@
 - [Terminal](Terminal)
 - [File Manager](File-Manager)
 - [Credentials](Credentials)
+- [Security](Security)
 - [Key Management](Key-Management)
 - [Keyboard Quick Reference](Keyboard-Quick-Reference)
 - [Omni-search](Omni-search)

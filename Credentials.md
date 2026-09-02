@@ -13,6 +13,8 @@ When you connect to a server:
 4. If not, a dialog appears asking for the password
 5. If you check "Save password", it is stored in your credential manager for next time
 
+> **Why this is safe:** Secrets stay in real vaults and reach OpenSSH through askpass — not plaintext config or terminal typing. See [Security](Security).
+
 ---
 
 ## Choosing a Credential Backend
@@ -110,6 +112,7 @@ This removes cached credentials from SSH Pilot's memory. It does not delete entr
 
 ## Next Steps
 
+- [Security](Security) -- Why storage and autofill are designed to be safe
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Backup](Backup) -- Save and restore your settings
 - [Bitwarden & Vaultwarden](Bitwarden) -- Cloud vault setup

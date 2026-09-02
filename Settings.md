@@ -148,7 +148,7 @@ Click **Reset to Defaults** to restore all SSH options.
 
 ## Security & Credentials
 
-See [Credentials](Credentials) for detailed setup instructions.
+See [Credentials](Credentials) for setup and [Security](Security) for how storage and autofill stay safe.
 
 - **Secret Storage Backend** -- Choose where passwords are stored
 - **Bitwarden setup** -- Configure Bitwarden/Vaultwarden connection
