@@ -107,7 +107,21 @@ Groups let you organize connections into folders:
 **Tips:**
 - Groups can be nested (group within a group)
 - You can drag connections between groups
-- Right-click a group to rename it, change its color, or collapse it
+
+### Right-clicking a group
+
+Right-click a group header to access:
+- **Edit Group** -- Change the group name and color
+- **Open in Split View** -- Open all connections in the group in a split view
+- **Run Command** -- Execute a command on all connections in the group
+- **Ungroup** -- Move the group's connections to the root level (nested groups only)
+- **Delete Group** -- Remove the group (connections are kept, just ungrouped)
+
+### Right-clicking a tag
+
+Right-click a tag in the sidebar to access:
+- **Rename Tag** -- Change the tag name
+- **Open in Split View** -- Open all connections with that tag in a split view
 
 ### Colors
 
@@ -159,18 +173,57 @@ You can also select multiple connections with `Ctrl+click` and press `Delete` to
 
 ---
 
-## Opening Files on the Server
+## Right-Click Context Menu
 
-Right-click a connection to access:
+Right-click a connection in the sidebar to see all available actions:
 
-- **Open Terminal** -- Connect in a new terminal tab
-- **Open in New Tab** -- Force a new tab for this connection
-- **Remote File Manager** -- Open the SFTP file manager
-- **Upload File (SCP)** -- Upload a file to the server
-- **Download File (SCP)** -- Download a file from the server
-- **Copy SSH Key to Server** -- Deploy your public key (ssh-copy-id)
-- **Docker Console** -- Open the Docker container manager (plugin must be enabled)
+### Connection actions
+- **Open New Connection** -- Connect in a new terminal tab
 - **Edit Connection** -- Open the connection editor
+- **Open in Split View** -- Add this connection to a split-view tab
+- **Run Command on Host** -- Execute a remote command (SSH connections only)
+- **Duplicate Connection** -- Create a copy of this connection
+- **Copy Address** -- Copy the hostname/IP to clipboard
+- **Copy SSH Command** -- Copy the full `ssh user@host` command to clipboard
+- **Verify Configuration** -- Check that the SSH config is valid (SSH connections only)
+
+### File & key actions
+- **Manage Files** -- Open the SFTP file manager
+- **Copy Key to Server** -- Deploy your public key (ssh-copy-id)
+- **Manage authorized_keys** -- Edit the remote authorized_keys file
+
+### Network actions
+- **Wake on LAN** -- Send a magic packet to wake the server (only if a MAC address is configured)
+- **Open in System Terminal** -- Open the connection in your external terminal app (SSH connections only)
+
+### Group actions
+- **Move to Group** -- Move the connection to an existing group
+- **Copy to Group** -- Add the connection to a group without removing it from its current location
+- **Ungroup** / **Remove from Group** -- Remove the connection from its group
+
+### Start page
+- **Pin to Start Page** -- Pin the connection to the welcome page for quick access
+- **Unpin from Start Page** -- Remove the pin
+
+### Plugin actions
+- **Docker Console** -- Open the Docker container manager (if the plugin is enabled)
+
+### Delete
+- **Delete** -- Remove the connection (asks for confirmation)
+
+---
+
+## Multi-Select Actions
+
+Select multiple connections with `Ctrl+click` (or `Cmd+click` on macOS), then right-click:
+
+- **Open New Connections** -- Open each selected connection in a new tab
+- **Open in Split View** -- Open all selected connections in a split view
+- **Run Command on Hosts** -- Execute the same command on all selected servers (if all support remote commands)
+- **Wake on LAN** -- Wake all selected servers that have MAC addresses configured
+- **Move to Group** / **Copy to Group** / **Ungroup** -- Batch group operations
+- **Pin to Start Page** / **Unpin from Start Page** -- Batch pin operations
+- **Delete** -- Delete all selected connections
 
 ---
 
