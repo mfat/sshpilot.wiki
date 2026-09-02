@@ -102,7 +102,7 @@ Replace `yay` with your AUR helper of choice (e.g., `paru`).
 
 SSH Pilot supports macOS 14 (Sonoma) and later.
 
-### Option 1 -- Homebrew (Recommended)
+### Option 1 -- Homebrew 
 
 ```bash
 brew tap mfat/sshpilot
@@ -111,7 +111,7 @@ brew install sshpilot
 
 This installs all required GTK4 dependencies automatically. The first install may take a few minutes as it compiles dependencies.
 
-### Option 2 -- DMG Installer
+### Option 2 -- DMG Installer (Recommended)
 
 1. Go to the [Releases page](https://github.com/mfat/sshpilot/releases/)
 2. Download the `.dmg` file for your architecture (aarch64 for Apple Silicon, x86-64 for Intel)
