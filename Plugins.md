@@ -28,7 +28,7 @@ SSH Pilot ships with these built-in plugins:
 | **Mosh Protocol** | Mobile Shell (UDP-based, works on poor connections) | On |
 | **Docker/Podman Protocol** | Exec sessions into containers | On |
 | **Kubernetes Protocol** | `kubectl exec` sessions | On |
-| **Docker Console** | Full Docker container management GUI | **Off** (opt-in) |
+| **Docker Console** | Local/remote Docker/Podman management GUI | **Off** (opt-in) |
 
 Built-in plugins cannot be uninstalled. You can disable optional ones in **Settings > Plugins**. The SSH protocol cannot be disabled.
 

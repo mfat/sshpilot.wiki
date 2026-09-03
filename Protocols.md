@@ -87,8 +87,8 @@ Requires `kubectl` configured for your cluster.
 
 | | Docker Console | Docker/Podman protocol |
 |-|----------------|------------------------|
-| **What it is** | Management GUI (containers, images, logs, compose) | A saved connection that execs into one container |
-| **Where** | Tools menu / connection right-click | Connection editor → Protocol |
+| **What it is** | Management GUI for Local or SSH hosts (containers, images, logs, compose) | A saved connection that execs into one container |
+| **Where** | Tools menu / connection right-click / host picker (**Local** or SSH) | Connection editor → Protocol |
 | **Default** | Disabled until you enable the plugin | Protocol plugin on by default |
 
 See [Docker](Docker) for the console, and [Plugins](Plugins) to enable it.

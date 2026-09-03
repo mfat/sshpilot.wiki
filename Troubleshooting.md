@@ -141,15 +141,16 @@ If the SFTP connection drops or times out on slow networks:
 
 ### "Cannot connect to Docker daemon"
 
-1. Make sure Docker is running on the server:
+1. Make sure Docker (or Podman) is running:
    ```bash
    systemctl status docker
    ```
-2. Make sure your user is in the `docker` group:
+2. For **Local** in Docker Console, confirm the CLI works on this machine: `docker ps` or `podman ps`
+3. Make sure your user is in the `docker` group:
    ```bash
    groups
    ```
-   Look for `docker` in the output.
+   Look for `docker` in the output. Or enable the **sudo** toggle in the Docker Console header.
 
 ### "Permission denied" when managing containers
 
@@ -157,7 +158,9 @@ Add your user to the docker group:
 ```bash
 sudo usermod -aG docker $USER
 ```
-Then log out and back in.
+Then log out and back in. Alternatively enable **sudo** in the Docker Console header.
+
+On Flatpak **Local**, Docker/Podman must be installed on the host OS (commands run via `flatpak-spawn --host`).
 
 ---
 

@@ -206,7 +206,7 @@ Right-click a connection in the sidebar to see all available actions:
 - **Unpin from Start Page** -- Remove the pin
 
 ### Plugin actions
-- **Docker Console** -- Open the Docker container manager (if the plugin is enabled)
+- **Docker Console** -- Open the Docker/Podman manager for this host (if the plugin is enabled)
 
 ### Delete
 - **Delete** -- Remove the connection (asks for confirmation)

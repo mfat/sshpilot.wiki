@@ -47,7 +47,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | **SCP Transfers** | Legacy quick upload or download of individual files |
 | **Key Management** | Generate SSH keys and copy them to servers (ssh-copy-id) |
 | **Credential Storage** | Choose between libsecret, KeePass, Bitwarden, and pass |
-| **Docker Console** | Manage remote Docker containers over SSH |
+| **Docker Console** | Manage local or remote Docker/Podman containers |
 | **Command Snippets** | Save and reuse frequently run commands |
 | **Groups & Colors** | Organize servers into color-coded groups |
 | **Keyboard Shortcuts** | Fully customizable shortcuts for power users |
@@ -81,7 +81,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Snippets](Snippets) -- Save and run common commands
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Every shortcut at your fingertips
 - [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
-- [Docker](Docker) -- Manage containers over SSH
+- [Docker](Docker) -- Manage local or remote containers
 - [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, and Kubernetes
 - [Security](Security) -- Why storage and autofill are designed to be safe
 - [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync
