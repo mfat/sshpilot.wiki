@@ -176,7 +176,7 @@ View and manage installed plugins:
 - View plugin information
 - Remove user-installed plugins
 
-**Docker Console** is disabled by default -- turn it on here when you need it. See [Plugins](Plugins), [Docker](Docker), and [Protocols](Protocols).
+**Docker Console** is disabled by default -- turn it on here when you need it. See [Plugins](Plugins), [Docker Console](Docker-Console), and [Protocols](Protocols).
 
 ---
 

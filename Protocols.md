@@ -55,7 +55,7 @@ Fill in the usual host/user details; Mosh uses SSH to launch the server side.
 
 ## Docker / Podman
 
-Opens an interactive shell inside a running container with `docker exec` or `podman exec` (not the full [Docker Console](Docker) GUI).
+Opens an interactive shell inside a running container with `docker exec` or `podman exec` (not the full [Docker Console](Docker-Console) GUI).
 
 Typical fields:
 - **Container** -- name or ID (required)
@@ -91,7 +91,7 @@ Requires `kubectl` configured for your cluster.
 | **Where** | Tools menu / connection right-click / host picker (**Local** or SSH) | Connection editor → Protocol |
 | **Default** | Disabled until you enable the plugin | Protocol plugin on by default |
 
-See [Docker](Docker) for the console, and [Plugins](Plugins) to enable it.
+See [Docker Console](Docker-Console) for the console, and [Plugins](Plugins) to enable it.
 
 ---
 
@@ -107,5 +107,5 @@ See [Docker](Docker) for the console, and [Plugins](Plugins) to enable it.
 
 - [Connections](Connections) -- Connection editor and organization
 - [Plugins](Plugins) -- Enable or disable protocol plugins
-- [Docker](Docker) -- Full container management GUI
+- [Docker Console](Docker-Console) -- Full container management GUI
 - [Terminal](Terminal) -- Work with sessions after you connect

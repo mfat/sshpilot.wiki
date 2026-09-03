@@ -81,7 +81,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Snippets](Snippets) -- Save and run common commands
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Every shortcut at your fingertips
 - [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
-- [Docker](Docker) -- Manage local or remote containers
+- [Docker Console](Docker-Console) -- Manage local or remote containers
 - [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, and Kubernetes
 - [Security](Security) -- Why storage and autofill are designed to be safe
 - [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync

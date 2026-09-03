@@ -16,7 +16,7 @@
 - [Snippets](Snippets)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Plain Terminal Mode](Plain-Terminal-Mode)
-- [Docker](Docker)
+- [Docker Console](Docker-Console)
 - [Protocols](Protocols)
 - [Security](Security)
 - [Bitwarden & Vaultwarden](Bitwarden)

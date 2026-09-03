@@ -32,7 +32,7 @@ SSH Pilot ships with these built-in plugins:
 
 Built-in plugins cannot be uninstalled. You can disable optional ones in **Settings > Plugins**. The SSH protocol cannot be disabled.
 
-> **Docker Console** is off by default. Enable it under **Settings > Plugins**, then see [Docker](Docker). For Telnet, Serial, Mosh, Docker exec, and Kubernetes connections, see [Protocols](Protocols).
+> **Docker Console** is off by default. Enable it under **Settings > Plugins**, then see [Docker Console](Docker-Console). For Telnet, Serial, Mosh, Docker exec, and Kubernetes connections, see [Protocols](Protocols).
 
 ---
 
@@ -144,7 +144,7 @@ The source code includes example plugins:
 ## Next Steps
 
 - [Protocols](Protocols) -- Use built-in non-SSH connection types
-- [Docker](Docker) -- Enable and use the Docker Console
+- [Docker Console](Docker-Console) -- Enable and use the Docker Console
 - [Settings](Settings) -- Manage plugins from the settings
 - [Connections](Connections) -- Plugins can add new connection types
 - [Troubleshooting](Troubleshooting) -- Solutions to common problems
