@@ -1,137 +1,152 @@
 # FAQ
 
-Short answers to common questions. For step-by-step fixes, see [Troubleshooting](Troubleshooting).
+Short answers to common questions. For deeper guides, follow the links. For failure fixes, see [Troubleshooting](Troubleshooting).
 
 ---
 
-## Getting started
+## General
 
-### Does SSH Pilot replace the `ssh` command or my `~/.ssh/config`?
+**Why use a GUI for SSH?**  
+Because it’s convenient to see and manage all your servers from one clean, unified interface. No more memorizing aliases or long commands—click, connect, done.
 
-No. SSH Pilot uses your system OpenSSH and, in the default mode, your real `~/.ssh/config`. You can keep using the terminal, scripts, and other SSH tools as usual. See [Home](Home) and [Isolated Mode](Isolated-Mode).
+**What is SSH Pilot?**  
+SSH Pilot is a modern, lightweight SSH connection manager for Linux and macOS that includes an integrated terminal and productivity features such as tabbed sessions, SFTP file management, connection grouping, broadcast commands, port forwarding, SCP transfers, keypair workflows, theming, and SSH config integration.
 
-### How do I make my first connection?
+**I don’t want a third-party app touching my SSH config!**  
+Turn on **Isolated Mode**. SSH Pilot then uses its own SSH config, known_hosts, and keys under the app config directory, and leaves your `~/.ssh/config` intact. See [Isolated Mode](Isolated-Mode).
 
-Install SSH Pilot, launch it, then either pick a host already listed from your SSH config or add one with **+**. See [Installation](Installation) and [Quick Start](Quick-Start).
-
-### Where are my servers coming from?
-
-In default mode they come from `~/.ssh/config` (plus anything you add in the app, which is written back there). In [Isolated Mode](Isolated-Mode), SSH Pilot uses its own config file instead.
-
-### Flatpak or distro package — which should I use?
-
-Prefer your distro package (PPA, COPR, AUR, …) when available — updates and system integration are usually smoother. Use Flatpak when your distro is not listed or you want a sandbox. See [Installation](Installation).
+**Which operating systems and packages are supported?**  
+Pre-built packages are available for Debian/Ubuntu (PPA/DEB), Fedora/RHEL/CentOS Stream (COPR/RPM), Flatpak, Arch Linux (AUR), and macOS (Homebrew and DMG for Apple Silicon and Intel). Windows is not supported natively. See [Installation](Installation).
 
 ---
 
-## Connections and SSH config
+## Installation & Startup
 
-### Will edits in SSH Pilot change my `~/.ssh/config`?
+**How do I install the Flatpak build?**  
+```bash
+flatpak install flathub io.github.mfat.sshpilot
+```
+Or install from [Flathub](https://flathub.org/en/apps/io.github.mfat.sshpilot). See [Installation](Installation#flatpak-all-linux-distributions).
 
-Yes, in default mode. Saving a connection updates the matching `Host` block. That is intentional so the CLI and SSH Pilot stay in sync. Use [Isolated Mode](Isolated-Mode) if you want SSH Pilot to leave `~/.ssh/config` alone.
+**How do I install packages on Debian/Ubuntu or Fedora-based systems?**  
+Use the PPA (Ubuntu) or COPR (Fedora/RHEL), or download packages from [Releases](https://github.com/mfat/sshpilot/releases/). Details: [Installation](Installation).
 
-### Do `Include`, `ProxyJump`, and advanced OpenSSH options work?
-
-Yes. Connections go through native OpenSSH, so options that work with `ssh` generally work in SSH Pilot. Configure jumps in the connection editor’s **Proxy** tab, or keep them in your config file. See [Connections](Connections).
-
-### I edited `~/.ssh/config` in vim — why doesn’t the sidebar update instantly?
-
-SSH Pilot reloads config after a short delay. Wait a moment, reconnect, or restart the app if the list still looks stale. See [Troubleshooting](Troubleshooting#ssh-config-issues).
-
-### What is Isolated Mode for?
-
-A separate SSH config, known_hosts, and keys for SSH Pilot — useful for testing or keeping a private inventory. Passwords still use the same credential backend. See [Isolated Mode](Isolated-Mode).
-
-### How do I see the effective config (like `ssh -G`)?
-
-Right-click a connection → **Verify Configuration**. That shows the resolved OpenSSH settings. See [Connections](Connections#viewing-effective-ssh-config).
+**How do I run SSH Pilot from source?**  
+Install dependencies for your distro, then launch from a checkout (for example `python3 run.py`). Append `--verbose` for detailed logging. See the project’s [running from source](https://github.com/mfat/sshpilot/blob/main/docs/running-from-source.md) docs.
 
 ---
 
-## Passwords, keys, and security
+## Working with Connections
 
-### Are saved passwords stored in plaintext?
+**How do I open or search for connections using the keyboard?**  
+- `Ctrl+Shift+N` / `Cmd+N` — new connection  
+- `Ctrl+F` / `Cmd+F` — search the sidebar  
+- `Enter` — connect to the selected host  
+- `Ctrl+Enter` / `Cmd+Enter` or middle-click — force a new tab  
+- Double-tap `Shift` — [Omni-search](Omni-search)  
 
-No. They go into a credential backend you choose (system keyring, KeePass, Bitwarden/Vaultwarden, or `pass`) — not into preferences as plain text. See [Security](Security) and [Credentials](Credentials).
+More: [Keyboard Quick Reference](Keyboard-Quick-Reference).
 
-### How does password autofill work?
+**How do I manage tabs with the keyboard?**  
+Next/previous tab: `Ctrl+Page Down` / `Ctrl+Page Up`. Close tab: `Ctrl+Shift+W` / `Cmd+Shift+W`. Tab overview: `Ctrl+Shift+Tab`. Toggle sidebar: `F9` or `Cmd+B`. See [Keyboard Shortcuts](Keyboard-Shortcuts).
 
-OpenSSH asks for a secret via askpass. SSH Pilot looks it up in your vault (or prompts you) and returns it once. It does not fake-type the password into the terminal. See [Security](Security).
+**Can I organize servers into groups?**  
+Yes. Create groups from the sidebar, drag connections onto a group, or use **Move to Group** / **Copy to Group** from the right-click menu. See [Groups](Groups).
 
-### System keyring, KeePass, Bitwarden, or `pass`?
+**Does SSH Pilot load my existing `~/.ssh/config` entries?**  
+Yes, in default mode. Connectable `Host` entries appear in the sidebar. Wildcard / pattern-only hosts are treated as config rules, not as servers to click. See [Connections](Connections).
 
-- **System keyring** — best default on a single trusted desktop  
-- **KeePass** — encrypted file you control  
-- **Bitwarden / Vaultwarden** — sync across machines (slower cold start)  
-- **pass** — GPG-based Unix store  
+**How can I import my SSH config in Flatpak or Isolated Mode?**  
+Open the application menu → **SSH Config Editor**, then paste or edit the config SSH Pilot uses in that mode. Changes apply to that mode’s config, not necessarily your system `~/.ssh/config`.
 
-Details: [Credentials](Credentials), [Bitwarden](Bitwarden).
-
-### How do I copy my key to a server or manage authorized_keys?
-
-Use **Copy Key to Server** (`Ctrl+Shift+K` / `Cmd+Shift+K`) for a quick install. Use [Authorized Keys](Authorized-Keys) to review or edit the full list (local or remote). See [Key Management](Key-Management).
-
-### Host key verification failed — what now?
-
-The server’s fingerprint changed (or is new). Remove the old entry in the [Known Hosts](Known-Hosts) editor, save, connect again, and accept the new key.
-
----
-
-## Terminal and UI
-
-### How do I get a plain / full-width terminal?
-
-Hide the sidebar with `F9` (`Cmd+B` on macOS), or set **When a Terminal Opens → Hide Sidebar** in Settings. See [Plain Terminal Mode](Plain-Terminal-Mode).
-
-### Full vs Minimal sidebar?
-
-**Full** shows names and details. **Minimal** is a narrow icon strip. Switch in **Settings → Interface → Sidebar Mode**, or use the minimize control on the sidebar. See [Sidebar](Sidebar).
-
-### Why don’t Espanso, F9, or F10 work in the terminal?
-
-SSH Pilot may capture some shortcuts. Enable **Terminal Shortcut Pass-through** in **Settings → Terminal → Keyboard**, or unassign conflicting shortcuts. F10 is left free for apps like `htop`. See [Troubleshooting](Troubleshooting#terminal-issues) and [Keyboard Shortcuts](Keyboard-Shortcuts).
-
-### VTE vs PyXterm.js?
-
-Two terminal backends. VTE is the native GTK terminal (default on macOS). PyXterm.js (Linux) runs xterm.js in WebKitGTK and often works better with complex TUI apps. Switch in **Settings → Terminal → Backend**. See [Terminal](Terminal#terminal-backend).
+**Will edits in SSH Pilot change my `~/.ssh/config`?**  
+In default mode, yes — that keeps the CLI and the app in sync. Use [Isolated Mode](Isolated-Mode) if you want them separate.
 
 ---
 
-## Files and extras
+## Terminal & File Management
 
-### SFTP vs legacy SCP?
+**What terminal features are available?**  
+Local terminals, split view, broadcast mode, find, zoom, copy/paste (including optional copy-on-select and paste-on-right-click). See [Terminal](Terminal).
 
-Use the dual-pane [File Manager](File-Manager) for browsing and drag-and-drop. SCP is a legacy single-transfer dialog (toolbar / Omni-search `scp`). Prefer SFTP for everyday work.
+**How do I get a plain / full-width terminal?**  
+Hide the sidebar with `F9` / `Cmd+B`, or set **When a Terminal Opens → Hide Sidebar** in Settings. See [Plain Terminal Mode](Plain-Terminal-Mode).
 
-### Can I manage Docker over SSH?
-
-Yes. Enable the **Docker Console** plugin in **Settings → Plugins**, then open it from Tools or a connection’s right-click menu. See [Docker](Docker).
-
-### Telnet, Serial, Mosh, Kubernetes?
-
-Create a connection and change **Protocol** in the editor. See [Protocols](Protocols).
+**How do I work with remote files?**  
+Use the dual-pane SFTP [File Manager](File-Manager) (`Ctrl+Shift+O` / `Cmd+Shift+O`, or **Manage Files**). Legacy SCP is still available for quick one-off transfers. On Linux you can also open a host in your system file manager when supported.
 
 ---
 
-## Help and packaging
+## Key Management & Authentication
 
-### `ssh user@host` works, but SSH Pilot won’t connect?
+**How do I generate a new SSH key from the app?**  
+Open **Copy Key to Server** (`Ctrl+Shift+K` / `Cmd+Shift+K`), choose **Generate new key**, pick `ed25519` or `rsa` (3072-bit), optionally encrypt with a passphrase, then **OK**. See [Key Management](Key-Management).
 
-Often the graphical password prompt (askpass) is failing. Run `sshpilot --verbose` and check for `ASKPASS:` lines, or read `$XDG_RUNTIME_DIR/sshpilot-askpass.log`. See [Troubleshooting](Troubleshooting#connection-issues).
+**Will existing keys show up in the key picker?**  
+Yes. Keys with matching `.pub` files under your SSH directory are discovered and listed.
 
-### How do I report a bug?
+**How do I copy a key to a remote server?**  
+Select a server and use **Copy Key to Server** (toolbar or `Ctrl+Shift+K` / `Cmd+Shift+K`). You can reuse an existing key or generate one first.
 
-Run `sshpilot --diagnostics` and attach the sanitized zip to a [GitHub Issue](https://github.com/mfat/sshpilot/issues). Do not include real passwords or private keys. See [Troubleshooting](Troubleshooting#reporting-bugs).
+**How do I manage authorized_keys?**  
+Local: application menu → **Manage Local authorized_keys…**. Remote: right-click a connection → **Manage authorized_keys…**. See [Authorized Keys](Authorized-Keys).
 
-### Does Flatpak change behavior?
+**I'm still being prompted for a passphrase even though it's saved!**  
+If your SSH config disables the agent, or **BatchMode** is on, OpenSSH may keep prompting. Prefer loading keys into `ssh-agent` (**Add keys to agent** on the connection), or adjust those options. See [Credentials](Credentials) and [Key Management](Key-Management).
 
-Yes, slightly. The sandbox can affect external terminals and some host integrations. Prefer the native package when you need tight system integration. See [Installation](Installation#flatpak-all-linux-distributions).
+**My private key isn't being used for authentication!**  
+Non-default key names often need to be selected explicitly in the connection editor (Authentication), rather than relying on automatic discovery.
+
+**Host key verification failed — what now?**  
+Remove the old fingerprint in the [Known Hosts](Known-Hosts) editor, save, reconnect, and accept the new key.
+
+---
+
+## Security & Privacy
+
+**Does it store passwords or passphrases in plain text?**  
+No. Secrets go into a credential backend (system keyring / libsecret, KeePass, Bitwarden/Vaultwarden, or `pass`). See [Security](Security) and [Credentials](Credentials).
+
+**How does SSH Pilot protect my credentials?**  
+Connect-time secrets are supplied to OpenSSH through askpass — not typed into the terminal stream or written into preference files as plaintext. See [Security](Security).
+
+**Is the application open source?**  
+Yes. SSH Pilot is free software under the GPL v3 license.
+
+**Where can I find askpass debug logs?**  
+`sshpilot-askpass.log` under `$XDG_RUNTIME_DIR` (or `SSHPILOT_ASKPASS_LOG_DIR` if set). You can also run `sshpilot --verbose` and look for `ASKPASS:` lines. See [Troubleshooting](Troubleshooting#connection-issues).
+
+---
+
+## Customization & Appearance
+
+**Can I adjust the interface to my preferences?**  
+Yes — themes, accent color, terminal fonts/schemes, sidebar Full vs Minimal, and what the sidebar shows. See [Settings](Settings) and [Sidebar](Sidebar).
+
+**Default shortcuts interfere with another app I use in the terminal.**  
+Open **Settings → Shortcuts** (or `Ctrl+?` / `Cmd+?`) and change or clear the shortcut. Or enable **Terminal Shortcut Pass-through** under **Settings → Terminal → Keyboard**. See [Keyboard Shortcuts](Keyboard-Shortcuts).
+
+---
+
+## Troubleshooting & Support
+
+**CLI `ssh` works, but SSH Pilot won’t connect?**  
+Usually the graphical askpass prompt failed. Run `sshpilot --verbose` and check `ASKPASS:` logs. See [Troubleshooting](Troubleshooting#connection-issues).
+
+**Does it support feature X/Y/Z?**  
+If OpenSSH supports it, SSH Pilot usually does — it uses your config and the system `ssh`. Common options such as `Host` patterns, `IdentityFile`, `ProxyJump`, and port forwarding are supported. See [Connections](Connections) and [Protocols](Protocols) for non-SSH connection types.
+
+**How do I report a bug?**  
+Run `sshpilot --diagnostics` and attach the sanitized zip to a [GitHub Issue](https://github.com/mfat/sshpilot/issues). See [Troubleshooting](Troubleshooting#reporting-bugs).
+
+**Where can I ask questions or follow updates?**  
+[GitHub Issues](https://github.com/mfat/sshpilot/issues) for bugs and requests, and the Telegram channel [t.me/sshpilot](https://t.me/sshpilot) for announcements and community chat.
 
 ---
 
 ## Related
 
-- [Troubleshooting](Troubleshooting) -- Fixes for specific failures
-- [Quick Start](Quick-Start) -- First connection
-- [Keyboard Quick Reference](Keyboard-Quick-Reference) -- Everyday shortcuts
-- [Security](Security) -- How secrets are handled
+- [Troubleshooting](Troubleshooting) -- Step-by-step fixes  
+- [Quick Start](Quick-Start) -- First connection  
+- [Security](Security) -- Storage and autofill design  
+- [Keyboard Quick Reference](Keyboard-Quick-Reference) -- Everyday shortcuts  
