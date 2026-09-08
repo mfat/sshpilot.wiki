@@ -1,6 +1,6 @@
 # Welcome to SSH Pilot
 
-**SSH Pilot** is a modern SSH and SFTP client for Linux and macOS. It gives you a beautiful graphical interface for managing your servers while using your system's native OpenSSH under the hood -- so every advanced SSH feature just works.
+**SSH Pilot** is a modern SSH and SFTP client for Linux and macOS. It is gives you a user-friendly graphical interface for managing your servers. SSH Profile is a terminal, a SSH config editor, and an SFTP file manager, with a lot of features.
 
 > These docs describe the current SSH Pilot release. For release notes, see [GitHub Releases](https://github.com/mfat/sshpilot/releases).
 
