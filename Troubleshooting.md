@@ -80,6 +80,52 @@ Some programs like `htop` (F10) and `mc` (F9) use function keys that SSH Pilot m
 
 ---
 
+### Dead keys and AltGr produce nothing (tilde, caret, accents)
+
+On some Wayland sessions -- most often **KDE Plasma** -- characters that need a dead key or
+an AltGr combination produce nothing in SSH Pilot: no character in the terminal, and none
+in the sidebar search box either.
+
+Reported for the **Danish** and **Swedish** layouts with `~` ([#1257](https://github.com/mfat/sshpilot/issues/1257)),
+but the same thing affects **any layout that types through dead keys or AltGr** -- Nordic,
+German, French, Spanish, Portuguese, Czech, Turkish and others -- and any character they
+produce (`~`, `^`, `` ` ``, `´`, `¨`, `@`, `\`, `|`, `{`, `}`, accented letters).
+
+**This is not an SSH Pilot bug.** It is the GTK Wayland input method: with no input method
+running, the compositor never delivers the composed character. Ptyxis, GNOME Console and
+other GTK apps on the same session behave the same way, while Qt apps such as Konsole, and
+Alacritty, foot or MATE Terminal, keep working -- which is why it looks like an SSH Pilot
+problem.
+
+**How to fix (recommended -- fixes every GTK app at once):**
+
+1. Install an input method: `ibus` (or `fcitx5`).
+2. On Plasma: **System Settings > Keyboard > Virtual Keyboard**, select it.
+3. Log out and back in, then try again.
+
+**Quick workaround -- bypass the Wayland input method for SSH Pilot only:**
+
+```bash
+# Flatpak, one run
+flatpak run --env=GTK_IM_MODULE=simple io.github.mfat.sshpilot
+
+# Flatpak, permanently
+flatpak override --user --env=GTK_IM_MODULE=simple io.github.mfat.sshpilot
+
+# Native install
+GTK_IM_MODULE=simple sshpilot
+```
+
+Do **not** use `GTK_IM_MODULE=wayland` -- that is the setting that fails. Note that
+`simple` disables input method features you may need for other languages, so the input
+method install is the better long-term fix.
+
+**To confirm it is this problem:** try the dead key in SSH Pilot's sidebar search box. If
+it fails there too, the character is being lost before it ever reaches the terminal, and
+this is the cause.
+
+---
+
 ### Terminal looks different from my regular terminal
 
 SSH Pilot uses its own terminal settings. To match your regular terminal:

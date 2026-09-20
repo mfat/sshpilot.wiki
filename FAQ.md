@@ -133,6 +133,9 @@ Open **Settings → Shortcuts** (or `Ctrl+?` / `Cmd+?`) and change or clear the 
 **CLI `ssh` works, but SSH Pilot won’t connect?**  
 Usually the graphical askpass prompt failed. Run `sshpilot --verbose` and check `ASKPASS:` logs. See [Troubleshooting](Troubleshooting#connection-issues).
 
+**`~`, `^` or accented characters don't type at all (Danish, Swedish, German, French... layouts)?**  
+A Wayland input-method problem, not an SSH Pilot one -- it hits every GTK terminal on the session. Install `ibus` or `fcitx5` and select it as the virtual keyboard, or run with `GTK_IM_MODULE=simple`. See [Troubleshooting](Troubleshooting#dead-keys-and-altgr-produce-nothing-tilde-caret-accents).
+
 **Does it support feature X/Y/Z?**  
 If OpenSSH supports it, SSH Pilot usually does — it uses your config and the system `ssh`. Common options such as `Host` patterns, `IdentityFile`, `ProxyJump`, and port forwarding are supported. See [Connections](Connections) and [Protocols](Protocols) for non-SSH connection types.
 
