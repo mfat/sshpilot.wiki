@@ -4,6 +4,7 @@
 - [Main Window](Main-Window)
 - [Sidebar](Sidebar)
 - [Connections](Connections)
+- [Commands & Port Knocking](Connection-Commands)
 - [Groups](Groups)
 - [Terminal](Terminal)
 - [File Manager](File-Manager)

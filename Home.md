@@ -69,6 +69,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Main Window](Main-Window) -- Layout, start page, and tabs
 - [Sidebar](Sidebar) -- Full and Minimal connection list
 - [Connections](Connections) -- Create, edit, and organize your servers
+- [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [Groups](Groups) -- Color-coded folders and nested groups
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files visually

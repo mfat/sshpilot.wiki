@@ -63,23 +63,31 @@ Configure what gets forwarded through the SSH connection:
 - **X11 Forwarding** -- Forward X11 display for graphical apps
 - **Port Forwarding** -- Set up local, remote, or dynamic (SOCKS) port forwards
 
-### Proxy
+### Commands
 
-Set up multi-hop connections using `ProxyJump`:
+Run automated hooks before, during, or after connecting:
 
-1. Click **Add Proxy Hop**
-2. Select an existing connection as the jump host
-3. Add multiple hops if needed
+- **Pre-Connection Command** -- Run a shell command locally on your machine *before* connecting. Perfect for **port knocking** (`knock`, `fwknop`), VPN initiation, or cloud firewall authorization.
+- **Local Command** -- Run locally on your machine after the SSH session connects (`LocalCommand`, requires `PermitLocalCommand`).
+- **Remote Command** -- Run automatically on the remote server upon login (e.g. `tmux`, `htop`, administrative menus).
+
+For complete examples and configuration instructions, see **[Commands & Port Knocking](Connection-Commands)**.
 
 ### Advanced
 
 For power users:
 
-- **Pre-command** -- Command to run before connecting
-- **Local command** -- Command to run on your machine after connecting
-- **Remote command** -- Command to run on the server after connecting
-- **Extra SSH config** -- Additional SSH options for this connection
+- **Proxy Jump** -- Multi-hop connections through jump hosts (`ProxyJump` / `ProxyCommand`)
+- **Extra SSH config** -- Additional custom OpenSSH directives for this connection
 - **Aliases** -- Alternative hostnames for this connection
+- **Session options** -- Configure terminal session types and forward failure behavior
+
+### Wake on LAN
+
+Send a magic packet to wake the remote server before connecting:
+
+- **MAC Address** -- Hardware MAC address of the server
+- **Broadcast IP & Port** -- Network broadcast target (default: `255.255.255.255:9`)
 
 ---
 
@@ -241,6 +249,7 @@ This shows the resolved configuration as if you ran `ssh -G <hostname>`.
 ## Next Steps
 
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
+- [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [File Manager](File-Manager) -- Browse and transfer files
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Authorized Keys](Authorized-Keys) -- Local and remote authorized_keys editors
