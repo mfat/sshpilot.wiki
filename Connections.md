@@ -65,11 +65,10 @@ Configure what gets forwarded through the SSH connection:
 
 ### Commands
 
-Run automated hooks before, during, or after connecting:
+Two groups: what SSH Pilot runs *before* connecting, and what OpenSSH is told:
 
-- **Pre-Connection Command** -- Run a shell command locally on your machine *before* connecting. Perfect for **port knocking** (`knock`, `fwknop`), VPN initiation, or cloud firewall authorization.
-- **Local Command** -- Run locally on your machine after the SSH session connects (`LocalCommand`, requires `PermitLocalCommand`).
-- **Remote Command** -- Run automatically on the remote server upon login (e.g. `tmux`, `htop`, administrative menus).
+- **Port Knocking and Pre-Connect** -- Choose one: a built-in **port knock sequence** (`7000,8000,9000`, `:udp` for UDP, no tool to install) or **run a pre-connect command** locally (`fwknop -n %h`, VPN dial-up, cloud firewall rule, with `%h`/`%p`/`%u` tokens, **Test** button, configurable timeout, and an optional *do not connect if it fails* gate).
+- **SSH Commands** -- **Local Command** (runs locally after connect, `LocalCommand`) and **Remote Command** (runs on the server at login, e.g. `tmux`, `htop`).
 
 For complete examples and configuration instructions, see **[Commands & Port Knocking](Connection-Commands)**.
 
