@@ -28,6 +28,9 @@ flatpak install flathub io.github.mfat.sshpilot
 ```
 Or install from [Flathub](https://flathub.org/en/apps/io.github.mfat.sshpilot). See [Installation](Installation#flatpak-all-linux-distributions).
 
+**Can the Flatpak use IdentityFile keys outside `~/.ssh`?**  
+No — not by default. The Flatpak sandbox only grants access to `~/.ssh`, so an `IdentityFile` (or key picker path) outside that directory is not readable by the app or by OpenSSH inside the sandbox. Keep keys under `~/.ssh`, or grant extra filesystem access with [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) / `flatpak override` (for example `--filesystem=home` or a specific directory). Native packages (DEB, RPM, AUR, etc.) do not have this restriction.
+
 **How do I install packages on Debian/Ubuntu or Fedora-based systems?**  
 Use the PPA (Ubuntu) or COPR (Fedora/RHEL), or download packages from [Releases](https://github.com/mfat/sshpilot/releases/). Details: [Installation](Installation).
 
