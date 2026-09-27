@@ -87,6 +87,8 @@ Under **Agent and hardware keys** you can also set:
 
 PKCS#11 is an optional provider path on a key-based connection -- it is not a separate top-level “authentication method” next to Password.
 
+> **Tip:** If you use the same keys and agent settings across multiple servers, create a [Login Profile](Login-Profiles). You can link it to servers or groups and update your keys across all of them in one place.
+
 ---
 
 ## Managing Remote authorized_keys
@@ -129,6 +131,7 @@ Exact library paths depend on your OS and the vendor package you installed.
 
 ## Next Steps
 
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles
 - [Security](Security) -- Why password and passphrase handling is designed to be safe
 - [Credentials](Credentials) -- Store passwords and passphrases in a vault
 - [Authorized Keys](Authorized-Keys) -- Edit local or remote authorized_keys

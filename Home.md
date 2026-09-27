@@ -47,6 +47,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | **SCP Transfers** | Legacy quick upload or download of individual files |
 | **Key Management** | Generate SSH keys and copy them to servers (ssh-copy-id) |
 | **Credential Storage** | Choose between libsecret, KeePass, Bitwarden, and pass |
+| **Login Profiles** | Reusable authentication bundles (keys, passwords, agent settings) for connections and groups |
 | **Docker Console** | Manage local or remote Docker/Podman containers |
 | **Command Snippets** | Save and reuse frequently run commands |
 | **Groups & Colors** | Organize servers into color-coded groups |
@@ -69,6 +70,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Main Window](Main-Window) -- Layout, start page, and tabs
 - [Sidebar](Sidebar) -- Full and Minimal connection list
 - [Connections](Connections) -- Create, edit, and organize your servers
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles for servers and groups
 - [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [Groups](Groups) -- Color-coded folders and nested groups
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode

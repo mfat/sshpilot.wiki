@@ -159,6 +159,7 @@ The first tab (labeled "Start") is pinned and cannot be closed. It always shows 
 - [Sidebar](Sidebar) -- Full and Minimal connection list
 - [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- How to create, edit, and organize your servers
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles for servers and groups
 - [Terminal](Terminal) -- Tabs, split view, and terminal features
 - [Omni-search](Omni-search) -- Global search for connections and actions
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference

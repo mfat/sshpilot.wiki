@@ -103,6 +103,12 @@ Non-default key names often need to be selected explicitly in the connection edi
 **Host key verification failed — what now?**  
 Remove the old fingerprint in the [Known Hosts](Known-Hosts) editor, save, reconnect, and accept the new key.
 
+**Can I reuse the same login credentials and keys across multiple servers?**  
+Yes. Use **Login Profiles** (application menu → **Login Profiles**). You can define a reusable bundle with your username, private keys, agent options, login password, and sudo password, then assign it to individual connections or entire groups. See [Login Profiles](Login-Profiles).
+
+**What happens if I edit a server's config in my terminal after assigning a login profile?**  
+SSH Pilot includes automatic drift detection. If you edit a host block in `~/.ssh/config` using an external editor so that its authentication settings differ from its profile, SSH Pilot safely detaches the connection and preserves your edits. See [Login Profiles](Login-Profiles#drift-detection-external-edits).
+
 ---
 
 ## Security & Privacy
@@ -152,6 +158,7 @@ Run `sshpilot --diagnostics` and attach the sanitized zip to a [GitHub Issue](ht
 
 ## Related
 
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles
 - [Troubleshooting](Troubleshooting) -- Step-by-step fixes  
 - [Quick Start](Quick-Start) -- First connection  
 - [Security](Security) -- Storage and autofill design  

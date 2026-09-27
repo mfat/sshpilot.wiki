@@ -123,10 +123,32 @@ You can reorder groups and move connections between them by dragging.
 Right-click a group header for these actions:
 
 - **Edit Group** -- change name and color
+- **Set Login Profile…** -- assign a [Login Profile](Login-Profiles) inherited by connections in the group
 - **Open in Split View** -- open all connections in a split view
 - **Run Command** -- execute a command on all connections in the group
 - **Ungroup** -- move to the top level (nested groups only)
 - **Delete Group** -- remove the group (connections are kept, just ungrouped)
+
+---
+
+## Group Login Profiles
+
+You can link a [Login Profile](Login-Profiles) to an entire group so that every server in that group shares the same authentication settings (username, keys, passwords, agent options):
+
+1. Right-click the group header in the sidebar
+2. Select **Set Login Profile…**
+3. Choose a profile from the dropdown
+4. Review the member connections:
+   - Connections inheriting settings or with no explicit profile are checked by default.
+   - Connections that already have an explicit profile assigned remain unchecked by default to protect deliberate per-server settings.
+5. Click **Save**
+
+### How Inheritance Works
+
+- **Automatic propagation:** Connections in the group automatically inherit the profile's authentication settings and username.
+- **Subgroups inherit:** Nested subgroups inherit the parent group's login profile unless the subgroup configures its own profile.
+- **Explicit overrides:** An explicit login profile assigned directly to an individual connection always overrides the group's profile.
+- **Detaching:** If you clear a group's profile, member connections keep their current settings intact.
 
 ---
 
@@ -141,3 +163,12 @@ Right-click a group header for these actions:
 - **Colors propagate**: Turn on "Use Group Color for Child Rows" to color an entire branch of your hierarchy with one color
 - **Quick access**: Middle-click a group to open all its servers at once
 - **Nesting limit**: There is no limit to nesting depth, but 2-3 levels is usually enough
+- **Group Profiles**: Assign a login profile to your cloud or project groups so newly added servers are immediately ready to connect
+
+---
+
+## Next Steps
+
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles
+- [Connections](Connections) -- Managing and organizing servers
+- [Sidebar](Sidebar) -- Connection list modes and appearance

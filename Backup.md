@@ -10,6 +10,7 @@ SSH Pilot lets you back up your settings, connections, snippets, and credentials
 |------|----------|
 | App settings (UI preferences, shortcuts, themes) | Yes |
 | Connections and groups | Yes |
+| Login profiles and group links | Yes |
 | Snippets library | Yes |
 | SSH config file | Yes |
 | Known hosts file | Yes |
@@ -108,6 +109,9 @@ Backup archives can be encrypted for extra security.
 ### Version tracking
 Backups include version information so SSH Pilot knows what format they are in.
 
+### Login profiles and group links
+Login profiles, group links, and their vault credentials are preserved in backups. When restoring, profiles are restored before connections so that linked servers immediately find their profiles.
+
 ### Bitwarden size limit
 Secure notes have a maximum size. If a backup is too large (many private keys or a large SSH config), SSH Pilot warns you. Exclude private keys to reduce size.
 
@@ -125,6 +129,7 @@ Secure notes have a maximum size. If a backup is too large (many private keys or
 
 ## Next Steps
 
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles
 - [Bitwarden & Vaultwarden](Bitwarden) -- Credential and backup vault details
 - [Credentials](Credentials) -- Set up password storage
 - [Settings](Settings) -- Customize SSH Pilot

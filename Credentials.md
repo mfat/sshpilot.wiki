@@ -100,11 +100,23 @@ This removes cached credentials from SSH Pilot's memory. It does not delete entr
 
 ---
 
+## Login Profile Credentials
+
+Instead of saving passwords separately for each connection, you can attach passwords directly to a [Login Profile](Login-Profiles):
+
+- **Login passwords:** Stored once per profile in your active credential vault. All connections linked to that profile share the single password entry, avoiding redundant entries.
+- **Sudo passwords:** Stored once per profile in your vault. SSH Pilot uses this password for privileged SFTP operations (e.g. root file editing) and remote tasks on linked hosts.
+- **Key passphrases:** When configuring private keys on a login profile, per-key passphrases can be saved in your vault as well.
+
+---
+
 ## Tips
 
 > **Tip:** Use libsecret (GNOME Keyring) on Linux for the smoothest experience. Credentials unlock automatically when you log in and are never exposed in plain text.
 
 > **Tip:** If you use multiple machines, Bitwarden sync lets you share credentials across all of them without manual export/import.
+
+> **Tip:** Use **Login Profiles** if you manage server fleets that share common administrative credentials or SSH keys.
 
 > **Tip:** For maximum security, choose **SSH Agent Only** and use a hardware security key. No passwords are ever stored on disk.
 
@@ -112,6 +124,7 @@ This removes cached credentials from SSH Pilot's memory. It does not delete entr
 
 ## Next Steps
 
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles
 - [Security](Security) -- Why storage and autofill are designed to be safe
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Backup](Backup) -- Save and restore your settings

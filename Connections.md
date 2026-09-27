@@ -50,7 +50,8 @@ The connection editor has several tabs for advanced configuration:
 
 Choose how SSH Pilot logs in to the server:
 
-- **Password** -- Enter and save a password (stored securely in your credential manager)
+- **Login Profile** -- Link this connection to a reusable [Login Profile](Login-Profiles) or set it to **Inherit from group**. You can pick a profile from the **Login profile** dropdown here, or click the people icon next to the **Username** field on the **Connection** (General) tab. When a profile is linked, the username and authentication settings are locked to match the profile. Click the **Manage Profiles** icon button (people icon) to create or edit profiles without leaving the dialog.
+- **Password** -- Enter and save a standalone password (stored securely in your credential manager)
 - **Public Key** -- Select an SSH key file for key-based authentication
 - **Certificate** -- Optionally provide a certificate file
 - **PKCS#11 Provider** -- For hardware security keys (YubiKey, etc.)
@@ -229,6 +230,7 @@ Select multiple connections with `Ctrl+click` (or `Cmd+click` on macOS), then ri
 - **Run Command on Hosts** -- Execute the same command on all selected servers (if all support remote commands)
 - **Wake on LAN** -- Wake all selected servers that have MAC addresses configured
 - **Move to Group** / **Copy to Group** / **Ungroup** -- Batch group operations
+- **Assign Login Profile…** -- Link all selected connections to a [Login Profile](Login-Profiles) with a diff preview before applying
 - **Pin to Start Page** / **Unpin from Start Page** -- Batch pin operations
 - **Delete** -- Delete all selected connections
 
@@ -247,6 +249,7 @@ This shows the resolved configuration as if you ran `ssh -G <hostname>`.
 
 ## Next Steps
 
+- [Login Profiles](Login-Profiles) -- Reusable authentication bundles
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [File Manager](File-Manager) -- Browse and transfer files

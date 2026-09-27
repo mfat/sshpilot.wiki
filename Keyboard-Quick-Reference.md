@@ -68,6 +68,7 @@ In the file manager:
 | Copy key to server | `Ctrl+Shift+K` (`Cmd+Shift+K` on macOS) |
 | Edit SSH config | Right-click > Edit Connection |
 | Manage authorized_keys | Right-click > Manage authorized_keys… ([guide](Authorized-Keys)) |
+| Manage Login Profiles | Menu > Login Profiles ([guide](Login-Profiles)) |
 | Known Hosts Editor | Menu > SSH > Known Hosts Editor ([guide](Known-Hosts)) |
 | Local authorized_keys | Menu > SSH > Manage Local authorized_keys… |
 
@@ -141,6 +142,7 @@ Right-click any connection in the sidebar for:
 
 Local SSH tools (application menu → SSH):
 
+- **Login Profiles** -- [Login Profiles](Login-Profiles)
 - **Known Hosts Editor** -- [Known Hosts](Known-Hosts)
 - **Manage Local authorized_keys…** -- [Authorized Keys](Authorized-Keys)
 
