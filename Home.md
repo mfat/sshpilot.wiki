@@ -5,7 +5,7 @@
 > These docs describe the current SSH Pilot release. For release notes, see [GitHub Releases](https://github.com/mfat/sshpilot/releases).
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/main-window.png" alt="SSH Pilot main window" width="90%" /><br/>
+<img src="https://raw.githubusercontent.com/mfat/sshpilot/12106ced085fb249cf86fb060679a54cf82c7299/screenshots/main.webp" alt="SSH Pilot main window" width="90%" /><br/>
 <em>Sidebar, terminal, and SFTP panes in one window</em>
 </p>
 
