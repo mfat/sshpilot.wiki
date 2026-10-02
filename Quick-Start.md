@@ -12,7 +12,7 @@ Open SSH Pilot from your application menu (Linux) or Applications folder (macOS)
 You will see the main window with a sidebar on the left and a welcome page in the center.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/main-window.png" alt="Main window" width="90%" />
+<img src="https://raw.githubusercontent.com/mfat/sshpilot/12106ced085fb249cf86fb060679a54cf82c7299/screenshots/main.webp" alt="Main window" width="90%" />
 </p>
 
 ---
