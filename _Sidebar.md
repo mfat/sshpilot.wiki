@@ -23,6 +23,7 @@
 - [Bitwarden & Vaultwarden](Bitwarden)
 - [Settings](Settings)
 - [Isolated Mode](Isolated-Mode)
+- [Command Line](Command-Line)
 - [Backup](Backup)
 - [Plugins](Plugins)
 - [FAQ](FAQ)
