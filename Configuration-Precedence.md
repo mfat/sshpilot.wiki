@@ -1,17 +1,16 @@
 # Configuration Precedence
 
-When the same option is set in more than one place, which value wins? In SSH Pilot the answer is always **OpenSSH's own rules**. SSH Pilot does not have a precedence system of its own. It launches a saved host exactly as typing `ssh <alias>` in a terminal would, and it shows you what OpenSSH decided.
+When the same option is set in more than one place, which value wins? SSH Pilot uses **OpenSSH's own precedence**, with no rules of its own. A saved host connects exactly as typing `ssh <alias>` in a terminal would.
 
-This page explains those rules, the few places where SSH Pilot adds something, and how to find out why a value was used.
+To **override** that, use **Settings → SSH Options**. Options set there beat everything in every configuration file.
 
 ---
 
 ## The short version
 
-1. **Your SSH configuration is the source of truth.** Everything you set in the connection editor or a login profile is written as normal lines into the host's `Host` block in `~/.ssh/config`.
-2. **OpenSSH keeps the first value it finds** for most options, reading the file from top to bottom.
-3. **Settings → SSH Options** are added to every SSH command, and the command line beats every file. They are the one deliberate exception, and they start empty.
-4. SSH Pilot **never reorders your file, never blocks an edit, and never quietly changes what you wrote** to make a value win. It marks a setting that has no effect and tells you which line wins instead.
+1. **OpenSSH decides.** Everything you set in the connection editor or a login profile is written as normal lines into the host's `Host` block in `~/.ssh/config`. OpenSSH then picks the value, as it would in a terminal: for most options, the **first** value it finds, reading the file from top to bottom.
+2. **Settings → SSH Options beat everything.** They are added to every SSH command, and the command line wins over every file. This is how you override OpenSSH's precedence. They start empty, so nothing is overridden until you set something.
+3. SSH Pilot **never reorders your file, never blocks an edit, and never quietly changes what you wrote** to make a value win. It marks a setting that has no effect and tells you which line wins instead.
 
 ---
 
@@ -107,11 +106,8 @@ Connections of other [protocols](Protocols) (RDP, Telnet, Serial, Mosh, Docker, 
 
 ### Making your value win
 
-SSH Pilot leaves this to you, because moving blocks changes other hosts too:
-
-- **Move the general block down.** Put `Host *` (and broad patterns) at the end of the file.
-- **Or remove the option from the general block,** if it should not apply to every host.
-- **Or use Settings → SSH Options** if you really want one value for every connection.
+- **Override it in Settings → SSH Options.** This beats every configuration file. It applies to every connection, so use it for values you want everywhere (a timeout, host key checking, compression, an address family, or any other option under **Additional Options**).
+- **For one host only, change the file.** Put `Host *` and broad patterns at the end of the file, or remove the option from the general block. [Advanced Configuration](Advanced-Configuration) shows every block in order and lets you move or edit them. SSH Pilot never does this for you, because moving a block changes other hosts too.
 
 ---
 
