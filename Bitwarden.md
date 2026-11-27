@@ -43,7 +43,7 @@ Both talk to the same Bitwarden/Vaultwarden vault. They use the same vault folde
 
 ### Choosing a backend
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Under **Credential Backend**, select **Bitwarden / Vaultwarden** or **Bitwarden via rbw**
 3. Follow the setup wizard to sign in
 

@@ -12,82 +12,80 @@ SSH Pilot reads your existing `~/.ssh/config` file to discover servers. When you
 
 ## Creating a New Connection
 
-### Step 1 -- Open the Connection Editor
-
-Click the **+** button at the top of the sidebar, or press `Ctrl+Shift+N` (`Cmd+N` on macOS).
-
-### Step 2 -- Fill in the Details
-
-The connection editor has several tabs. At minimum, fill in the **General** tab:
+1. Click **+** at the top of the sidebar, press `Ctrl+Shift+N` (`Cmd+N` on macOS), or choose **New Connection** in the main menu.
+2. On the **Connection** page, fill in at least:
 
 | Field | What to enter | Example |
 |-------|---------------|---------|
-| **Name** | A friendly nickname | `My Web Server` |
-| **Hostname** | Server IP or domain | `192.168.1.100` or `example.com` |
-| **Username** | Your login name | `ubuntu` or `root` |
-| **Port** | SSH port (default: 22) | `22` |
+| **Protocol** | SSH, or another [protocol](Protocols) | `SSH` |
+| **Name (optional)** | The alias you will use (`ssh <name>`); one word, no spaces | `web-prod` |
+| **Hostname / IP address** | Server IP or domain | `192.168.1.100` |
+| **Port** | Default 22 | `22` |
+| **Username** | Your login name | `ubuntu` |
 
-### Step 3 -- Save
-
-Click **Save** or press `Ctrl+S` (`Cmd+S` on macOS). The connection appears in your sidebar.
+   Under **Organize** you can pick a **Group** and add **Tags**.
+3. Click **Save** or press `Ctrl+S` (`Cmd+S`). The connection appears in your sidebar and as a `Host` block in `~/.ssh/config`.
 
 ---
 
 ## Editing a Connection
 
-1. Right-click the connection in the sidebar
-2. Select **Edit Connection**
-3. Make your changes
-4. Click **Save**
+Right-click the connection and choose **Edit**, change what you need, and click **Save**.
+
+The editor checks every change with OpenSSH before saving. It shows what a connection would really use, including settings it **inherits** from other blocks such as `Host *` or an included file. If a value you set here has no effect, because an earlier block sets it first, the field says so and names the line that wins. Your edit is kept; SSH Pilot never moves or rewrites other blocks for you. To change those other blocks, follow the **Advanced Configuration** button on the notice.
+
+**Shared Host lines.** If a block names several hosts (`Host web1 web2`), the editor says so and offers **Edit for All** or **Edit Separately**. Separately gives this host a block of its own.
 
 ---
 
-## Connection Editor Tabs
+## The Connection Editor
 
-The connection editor has several tabs for advanced configuration:
+The editor has a sidebar of pages, with a search field at the top that finds any setting. A mark on a page means a setting on it is overridden.
+
+### Connection
+
+Protocol, name, address, port and username, plus **Group** and **Tags**. The people button next to **Username** links a [Login Profile](Login-Profiles).
 
 ### Authentication
 
-Choose how SSH Pilot logs in to the server:
+How SSH Pilot logs in. The page shows the block's own lines; nothing is hidden behind a "key or password" mode.
 
-- **Login Profile** -- Link this connection to a reusable [Login Profile](Login-Profiles) or set it to **Inherit from group**. You can pick a profile from the **Login profile** dropdown here, or click the people icon next to the **Username** field on the **Connection** (General) tab. When a profile is linked, the username and authentication settings are locked to match the profile. Click the **Manage Profiles** icon button (people icon) to create or edit profiles without leaving the dialog.
-- **Password** -- Enter and save a standalone password (stored securely in your credential manager)
-- **Public Key** -- Select an SSH key file for key-based authentication
-- **Certificate** -- Optionally provide a certificate file
-- **PKCS#11 Provider** -- For hardware security keys (YubiKey, etc.)
+- **Profile**: link the connection to a [Login Profile](Login-Profiles), choose **Inherit from group**, or **Don't use a profile**. **Manage Profiles…** edits them in place.
+- **Authentication methods**: the five methods OpenSSH knows: Keys (publickey), Keyboard-interactive (PAM, one-time codes), Password, Kerberos (GSSAPI) and Host-based. Tick the methods to try and drag them (or use the row menu, or `Alt+Up` / `Alt+Down`) into order. They are tried from the top. **Reset** goes back to the order your OpenSSH configuration sets.
+- **OpenSSH will try:** appears when the order OpenSSH will actually use differs from the one set here, for example because `Host *` decides first. It turns red when no method can work.
+- **SSH Keys**: the keys this host offers (`IdentityFile`). Pick from keys on disk or in your agent, or **Browse…**. **Certificates** works the same way for `CertificateFile`.
+- **Key handling**: **Only offer listed identities** (`IdentitiesOnly`), **Add keys to agent**, and **Forward agent**.
+- **Password**: a saved password, kept in your [credential store](Credentials). A saved password shows as dots: the eye button reveals it, typing replaces it, and erasing it removes it when you save.
+- **Agent and hardware keys**: `IdentityAgent`, a **PKCS#11 provider** and a **FIDO security key provider**.
 
-### Forwarding
+If a server refuses every method you allowed, the failed connection now tells you that your own settings left those methods out, instead of a generic error.
 
-Configure what gets forwarded through the SSH connection:
+### Routing
 
-- **Agent Forwarding** -- Forward your SSH agent to the remote server
-- **X11 Forwarding** -- Forward X11 display for graphical apps
-- **Port Forwarding** -- Set up local, remote, or dynamic (SOCKS) port forwards
+Jump hosts (`ProxyJump`) and the proxy command (`ProxyCommand`), with a picture of the route: this computer, each jump host, then the destination. Drag the jump host cards to reorder them, or remove one. A route the host inherits from another block is shown dimmed, with where it comes from. OpenSSH uses only one of jump hosts and proxy command; the page tells you if one has no effect.
+
+### Port Forwarding
+
+Local, remote and dynamic (SOCKS) forwards. Each rule shows this computer on the left and the server on the right, with an arrow pointing the way the traffic goes and a mark on the side that listens. Also here: **X11 Forwarding**, and **Exit if port forwarding fails**.
 
 ### Commands
 
-Two groups: what SSH Pilot runs *before* connecting, and what OpenSSH is told:
+- **Port Knocking and Pre-Connect**: either a built-in **port knock sequence** (`7000,8000,9000`, `:udp` for UDP, no tool to install) or a **pre-connect command** run locally (`fwknop -n %h`, a VPN dial-up, a cloud firewall rule) with `%h`/`%p`/`%u` tokens, a **Test** button, a timeout, and an optional "do not connect if it fails".
+- **SSH Commands**: **Local Command** (`LocalCommand`) and **Remote Command** (runs on the server at login, for example `tmux`).
 
-- **Port Knocking and Pre-Connect** -- Choose one: a built-in **port knock sequence** (`7000,8000,9000`, `:udp` for UDP, no tool to install) or **run a pre-connect command** locally (`fwknop -n %h`, VPN dial-up, cloud firewall rule, with `%h`/`%p`/`%u` tokens, **Test** button, configurable timeout, and an optional *do not connect if it fails* gate).
-- **SSH Commands** -- **Local Command** (runs locally after connect, `LocalCommand`) and **Remote Command** (runs on the server at login, e.g. `tmux`, `htop`).
+Examples: [Commands & Port Knocking](Connection-Commands).
 
-For complete examples and configuration instructions, see **[Commands & Port Knocking](Connection-Commands)**.
+### Extra Options
 
-### Advanced
-
-For power users:
-
-- **Proxy Jump** -- Multi-hop connections through jump hosts (`ProxyJump` / `ProxyCommand`)
-- **Extra SSH config** -- Additional custom OpenSSH directives for this connection
-- **Aliases** -- Alternative hostnames for this connection
-- **Session options** -- Configure terminal session types and forward failure behavior
+Any other OpenSSH directive for this host, as keyword and value. **Inherited Options** lists what the host gets from other blocks.
 
 ### Wake on LAN
 
-Send a magic packet to wake the remote server before connecting:
+**MAC address**, optional **Broadcast IP** and **WoL port**, and **Wake before connecting**.
 
-- **MAC Address** -- Hardware MAC address of the server
-- **Broadcast IP & Port** -- Network broadcast target (default: `255.255.255.255:9`)
+### Advanced Configuration
+
+The last row of the sidebar opens [Advanced Configuration](Advanced-Configuration) at this host's block, for host patterns, `Match` blocks and everything else the editor does not cover.
 
 ---
 
@@ -138,7 +136,7 @@ Each group can have a color (red, blue, green, orange, purple, cyan, or gray). T
 - A colored bar behind connections in that group
 - Optionally, a tinted terminal background
 
-Configure group colors in **Settings > Groups**.
+Configure group colors in **Settings → Appearance → Group Appearance**.
 
 ### Tags
 
@@ -154,12 +152,10 @@ Tags appear as filter buttons in the sidebar. Click a tag to show only connectio
 
 ## Sorting Connections
 
-Click the sort button at the bottom of the sidebar to cycle through sort modes:
+Click the sort button in the sidebar and pick from its menu:
 
-- **Manual** -- Your custom order (drag to reorder)
-- **Alphabetical** -- Sort by name
-- **By Host** -- Sort by hostname
-- **By Group** -- Group connections together
+- **Manual order** -- the order you arranged (drag rows by their grip to reorder)
+- **Name (A-Z)** / **Name (Z-A)** -- alphabetical by display name
 
 ---
 
@@ -186,14 +182,15 @@ You can also select multiple connections with `Ctrl+click` and press `Delete` to
 Right-click a connection in the sidebar to see all available actions:
 
 ### Connection actions
-- **Open New Connection** -- Connect in a new terminal tab
-- **Edit Connection** -- Open the connection editor
+- **Open in new tab** -- Connect in a new terminal tab
+- **Edit** -- Open the connection editor
 - **Open in Split View** -- Add this connection to a split-view tab
 - **Run Command on Host** -- Execute a remote command (SSH connections only)
-- **Duplicate Connection** -- Create a copy of this connection
+- **Duplicate** -- Create a copy of this connection
 - **Copy Address** -- Copy the hostname/IP to clipboard
 - **Copy SSH Command** -- Copy the full `ssh user@host` command to clipboard
-- **Verify Configuration** -- Check that the SSH config is valid (SSH connections only)
+- **Advanced Configuration** -- Open this connection's block in [Advanced Configuration](Advanced-Configuration)
+- **Dashboard…** -- Live CPU, memory, disk and network figures for the server ([Dashboard](Dashboard))
 
 ### File & key actions
 - **Manage Files** -- Open the SFTP file manager
@@ -238,18 +235,14 @@ Select multiple connections with `Ctrl+click` (or `Cmd+click` on macOS), then ri
 
 ## Viewing Effective SSH Config
 
-To see exactly how OpenSSH will connect to a server:
-
-1. Right-click the connection
-2. Select **Verify Configuration**
-
-This shows the resolved configuration as if you ran `ssh -G <hostname>`.
+To see exactly what OpenSSH will use for a server, right-click the connection and choose **Advanced Configuration**, then open the **Effective** view. It lists every option with its final value and the line it comes from. See [Advanced Configuration](Advanced-Configuration).
 
 ---
 
 ## Next Steps
 
 - [Login Profiles](Login-Profiles) -- Reusable authentication bundles
+- [Advanced Configuration](Advanced-Configuration) -- Patterns, Match blocks and the effective configuration
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [File Manager](File-Manager) -- Browse and transfer files

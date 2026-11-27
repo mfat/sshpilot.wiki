@@ -7,7 +7,7 @@ This guide walks you through connecting to your first server in under a minute.
 
 ## Step 1 -- Launch SSH Pilot
 
-Open SSH Pilot from your application menu (Linux) or Applications folder (macOS).
+Open SSH Pilot from your application menu (Linux), Applications folder (macOS) or Start menu (Windows).
 
 You will see the main window with a sidebar on the left and a welcome page in the center.
 
@@ -33,7 +33,7 @@ If your sidebar is empty, continue to Step 3 to add a new server.
    - **Name**: A friendly name for this server (e.g., "My Web Server")
    - **Hostname**: The server's IP address or domain (e.g., `192.168.1.100` or `example.com`)
    - **Username**: Your login name on the server (e.g., `root` or `ubuntu`)
-4. Configure authentication: choose your preferred authentication method
+4. Optional: on the **Authentication** page, pick a key or enter a password. With no changes, OpenSSH tries your keys and then asks for a password, as `ssh` does
 5. Click **Save** (or press `Ctrl+S` / `Cmd+S`)
 
 The new connection will appear in your sidebar.
@@ -72,7 +72,7 @@ Now that you are connected, try these common actions:
 ## What's Next?
 
 - [Main Window](Main-Window) -- Learn about the interface layout
-- [Sidebar](Sidebar) -- Full and Minimal connection list
+- [Sidebar](Sidebar) -- The connection list and its settings
 - [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- Create, edit, and organize servers
 - [Groups](Groups) -- Organize servers into folders

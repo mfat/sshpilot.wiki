@@ -22,17 +22,16 @@ Instead of re-entering the same username, private keys, agent options, login pas
 |---|---|---|
 | **Profile** | **Name** | Friendly name (e.g. `Production Admin`, `AWS DevOps`, `Homelab`) |
 | | **Username** | The default remote username (e.g. `ubuntu`, `admin`, `root`) |
-| **Authentication** | **Method** | **Key-based** or **Password** authentication |
-| | **Key selection** | **Automatic**, **Specific keys only** (`IdentitiesOnly yes`), or **Specific keys and agent** |
-| | **Disable public key authentication** | Writes `PubkeyAuthentication no` if you want strictly password auth |
-| **Keys & Certificates** | **Private Keys** | One or more private keys with per-key passphrase support, reordering, and key chooser |
+| **Authentication** | **Authentication methods** | Which login methods to try and in what order (keys, keyboard-interactive, password, Kerberos, host-based), the same list as in the [connection editor](Connections#authentication). **Reset** leaves the order to each linked connection. |
+| **Keys & Certificates** | **Identity files** | One or more private keys with per-key passphrase support, reordering, and key chooser |
 | | **Certificates** | OpenSSH certificate files to present alongside keys |
-| **Agent & Hardware** | **IdentityAgent** | Path or socket for SSH agent (e.g. system agent, 1Password, or custom path) |
+| **Key handling** | **Only offer listed identities** | `IdentitiesOnly` |
 | | **Add keys to agent** | Maps to OpenSSH `AddKeysToAgent` (`Default`, `Yes`, `No`, `Ask`, `Confirm`) |
+| | **Forward agent** | Forward your local SSH agent to the remote host, with an optional **Agent socket to forward** |
+| **Agent & Hardware** | **IdentityAgent** | Path or socket for SSH agent (e.g. system agent, 1Password, or custom path) |
 | | **PKCS#11 provider** | Shared library path for smart cards / YubiKey hardware tokens |
 | | **FIDO security key provider** | Library path for FIDO2/U2F security tokens |
-| | **Forward agent** | Forward your local SSH agent to the remote host (`ForwardAgent yes/no`) |
-| | **Agent socket to forward** | Optional custom target socket for agent forwarding |
+| **Routing** | **Proxy command** | A `ProxyCommand` shared by the profile's connections |
 | **Secrets** | **Login password** | Saved securely in your credential vault for automatic askpass login |
 | | **Sudo password** | Saved securely in your credential vault for privileged SFTP and root operations |
 | **Extra SSH options** | **Directives** | Additional custom `ssh_config` directives (one per line, e.g. `ServerAliveInterval 30`) |
@@ -56,9 +55,7 @@ You can also search for **Login Profiles** in [Omni-search](Omni-search) (`Shift
 
 1. In the **Login Profiles** window, click the **+** (Add) button in the header bar
 2. Give the profile a **Name** and enter a **Username**
-3. Select your authentication method:
-   - For **Key-based**: Add private keys using the key chooser (which lists discovered keys under `~/.ssh` and in-agent keys, or lets you browse files). Configure passphrases and agent settings as needed.
-   - For **Password**: Enter the login password.
+3. Set up authentication as in the connection editor: tick and order the **authentication methods**, add **identity files** with the key chooser (which lists keys under `~/.ssh` and in your agent, or lets you browse), and enter a **login password** if the profile's servers use one.
 4. Optionally enter a **Sudo password** if you need privileged SFTP file operations on servers using this profile.
 5. Add any extra SSH directives if needed.
 6. Click **Save**.
@@ -72,6 +69,8 @@ You can also search for **Login Profiles** in [Omni-search](Omni-search) (`Shift
 3. Click **Save**.
 
 All connections and groups linked to this profile will be updated immediately.
+
+A profile only applies the settings it actually sets; anything you leave empty stays as each connection has it. If an edit makes the profile set something that linked connections had set themselves, SSH Pilot asks once, listing what will be replaced on how many connections. The profile wins. A connection that needs to be different should use **Don't use a profile**.
 
 ### Deleting a Profile
 
@@ -95,15 +94,15 @@ There are three ways to link connections to a login profile:
 When creating or editing a single connection:
 
 1. Open **Edit Connection** (or `Ctrl+Shift+N` for a new connection).
-2. On the **Authentication** tab:
-   - In the **Login profile** dropdown, choose:
+2. On the **Authentication** page:
+   - In the **Profile** dropdown, choose:
      - **Don't use a profile** — Server uses standalone authentication settings.
      - **Inherit from group** — Inherits the profile set on its parent group (if one is configured).
      - Select an existing profile from the list.
 3. Alternatively, on the **Connection** (General) tab, click the **people icon** button beside the **Username** field to quickly pick a login profile.
 4. When a profile is linked:
-   - The username field reflects the profile's username and becomes locked.
-   - The authentication method, keys, agent options, and agent forwarding rows are locked.
+   - The username field reflects the profile's username and becomes locked (if the profile sets one).
+   - The settings the profile sets (authentication methods, keys, agent options and so on) are locked. Settings the profile leaves empty stay editable.
    - A **Manage profiles** button (people icon) next to the picker lets you open the profile editor directly if you need to create or edit a profile without closing the connection dialog.
 5. Click **Save** to commit your changes.
 

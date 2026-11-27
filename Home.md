@@ -1,6 +1,6 @@
 # Welcome to SSH Pilot
 
-**SSH Pilot** is a modern SSH and SFTP client for Linux and macOS. It is gives you a user-friendly graphical interface for managing your servers. SSH Profile is a terminal, a SSH config editor, and an SFTP file manager, with a lot of features.
+**SSH Pilot** is a modern SSH and SFTP client for Linux, macOS and Windows. It gives you a user-friendly graphical interface for managing your servers: a terminal, an SSH configuration editor, an SFTP file manager and a server dashboard in one window.
 
 > These docs describe the current SSH Pilot release. For release notes, see [GitHub Releases](https://github.com/mfat/sshpilot/releases).
 
@@ -40,10 +40,13 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | Feature | What it does |
 |---------|--------------|
 | **SSH Config Integration** | Reads your existing `~/.ssh/config` automatically -- no re-entering servers |
+| **Advanced Configuration** | Every Host and Match block, as OpenSSH reads it: what each host really gets and which line wins |
 | **Password/Passphrase autofill** | Secure askpass autofill from your credential vault ([Security](Security)) |
 | **Tabbed Terminal** | Open multiple SSH sessions in tabs, just like a web browser |
 | **Split View** | View multiple terminals side by side in a resizable grid |
-| **SFTP File Manager** | Dual-pane file browser for drag-and-drop uploads and downloads |
+| **SFTP File Manager** | Two-pane file browser: upload, download, or copy straight between two servers, with background transfers |
+| **Dashboard** | Live CPU, memory, disk, network and service status of a server |
+| **Remote Desktop (RDP)** | Windows and xrdp desktops in a tab, through FreeRDP 3 |
 | **SCP Transfers** | Legacy quick upload or download of individual files |
 | **Key Management** | Generate SSH keys and copy them to servers (ssh-copy-id) |
 | **Credential Storage** | Choose between libsecret, KeePass, Bitwarden, and pass |
@@ -67,14 +70,16 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 
 **Explore more:**
 
-- [Main Window](Main-Window) -- Layout, start page, and tabs
-- [Sidebar](Sidebar) -- Full and Minimal connection list
+- [Main Window](Main-Window) -- The rail, start page, and tabs
+- [Sidebar](Sidebar) -- The connection list and its settings
 - [Connections](Connections) -- Create, edit, and organize your servers
+- [Advanced Configuration](Advanced-Configuration) -- Host patterns, Match blocks and the effective configuration
 - [Login Profiles](Login-Profiles) -- Reusable authentication bundles for servers and groups
 - [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [Groups](Groups) -- Color-coded folders and nested groups
 - [Terminal](Terminal) -- Tabs, split view, broadcast mode
 - [File Manager](File-Manager) -- Browse and transfer files visually
+- [Dashboard](Dashboard) -- Live status of a server
 - [Credentials](Credentials) -- Store passwords securely
 - [Key Management](Key-Management) -- Generate and deploy SSH keys
 - [Known Hosts](Known-Hosts) -- View and remove server host-key entries
@@ -85,7 +90,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Keyboard Shortcuts](Keyboard-Shortcuts) -- Every shortcut at your fingertips
 - [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Docker Console](Docker-Console) -- Manage local or remote containers
-- [Protocols](Protocols) -- Telnet, Serial, Mosh, Docker exec, and Kubernetes
+- [Protocols](Protocols) -- RDP, Telnet, Serial, Mosh, Docker exec, and Kubernetes
 - [Security](Security) -- Why storage and autofill are designed to be safe
 - [Bitwarden & Vaultwarden](Bitwarden) -- Cloud credentials and backup sync
 - [Settings](Settings) -- Customize SSH Pilot to your liking
@@ -108,8 +113,9 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 | RHEL / CentOS Stream | 10 |
 | Arch Linux | Rolling |
 | macOS | 14 (Sonoma) |
+| Windows | 10 (1809) or 11, 64-bit |
 
-On other Linux distributions, install the [Flatpak version](Installation#flatpak) -- it works everywhere Flatpak does.
+On other Linux distributions, install the [Flatpak](Installation#flatpak-all-linux-distributions) or the [AppImage](Installation#appimage-any-linux-distribution-x86-64).
 
 ---
 

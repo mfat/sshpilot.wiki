@@ -49,7 +49,7 @@ If you use SSH Pilot on multiple machines, you can store configuration backups a
 
 ### Step 1 -- Sign in to Bitwarden
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Select **Bitwarden / Vaultwarden** (or **Bitwarden via rbw**) as your credential backend
 3. Complete the setup wizard (email and master password, plus 2FA if enabled)
 4. Unlock the vault

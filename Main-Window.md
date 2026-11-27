@@ -10,40 +10,55 @@ This page explains the layout of SSH Pilot's main window and how to navigate it.
 
 ## Window Layout
 
-SSH Pilot's window has three main areas:
+SSH Pilot's window has four areas:
 
-### 1. Header Bar (Top)
+### 1. The rail (left edge)
 
-The bar at the very top of the window contains quick-access buttons. You can customize which buttons appear in **Settings > Interface**.
+A narrow strip of buttons at the window's left edge switches what the window shows:
 
-By default, you will see:
+| Button | What it shows |
+|--------|---------------|
+| **Connections** | The connection list and your tabs and terminals |
+| **Configuration** | [Advanced Configuration](Advanced-Configuration): every block of your SSH configuration, in place of the tabs |
+| **Settings** (at the bottom) | Opens [Settings](Settings) |
+
+The rail stays visible when the sidebar is hidden. Clicking the view you are already in hides or shows the sidebar, as `F9` does. Your terminals keep running while you are in the Configuration view; select any tab to come back. A dot on **Configuration** means there are unsaved configuration changes.
+
+### 2. Header Bar (top)
+
+Quick-access buttons. Choose which ones appear in **Settings → General → Header Bar Buttons**:
 
 | Button | What it does |
 |--------|--------------|
-| **Sidebar toggle** | Show or hide the sidebar |
+| **Sidebar toggle** | Show or hide the sidebar. Rest the pointer on it while the sidebar is hidden to float the sidebar over the terminal for a moment. |
 | **Split view** | Open a split-view tab |
+| **Tab overview** | Show all tabs as thumbnails |
 | **Snippets** | Toggle the command snippets panel |
 | **Terminal theme** | Change the terminal color scheme |
 | **Local terminal** | Open a local shell tab |
 | **Theme menu** | Switch between light, dark, or system theme |
 
-### 2. Sidebar (Left Panel)
+The main menu (the button with three lines) has **New Connection**, **New Group**, **New Host Rule…**, **New Local Terminal**, **New Split View**, the SSH tools (**SSH Config Editor**, **Advanced Configuration**, **Known Hosts Editor**, **Login Profiles**, **Manage Local authorized_keys…**), **Sessions**, **Backup/Restore**, **View**, **Tools** (plugin pages) and Settings.
 
-The sidebar lists your connections. Search, connect, organize into groups, or hide it for a wider terminal.
+### 3. Sidebar (left panel)
 
-- Hide or show: `F9` (`Cmd+B` on macOS) or the header **sidebar toggle**
-- Modes: **Full** (details) or **Minimal** (icon strip)
+Your connections. Search, connect, organize into groups, or hide it for a wider terminal.
+
+- Hide or show: `F9` (`Cmd+B` on macOS), the header **sidebar toggle**, or the rail
+- When the window is too narrow, the sidebar collapses by itself
 
 Full guide: [Sidebar](Sidebar). For a wider terminal, see [Plain Terminal Mode](Plain-Terminal-Mode).
 
-### 3. Tab Area (Center)
+### 4. Tab Area (center)
 
-The large center area is your workspace. It uses a tabbed interface where each tab holds:
+Your workspace. Each tab holds one of:
 
-- A terminal session (SSH or local)
-- A split view with multiple terminals
-- A file manager
-- A plugin page (e.g., Docker Console)
+- A terminal session (SSH, local, or another [protocol](Protocols))
+- A split view with several terminals
+- A [file manager](File-Manager)
+- A [dashboard](Dashboard) of a server
+- A remote desktop ([RDP](Protocols#rdp))
+- A plugin page (for example the [Docker Console](Docker-Console))
 
 ---
 
@@ -79,7 +94,7 @@ There are several ways to open new tabs:
 | Connect to a server | Double-click in sidebar, or `Enter` |
 | Force open in new tab | `Ctrl+Enter` (even if a tab already exists) |
 | Local terminal | `Ctrl+Shift+T` |
-| Split view | Header bar button, or drag a tab to the edge |
+| Split view | Header bar button, main menu **New Split View**, or drag a tab to the edge |
 | File manager | `Ctrl+Shift+O` |
 | Snippets panel | Header bar button |
 
@@ -150,13 +165,14 @@ Press `F11` or `Escape` to exit fullscreen.
 
 ## The Start Tab
 
-The first tab (labeled "Start") is pinned and cannot be closed. It always shows the welcome page. You can switch back to it at any time by clicking it.
+The **Start** tab shows the welcome page while no other tab is open. It steps aside once you open a connection, and comes back when you close the last tab.
 
 ---
 
 ## Next Steps
 
-- [Sidebar](Sidebar) -- Full and Minimal connection list
+- [Sidebar](Sidebar) -- The connection list
+- [Advanced Configuration](Advanced-Configuration) -- The Configuration view
 - [Plain Terminal Mode](Plain-Terminal-Mode) -- Hide the list for a wider terminal
 - [Connections](Connections) -- How to create, edit, and organize your servers
 - [Login Profiles](Login-Profiles) -- Reusable authentication bundles for servers and groups

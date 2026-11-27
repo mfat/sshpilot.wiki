@@ -136,6 +136,16 @@ SSH Pilot uses its own terminal settings. To match your regular terminal:
 
 ---
 
+### "Permission denied" without a password prompt
+
+If the error says your settings leave out every login method the server accepts, the host is set to try only methods the server does not offer (for example password only, while the server wants a key or a one-time code). Open the connection's **Authentication** page and tick the method the server needs, or click **Reset** to use OpenSSH's default order. See [Connections](Connections#authentication).
+
+### A setting I changed has no effect
+
+OpenSSH uses the **first** value it finds for most options, so an earlier block (often `Host *` or an included file) can win over the connection's own line. The connection editor marks such fields and names the line that wins. Open [Advanced Configuration](Advanced-Configuration) to see every block in order and move or edit the one that decides.
+
+---
+
 ## SSH Config Issues
 
 ### Changes to `~/.ssh/config` are not showing up
@@ -177,9 +187,13 @@ The file manager uses the permissions of the user you connected as. If you conne
 
 If the SFTP connection drops or times out on slow networks:
 
-1. Open **Settings > File Management**
-2. Increase the **SFTP keepalive interval** (e.g., 30 seconds)
-3. Increase the **SFTP connection timeout** (e.g., 60 seconds)
+The file manager connects through OpenSSH with the same settings as a terminal, so the usual SSH options apply:
+
+1. Open **Settings > SSH Options**
+2. Turn on **Keepalive** and lower the **ServerAlive Interval** (e.g., 15 seconds)
+3. Raise **Connect Timeout** (e.g., 60 seconds)
+
+Or set `ServerAliveInterval` / `ConnectTimeout` for just that host on the connection's **Extra Options** page.
 
 ---
 

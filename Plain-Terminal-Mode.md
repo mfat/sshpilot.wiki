@@ -10,39 +10,48 @@ Use SSH Pilot more like a normal terminal: open a session, then get the connecti
 2. Press `F9` (`Cmd+B` on macOS), or click the **sidebar toggle** in the header bar
 3. Press the same again when you need the connection list back
 
-That only affects the current session until you change it again.
+While it is hidden, rest the pointer on the header bar's sidebar button to **peek**: the list floats over the terminal without resizing it, and slides away when you move off. `Ctrl+F` opens it with the search field ready.
 
 ---
 
-## Hide or shrink the sidebar automatically
+## Pick a layout
 
-1. Open **Settings** (`Ctrl+,` / `Cmd+,`)
-2. Go to **Interface**
-3. Under **Sidebar behavior**, set **When a Terminal Opens** to:
-   - **Hide Sidebar** — full-width terminal after any session opens (including local terminals)
-   - **Minimize to Icons** — keep a thin icon strip instead of hiding completely
-4. Optional: turn on **Hide Sidebar on Startup** so the list starts hidden
+**Settings → General → Layout** offers three ready-made layouts:
 
-Bring the sidebar back anytime with `F9` / `Cmd+B` or the header toggle.
+| Layout | What you get |
+|--------|--------------|
+| **Sidebar** | The default: connection list beside your tabs |
+| **Start Page Only** | Sidebar hidden; the start page with its search box |
+| **Terminal Only** | Sidebar hidden; opens a local shell |
 
-Optional: **Show When No Tab Is Open** — show the connection list again when you close all tabs and return to the start page.
+A layout only sets the startup options below, so you can fine-tune it afterwards.
 
 ---
 
-## Minimal sidebar vs fully hidden
+## Hide the sidebar automatically
 
-| Goal | What to use |
-|------|-------------|
-| Thin icon strip, still clickable | [Sidebar](Sidebar) **Minimal** mode, or **Minimize to Icons** when a terminal opens |
-| No connection list at all | **Hide Sidebar** (toggle or Settings) |
+In **Settings → Sidebar → Behavior**:
 
-Fullscreen (`F11`) is separate — it hides chrome for the whole window, not only the sidebar.
+- **Hide Sidebar on Startup**: start with the list hidden
+- **Hide Sidebar When a Terminal Tab Opens**: full-width terminal after any session opens, including local terminals
+- **Show When No Tab Is Open**: bring the list back when you close the last tab
+- **Peek at the Hidden Sidebar**: shows how to peek (above)
+
+Bring the sidebar back any time with `F9` / `Cmd+B`, the header toggle, or the rail's **Connections** button.
+
+---
+
+## A slimmer list instead
+
+If you want the list visible but smaller, set **Settings → Sidebar → Sidebar Mode** to **Compact** (a title-only flat list).
+
+Fullscreen (`F11`) is separate: it hides the window's chrome, not only the sidebar.
 
 ---
 
 ## Related
 
-- [Sidebar](Sidebar) -- Full vs Minimal connection list
-- [Terminal](Terminal) -- Tabs, split view, and terminal tips
-- [Main Window](Main-Window) -- Overall layout
-- [Settings](Settings#sidebar) -- Sidebar behavior options
+- [Sidebar](Sidebar): the connection list and its settings
+- [Terminal](Terminal): tabs, split view, and terminal tips
+- [Main Window](Main-Window): overall layout
+- [Settings](Settings#sidebar)

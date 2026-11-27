@@ -1,217 +1,149 @@
 # Settings
 
-SSH Pilot's settings let you customize every aspect of the application. Open them with `Ctrl+,` (`Cmd+,` on macOS) or from the application menu (hamburger menu on Linux, **File** menu on macOS).
+Open Settings with `Ctrl+,` (`Cmd+,` on macOS), the **Settings** button at the bottom of the window's [rail](Main-Window#1-the-rail-left-edge), or the main menu. Settings opens in its own window, so you can keep working while it is open.
 
-The settings window has a sidebar with categories on the left and settings on the right.
+The window has a list of pages on the left. The **search field** at the top finds any setting by name or keyword (for example "font", "dark mode" or "keepalive"). [Omni-search](Omni-search) can open a single setting too.
 
 ---
 
-## Interface
+## General
 
-### Language
-Choose your display language. Select "System Default" to follow your operating system's language setting.
+| Setting | What it does |
+|---------|--------------|
+| **Layout** | Ready-made layouts: **Sidebar** (default), **Start Page Only** or **Terminal Only**. See [Plain Terminal Mode](Plain-Terminal-Mode). |
+| **App Startup** | **Show Terminal**, **Show Start Page**, **Restore previous session**, or **Open a saved session** |
+| **Interface Language** | The display language, or the system's |
+| **Header Bar Buttons** | Which buttons appear in the header bar: sidebar toggle, split view, tab overview, snippets, terminal theme, theme menu, local terminal |
+| **Show Tips** | Tips at the top of the terminal |
+| **Remember Window Size** | Restore the window's size next time |
+| **Ask before closing a tab** / **Ask before quitting** | Confirmations |
 
-### App Startup
-Choose what happens when SSH Pilot starts:
-- **Show terminal** -- Open a local terminal tab
-- **Show start page** -- Show the welcome page
-- **Restore previous session** -- Reopen the tabs from your last session
-- **Open a saved session** -- Open a specific saved session
+---
 
-### Appearance
-- **Theme** -- Choose Light, Dark, or System (follows your OS setting)
-- **Accent color** -- Pick a custom accent color with the color picker, or reset to default
+## Appearance
 
-### Window
-- **Remember window size** -- Save and restore window dimensions across sessions
+| Setting | What it does |
+|---------|--------------|
+| **Application Theme** | Follow System, Light or Dark |
+| **Monospace Font** | The app's monospace font |
+| **Accent Color** | A custom accent color, or **Reset to Default** |
+| **Sidebar Group Colors** | How group colors show in the sidebar: Colored Grips, Colored Rows, Color Badges, Accent Bars, Color Dots or Colored Text ([Groups](Groups#group-colors)) |
+| **Use Group Color for Child Rows** / **in Tabs** / **in Terminals** | Where else group colors appear |
 
-### Sidebar
+---
 
-#### Display options
-- **Sidebar Mode** -- **Full** (names and details) or **Minimal** (narrow icon strip)
-- **Maximum width** -- Slider from 100 to 800 pixels (full mode)
-- **Flat Sidebar Rows** -- Show connections without indentation
-- **Display user@hostname** -- Show the username and hostname under each connection name
-- **Display connection count** -- Show the number of connections in each group
-- **Display status indicator** -- Show connection status (connected/disconnected)
-- **Display port forwarding labels** -- Show L/R/D labels for port forwards
-- **Display icons** -- Show connection and group icons
+## Sidebar
 
-#### Sidebar behavior
-- **Hide Sidebar on Startup** -- Start with the sidebar collapsed
-- **When a Terminal Opens** -- What happens when any session opens (including local terminals):
-  - **Do Nothing**
-  - **Minimize to Icons** -- switch to the minimal strip
-  - **Hide Sidebar** -- hide completely for a plain terminal
-- **Show When No Tab Is Open** -- Reveal the sidebar again on the welcome/start page
-- **Minimized Row Style** -- In the icon strip: **Initials** or **Icon**
+| Group | Settings |
+|-------|----------|
+| Layout | **Sidebar Mode** (Full or Compact), **Row Style** (Cards or Flat), **Local Terminal Row** |
+| Row Details | user@hostname, connection count in groups, connection status, port forwarding icon, connection and group icons, **Display Drag Handles** |
+| Row Buttons | File Manager, Dashboard and Split View buttons on rows |
+| Behavior | **Hide Sidebar on Startup**, **Hide Sidebar When a Terminal Tab Opens**, **Show When No Tab Is Open**, **Peek at the Hidden Sidebar** |
 
-For a step-by-step “plain terminal” setup (hide or minimize the connection list), see [Plain Terminal Mode](Plain-Terminal-Mode).
-
-### Header Bar Buttons
-Toggle which buttons appear in the header bar:
-- Sidebar toggle
-- Split view
-- Command snippets
-- Terminal theme
-- Theme menu
-- Local terminal
-
-### Tips
-- **Show terminal tips banner** -- Display helpful tips at the top of the terminal
+See [Sidebar](Sidebar).
 
 ---
 
 ## Terminal
 
-### Appearance
-- **Font** -- Click to choose your preferred monospace font
-- **Color scheme** -- Pick from a visual palette of built-in themes (dark, light, dracula, monokai, solarized, and more)
-- **Encoding** -- Choose the character encoding (UTF-8 is the default and recommended)
-
-### Backend
-Choose the terminal technology:
-- **VTE** -- Native GTK terminal widget (default on macOS)
-- **PyXterm.js** -- xterm.js in a WebKit view (default on Linux, better compatibility)
-
-### Keyboard
-- **Terminal shortcut pass-through** -- Disable all keyboard shortcuts and pass keys directly to the terminal. Enable this if you use text expanders, tiling window managers, or terminal apps that need function keys.
-- **Command autocomplete** -- Show completions from local history and snippets as you type
-- **Suggest from remote history** -- Include SSH shell history in autocomplete suggestions
-
-### Mouse
-- **Copy on selection** -- Automatically copy selected text to clipboard
-- **Paste on right-click** -- Paste clipboard content on right-click (auto-disables when the remote app uses mouse input, like htop or vim)
-
-### Preferred Terminal
-- **Built-in** -- Use SSH Pilot's integrated terminal (default)
-- **External terminal** -- Open connections in an external terminal application
-  - Select your terminal from the dropdown, or enter a custom path
+| Group | Settings |
+|-------|----------|
+| | **Preferred Terminal**: the built-in terminal, or an external terminal app |
+| | **Color Scheme**: built-in schemes and your own ([Terminal](Terminal#color-schemes)) |
+| Appearance | **Font**, **Encoding** |
+| Cursor | **Cursor Shape** (Block, I-Beam, Underline), **Cursor Blinking** |
+| Highlighting | **Highlight Network Output** and its **Highlight Profile** (Generic, Cisco IOS, Junos, Huawei VRP) |
+| Backend | **Terminal Backend** ([Terminal](Terminal#terminal-backend)); on Windows also **Local Shell** |
+| Keyboard | **Terminal Shortcut Pass-through**, **Command autocomplete**, **Suggest from remote history** |
+| Mouse | **Copy on selection**, **Paste on right-click**, **Mouse wheel scroll lines** |
+| Remote Clipboard | **Allow remote programs to copy** (Never, Ask Each Time, Always) and a **Maximum copy size** |
 
 ---
 
 ## File Management
 
-- **Open in separate window** -- Open the file manager in its own window instead of a tab
-- **SFTP keepalive interval** -- How often to send keepalive packets (prevents timeout on slow connections)
-- **SFTP keepalive retry limit** -- How many keepalive failures before disconnecting
-- **SFTP connection timeout** -- How long to wait for the SFTP connection to establish
+| Setting | What it does |
+|---------|--------------|
+| **Open File Manager in Separate Window** | A window instead of a tab |
+| **Start With One Pane** | Open with only the remote pane; `F3` shows the other |
+| **Concurrent Transfers** | How many transfers run at once |
+| **Visible Terminals** | Terminals under the panes of a new file manager tab: None, Remote, Local, or Local and Remote |
+| **Follow Folder Navigation** | Terminals follow the folder you open above them |
+
+See [File Manager](File-Manager).
 
 ---
 
 ## Shortcuts
 
-This page shows all keyboard shortcuts. Click any shortcut to reassign it.
-
-See [Keyboard Shortcuts](Keyboard-Shortcuts) for the complete reference.
-
----
-
-## Groups
-
-### Appearance
-- **Color display mode** -- How group colors appear in the sidebar:
-  - Colored rows -- Entire row has a colored background
-  - Color badges -- Small colored badge next to the name
-  - Accent bars -- Colored bar on the left edge
-  - Color dots -- Small colored dot next to the name
-- **Use group color for child rows** -- Connections inherit their group's color
-- **Show group color in tabs** -- Terminal tabs show a colored indicator matching the group
-- **Use group color in terminal backgrounds** -- Tint the terminal background with the group color
-
-### Layout
-- **Fullwidth** -- Groups and connections stretch the full sidebar width
-- **Nested** -- Connections are indented under their group
-
-A live preview shows how your choices look.
+Every keyboard shortcut. Click one to assign new keys. See [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 ---
 
 ## SSH Options
 
-These settings apply to all connections and override your `~/.ssh/config`:
+Options set here are added to **every** SSH command, on top of your SSH configuration. Leave a setting at **Not set** to let your configuration decide.
 
-| Setting | What it does | Default |
-|---------|--------------|---------|
-| **Connect Timeout** | Seconds to wait for connection | 30 |
-| **Connection Attempts** | How many times to retry | 3 |
-| **Apply default keepalive** | Auto-detect dropped connections | On |
-| **ServerAlive Interval** | Seconds between keepalive checks | 60 |
-| **ServerAlive CountMax** | Failed checks before disconnecting | 3 |
-| **StrictHostKeyChecking** | How to handle unknown host keys | accept-new |
-| **BatchMode** | Disable interactive prompts | Off |
-| **Enable Compression** | Compress data in transit (-C) | Off |
-| **SSH Multiplexing** | Reuse connections for speed (ControlMaster) | Off |
-| **SSH Verbosity** | Verbose logging (-v) | Off |
-| **SSH Debug Logging** | Extra debug output | Off |
+| Setting | What it does |
+|---------|--------------|
+| **Connect Timeout (s)** | Seconds to wait for a connection |
+| **Keepalive** | Detect dropped connections, with **ServerAlive Interval** and **ServerAlive CountMax** |
+| **StrictHostKeyChecking** | How unknown host keys are handled |
+| **Compression** | Force compression on or off |
+| **AddressFamily** | Force IPv4 only or IPv6 only |
+| **Additional Options** | Any other OpenSSH option, as keyword and value |
+| **Enable SSH connection multiplexing** | Reuse one connection for several tabs (off by default) |
+| **Legacy device compatibility** | Allow the older, weaker algorithms some old network devices need |
+| **SSH Verbosity (-v)** / **Enable SSH Debug Logging** | More detail for troubleshooting |
 
-Click **Reset to Defaults** to restore all SSH options.
+**Reset Advanced SSH Settings** restores the defaults. The connection editor and [Advanced Configuration](Advanced-Configuration) show when one of these options overrides a host's own setting.
 
 ---
 
 ## Security & Credentials
 
-See [Credentials](Credentials) for setup and [Security](Security) for how storage and autofill stay safe.
+- **Secret storage backend**: where passwords are stored (system keyring, pass, Bitwarden/Vaultwarden through the `bw` CLI or `rbw`, a KeePass database, or SSH Agent Only), with the setup for each
+- **Vault lock timeout** and **Saved master password**
+- **Default SSH agent** and **Custom agent socket (IdentityAgent)**
 
-- **Secret Storage Backend** -- Choose where passwords are stored
-- **Bitwarden setup** -- Configure Bitwarden/Vaultwarden connection
-- **rbw setup** -- Configure the rbw Bitwarden agent
-- **KeePass setup** -- Set database path and key file
-- **Vault lock timeout** -- Auto-lock after inactivity
-- **SSH Identity provider** -- Choose between system agent, 1Password, or custom socket
+See [Credentials](Credentials) and [Security](Security).
 
 ---
 
 ## Updates
 
-- **Check for updates on startup** -- SSH Pilot will check GitHub for new versions when it launches
+- **Check for updates on startup**: SSH Pilot checks GitHub for a new release when it starts
 
 ---
 
 ## Plugins
 
-View and manage installed plugins:
-- Enable or disable plugins with the toggle switch
-- Install new plugins from file
-- View plugin information
-- Remove user-installed plugins
-
-**Docker Console** is disabled by default -- turn it on here when you need it. See [Plugins](Plugins), [Docker Console](Docker-Console), and [Protocols](Protocols).
+Enable or disable plugins, install one from a file, or remove a user-installed one. **Docker Console** is off by default. See [Plugins](Plugins), [Docker Console](Docker-Console) and [Protocols](Protocols).
 
 ---
 
 ## Command Snippets
 
-Configure snippet behavior:
+- **Insert Only (no execute)**: paste a snippet into the terminal without running it
 
-- **Open on Startup** -- Automatically open the snippets panel when the window starts
-- **Insert Only (no execute)** -- Paste the command into the terminal without running it
-- **Close After Sending** -- Close the snippets panel after sending a command
-
-See [Snippets](Snippets) for how to create and manage snippets (done in the snippets panel itself, not in Settings).
+Snippets themselves are managed in the snippets panel. See [Snippets](Snippets).
 
 ---
 
 ## Advanced
 
-### Operation Mode
-
-SSH Pilot supports two operation modes. See [Isolated Mode](Isolated-Mode) for a detailed comparison.
-
-- **Default Mode** (recommended) -- Uses your `~/.ssh/config` file
-- **Isolated Mode** -- SSH Pilot uses its own SSH config, connections, folders, and host keys. Passwords are shared.
-
-### Application Behavior
-- **Confirm before disconnecting** -- Ask for confirmation before closing a terminal with an active connection
-
-### Logging
-- **Log level** -- Choose Info (normal) or Debug (verbose, for troubleshooting)
+| Setting | What it does |
+|---------|--------------|
+| **Operation Mode** | **Default Mode** uses `~/.ssh/config`; **Isolated Mode** keeps SSH Pilot's connections separate ([Isolated Mode](Isolated-Mode)) |
+| **Background Service** | the background service that runs your sessions and transfers while SSH Pilot is open: its status, **Restart**, and the **Idle shutdown** time |
+| **Log Level** | Info, or Debug for troubleshooting |
 
 ---
 
 ## Next Steps
 
-- [Keyboard Shortcuts](Keyboard-Shortcuts) -- Complete shortcut reference
-- [Credentials](Credentials) -- Set up password storage
-- [Isolated Mode](Isolated-Mode) -- Learn about operation modes
-- [Backup](Backup) -- Save and restore your settings
+- [Keyboard Shortcuts](Keyboard-Shortcuts): complete shortcut reference
+- [Credentials](Credentials): set up password storage
+- [Isolated Mode](Isolated-Mode): operation modes
+- [Backup](Backup): save and restore your settings

@@ -271,4 +271,4 @@ pre-connection command finished exit=0 duration_ms=412 stdout_bytes=0 stderr_byt
 - [Connections](Connections) -- Managing connection profiles and settings
 - [Terminal](Terminal) -- Tabs, split view, and session handling
 - [Security](Security) -- Credential management and secure storage
-- [Port Forwarding](Connections#forwarding) -- Local, remote, and dynamic SOCKS tunnels
+- [Port Forwarding](Connections#port-forwarding) -- Local, remote, and dynamic SOCKS tunnels

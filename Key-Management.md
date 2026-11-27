@@ -67,16 +67,13 @@ The new key pair is written under your SSH directory (normally `~/.ssh`). The pu
 
 ---
 
-
----
-
 ## Managing Keys on a Connection
 
 In **Edit Connection → Authentication**:
 
-- Switch between **Key-based** and **Password** authentication
-- Add one or more identity files (and optional certificates)
-- **Only use the selected key(s)** -- writes `IdentitiesOnly yes`
+- Tick **Keys (publickey)** in **Authentication methods** and place it where it should be tried
+- Add one or more keys under **SSH Keys** (and optional **Certificates**)
+- **Only offer listed identities** -- writes `IdentitiesOnly yes`
 - **Add keys to agent** -- maps to OpenSSH `AddKeysToAgent` (`Default`, `Yes`, `No`, `Ask`, `Confirm`)
 
 Under **Agent and hardware keys** you can also set:
@@ -85,7 +82,7 @@ Under **Agent and hardware keys** you can also set:
 - **PKCS#11 provider** -- path to a smartcard / YubiKey library
 - **FIDO security key provider** -- path for FIDO/U2F providers
 
-PKCS#11 is an optional provider path on a key-based connection -- it is not a separate top-level “authentication method” next to Password.
+PKCS#11 is an optional provider for key login -- it is not a separate authentication method next to Password.
 
 > **Tip:** If you use the same keys and agent settings across multiple servers, create a [Login Profile](Login-Profiles). You can link it to servers or groups and update your keys across all of them in one place.
 
@@ -120,7 +117,7 @@ You can also pick keys that are already **In agent** from the key chooser descri
 SSH Pilot supports PKCS#11 providers (for example YubiKey) and FIDO security key providers.
 
 1. Edit the connection
-2. Stay on **Key-based** authentication
+2. On **Authentication**, keep **Keys (publickey)** ticked
 3. Under **Agent and hardware keys**, set **PKCS#11 provider** (and/or **FIDO security key provider**)
 4. Browse to the library path if needed (example on many Linux systems: `/usr/lib/x86_64-linux-gnu/libykcs11.so`)
 5. Save the connection

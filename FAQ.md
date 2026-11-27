@@ -10,13 +10,13 @@ Short answers to common questions. For deeper guides, follow the links. For fail
 Because it’s convenient to see and manage all your servers from one clean, unified interface. No more memorizing aliases or long commands—click, connect, done.
 
 **What is SSH Pilot?**  
-SSH Pilot is a modern, lightweight SSH connection manager for Linux and macOS that includes an integrated terminal and productivity features such as tabbed sessions, SFTP file management, connection grouping, broadcast commands, port forwarding, SCP transfers, keypair workflows, theming, and SSH config integration.
+SSH Pilot is a modern, lightweight SSH connection manager for Linux, macOS and Windows that includes an integrated terminal and productivity features such as tabbed sessions, SFTP file management, connection grouping, broadcast commands, port forwarding, SCP transfers, keypair workflows, theming, and SSH config integration.
 
 **I don’t want a third-party app touching my SSH config!**  
 Turn on **Isolated Mode**. SSH Pilot then uses its own SSH config, known_hosts, and keys under the app config directory, and leaves your `~/.ssh/config` intact. See [Isolated Mode](Isolated-Mode).
 
 **Which operating systems and packages are supported?**  
-Pre-built packages are available for Debian/Ubuntu (PPA/DEB), Fedora/RHEL/CentOS Stream (COPR/RPM), Flatpak, Arch Linux (AUR), and macOS (Homebrew and DMG for Apple Silicon and Intel). Windows is not supported natively. See [Installation](Installation).
+Pre-built packages are available for Debian/Ubuntu (PPA/DEB), Fedora/RHEL/CentOS Stream (COPR/RPM), Flatpak, AppImage, Arch Linux (AUR), macOS (Homebrew and DMG for Apple Silicon and Intel), and Windows 10/11 (installer, and a portable zip). See [Installation](Installation).
 
 ---
 
@@ -73,10 +73,10 @@ In default mode, yes — that keeps the CLI and the app in sync. Use [Isolated M
 Local terminals, split view, broadcast mode, find, zoom, copy/paste (including optional copy-on-select and paste-on-right-click). See [Terminal](Terminal).
 
 **How do I get a plain / full-width terminal?**  
-Hide the sidebar with `F9` / `Cmd+B`, or set **When a Terminal Opens → Hide Sidebar** in Settings. See [Plain Terminal Mode](Plain-Terminal-Mode).
+Hide the sidebar with `F9` / `Cmd+B`, or turn on **Settings → Sidebar → Hide Sidebar When a Terminal Tab Opens**. **Settings → General → Layout → Terminal Only** does it in one click. See [Plain Terminal Mode](Plain-Terminal-Mode).
 
 **How do I work with remote files?**  
-Use the dual-pane SFTP [File Manager](File-Manager) (`Ctrl+Shift+O` / `Cmd+Shift+O`, or **Manage Files**). Legacy SCP is still available for quick one-off transfers. On Linux you can also open a host in your system file manager when supported.
+Use the two-pane SFTP [File Manager](File-Manager), which can also copy directly between two servers (`Ctrl+Shift+O` / `Cmd+Shift+O`, or **Manage Files**). Legacy SCP is still available for quick one-off transfers. On Linux you can also open a host in your system file manager when supported.
 
 ---
 
@@ -130,7 +130,7 @@ Yes. SSH Pilot is free software under the GPL v3 license.
 ## Customization & Appearance
 
 **Can I adjust the interface to my preferences?**  
-Yes — themes, accent color, terminal fonts/schemes, sidebar Full vs Minimal, and what the sidebar shows. See [Settings](Settings) and [Sidebar](Sidebar).
+Yes — themes, accent color, terminal fonts/schemes, sidebar Full vs Compact, Cards vs Flat rows, group color styles, and what the sidebar shows. See [Settings](Settings) and [Sidebar](Sidebar).
 
 **Default shortcuts interfere with another app I use in the terminal.**  
 Open **Settings → Shortcuts** (or `Ctrl+?` / `Cmd+?`) and change or clear the shortcut. Or enable **Terminal Shortcut Pass-through** under **Settings → Terminal → Keyboard**. See [Keyboard Shortcuts](Keyboard-Shortcuts).

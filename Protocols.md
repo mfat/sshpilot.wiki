@@ -8,11 +8,28 @@ Besides SSH, SSH Pilot can open other connection types through built-in protocol
 
 1. Click **+** in the sidebar (or press `Ctrl+Shift+N` / `Cmd+N` on macOS)
 2. In the connection editor, open the **Protocol** dropdown
-3. Select **Telnet**, **Serial**, **Mosh**, **Docker/Podman**, or **Kubernetes**
+3. Select **RDP**, **Telnet**, **Serial**, **Mosh**, **Docker/Podman**, or **Kubernetes**
 4. Fill in the protocol-specific fields and a display name
 5. Click **Save**
 
-SSH-only tabs (Forwarding, Proxy, and many Advanced options) hide automatically for non-SSH protocols.
+Each protocol shows only the fields and pages it uses; SSH-only pages (Authentication, Routing, Port Forwarding, Extra Options) are hidden for the others.
+
+If you connect to something that is not saved (for example by typing a target in the search box), SSH Pilot offers to save it, for every protocol, not only SSH.
+
+---
+
+## RDP
+
+Remote desktops on Windows machines, or Linux machines running `xrdp`, through **FreeRDP 3**.
+
+- **Open in**: **Tab when possible** (the default) shows the desktop inside an SSH Pilot tab, **Tab** always does, **FreeRDP window** uses FreeRDP's own window. A connection that uses an option the tab does not support opens in FreeRDP's window.
+- **Login**: **Username**, **Domain** and **Password**. A saved password is never put on the command line, where other local users could see it.
+- **Display**: **Scale mode** (Resize desktop, Fit window, Original size or Full screen), **Window size**, **Remote desktop scaling**, **Use all monitors**.
+- **Sharing**: **Share clipboard**, **Play remote audio locally**, **Share microphone**, **Share printers**, and a **Shared folder**.
+- **Security**: **Security** (Negotiate, NLA, TLS or legacy RDP), how the **Server certificate** is checked (**Ask when unknown or changed** by default, Trust on first use, or Ignore), **Connect to the console session**, and an **RD Gateway** with its own username and domain.
+- **FreeRDP client**: Automatic, **SDL** (Wayland, macOS) or **X11**. **Extra FreeRDP arguments** passes anything else.
+
+**Requirements:** FreeRDP 3 (`xfreerdp3` or `sdl-freerdp3` on Debian, Ubuntu and Arch; `xfreerdp` / `sdl-freerdp` on Fedora and Homebrew). The in-tab view is included in the Flatpak, AppImage and distribution packages.
 
 ---
 
@@ -36,7 +53,7 @@ Typical fields:
 - **Device** -- path such as `/dev/ttyUSB0` or `/dev/ttyACM0`
 - **Baud rate** -- e.g. `115200`
 
-SSH Pilot uses tools available on your system (such as `picocom` or `screen`) to open the port.
+SSH Pilot uses tools available on your system (such as `picocom` or `screen`) to open the port. **Backspace key sends** picks what Backspace sends (DEL or BS), for devices that expect one or the other.
 
 ---
 

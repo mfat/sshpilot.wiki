@@ -19,14 +19,14 @@ When you connect to a server:
 
 ## Choosing a Credential Backend
 
-Open **Settings > Security** to choose where SSH Pilot stores credentials.
+Open **Settings → Security & Credentials** to choose where SSH Pilot stores credentials.
 
 ### Available Backends
 
 | Backend | Best for | Notes |
 |---------|----------|-------|
 | **System Keyring (libsecret)** | Linux desktop users | Default on Linux. Uses GNOME Keyring or KDE Wallet. Unlocks automatically when you log in. |
-| **System Keyring** | Alternative keyring | Uses Python's keyring module |
+| **System Keyring** | macOS and Windows | Uses Python's keyring module: the macOS Keychain, or the Windows Credential Manager (the default on Windows) |
 | **KeePass** | Offline users | Stores credentials in a `.kdbx` database file. You provide the master password. |
 | **Bitwarden / Vaultwarden** | Multi-device users | Cloud or self-hosted. Syncs across machines. |
 | **Bitwarden via rbw** | rbw users | Uses the `rbw` agent for Bitwarden |
@@ -43,7 +43,7 @@ In **Automatic** mode, SSH Pilot probes for available backends and picks the bes
 
 ## Setting Up KeePass
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Select **KeePass** as the backend
 3. Click **Browse** to select your `.kdbx` database file
 4. If your database uses a key file, browse for that too
@@ -56,7 +56,7 @@ Your credentials will now be stored in your KeePass database.
 
 ## Setting Up Bitwarden / Vaultwarden
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Select **Bitwarden / Vaultwarden** or **Bitwarden via rbw**
 3. Follow the setup wizard to sign in (email and master password, plus 2FA if enabled)
 4. Unlock the vault
@@ -71,7 +71,7 @@ For Vaultwarden, configure your server URL during setup. API key login is also a
 
 ## Setting Up pass
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Select **pass**
 3. Ensure the `pass` command is installed and initialized on your system
 4. SSH Pilot will use your default GPG key for encryption
@@ -82,7 +82,7 @@ For Vaultwarden, configure your server URL during setup. API key login is also a
 
 To automatically lock credentials after a period of inactivity:
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Set the **Vault lock timeout** (in minutes)
 3. After this many minutes of inactivity, credentials will be locked and you will need to re-enter your master password
 
@@ -92,7 +92,7 @@ To automatically lock credentials after a period of inactivity:
 
 If you want to clear all saved credentials:
 
-1. Open **Settings > Security**
+1. Open **Settings > Security & Credentials**
 2. Click **Forget Saved Master Password**
 3. Confirm the action
 

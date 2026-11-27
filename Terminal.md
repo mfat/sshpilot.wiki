@@ -85,7 +85,7 @@ Use the regular close tab shortcut (`Ctrl+Shift+W`) to close the focused pane.
 
 ### Keyboard navigation
 
-Assign shortcuts in **Settings > Shortcuts > Split View** to:
+Assign shortcuts in **Settings → Shortcuts → Split View** to:
 - Focus adjacent panes (left, right, up, down)
 - Resize panes with the keyboard
 - Add new panes
@@ -128,13 +128,13 @@ Press `Escape` or close the broadcast bar to stop broadcasting. After that, typi
 
 When enabled, text is automatically copied to the clipboard as soon as you finish selecting it. No keyboard shortcut needed -- just select and it is ready to paste elsewhere.
 
-To enable: **Settings > Terminal > Mouse > Copy on selection**
+To enable: **Settings → Terminal → Mouse → Copy on selection**
 
 #### Paste on right-click
 
 When enabled, right-clicking in the terminal pastes the clipboard contents. If you need the context menu instead, hold `Shift` and right-click.
 
-To enable: **Settings > Terminal > Mouse > Paste on right-click**
+To enable: **Settings → Terminal → Mouse → Paste on right-click**
 
 | Right-click behavior | Paste on right-click OFF | Paste on right-click ON |
 |---------------------|--------------------------|------------------------|
@@ -156,51 +156,46 @@ To enable: **Settings > Terminal > Mouse > Paste on right-click**
 ### Open URLs
 Hold `Ctrl` and click a URL in the terminal to open it in your default browser.
 
-### Change terminal theme
-Click the terminal theme button in the header bar to pick a different color scheme. Choose from dark, light, dracula, monokai, solarized, and more.
+### Color schemes
+Click the terminal theme button in the header bar, or go to **Settings → Terminal → Color Scheme**, to pick a scheme. **Show All Schemes** lists the full set.
+
+To make your own, choose **New Color Scheme**: pick the foreground, background, cursor and the 16 palette colors, with a live preview. Your schemes appear next to the built-in ones and can be edited or deleted later.
 
 ### Change terminal font
-Go to **Settings > Terminal > Font** to choose your preferred monospace font.
+Go to **Settings → Terminal → Font** to choose your preferred monospace font.
+
+### Highlight network output
+Turn on **Settings → Terminal → Highlighting → Highlight Network Output** to color IP and MAC addresses, VLANs, interface names and link status (up/down) as they scroll by. It is handy on routers and switches. Pick a **Highlight Profile** for your devices: Generic, Cisco IOS, Junos or Huawei VRP. Colors follow your terminal theme, and programs that color their own output (or full-screen apps such as `vim`) are left alone.
+
+### Remote programs copying to your clipboard
+Programs on the server (for example `tmux` or `vim` over SSH) can ask to put text on your clipboard (OSC 52). **Settings → Terminal → Remote Clipboard → Allow remote programs to copy** decides: **Never**, **Ask Each Time** or **Always**. Only the focused terminal can copy, and **Maximum copy size** caps how much.
+
+### Heavy output
+When a program floods the terminal (large logs, `docker logs`, `yes`), SSH Pilot slows the program down to the speed the terminal can draw, rather than dropping output, so the tab never breaks and nothing is lost.
+
+### Reconnecting
+Reconnecting reuses the tab and keeps its scrollback, and scrolls down to the new session's output.
 
 ---
 
 ## Terminal Backend
 
-SSH Pilot supports two terminal backends. You can switch between them in **Settings > Terminal > Backend**.
+Choose how terminals are drawn in **Settings → Terminal → Backend → Terminal Backend**. New tabs use the new backend; open tabs keep theirs. The tab's context menu shows which backend a tab uses.
 
-### VTE (default)
+| Backend | Where | Notes |
+|---------|-------|-------|
+| **VTE** (default) | Linux, macOS | The native GTK terminal. Fast and the best choice for most people. |
+| **xterm.js** | Linux | xterm.js in a WebKitGTK 6 view. Offers extra character encodings. Needs WebKitGTK 6.0 (included in the Flatpak and AppImage). |
+| **libvterm**, **libghostty-vt (built-in view)**, **pyte** | Windows (default: libvterm); listed elsewhere when installed | SSH Pilot's own terminal view with a choice of emulator engine. libghostty-vt is fastest on bulk output. |
+| **gtkghostty** | Where installed (bundled in the Flatpak and macOS DMG) | Experimental: Ghostty's engine in its own GTK widget, with input methods and the kitty keyboard protocol. |
 
-The native GTK4 terminal widget. This is the default on macOS and the fallback on Linux.
-
-- Lightweight and fast
-- Native GTK4 integration
-- UTF-8 only (no encoding selector needed)
-- Best for most users
-
-### PyXterm.js
-
-An embedded xterm.js terminal running inside a WebKitGTK 6 view. This is available on Linux only (not macOS, because WebKitGTK is not used on the macOS build).
-
-- Better compatibility with modern terminal applications (htop, vim, tmux, mc)
-- Supports multiple character encodings (selectable in Settings)
-- Command autocomplete from local history and snippets
-- Slightly heavier than VTE (uses WebKit)
-
-**Requirements:** WebKit 6.0 and the xterm.js assets (bundled or from your system's `libjs-xterm` package).
-
-### Switching backends
-
-1. Open **Settings > Terminal > Backend**
-2. Select your preferred backend
-3. If you have open terminal tabs, the change applies to new tabs only. Existing tabs keep their current backend.
-
-> **Note:** On macOS, only VTE is available. PyXterm.js will not appear as an option.
+On Windows, **Settings → Terminal → Backend → Local Shell** picks the shell that local terminal tabs run (Automatic, PowerShell 7, Windows PowerShell, Command Prompt or WSL, whichever are installed).
 
 ---
 
 ## Tips
 
-> **Tip:** If you use a tiling window manager or text expander (like Espanso) and experience conflicts, enable **Terminal Shortcut Pass-through** in **Settings > Terminal > Keyboard**. This disables all SSH Pilot shortcuts and passes keys directly to the terminal.
+> **Tip:** If you use a tiling window manager or text expander (like Espanso) and experience conflicts, enable **Terminal Shortcut Pass-through** in **Settings → Terminal → Keyboard**. This disables all SSH Pilot shortcuts and passes keys directly to the terminal.
 
 > **Tip:** Press `F9` (or `Cmd+B` on macOS) to hide or show the sidebar. For auto-hide on connect and related settings, see [Plain Terminal Mode](Plain-Terminal-Mode).
 

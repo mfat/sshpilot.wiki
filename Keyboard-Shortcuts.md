@@ -103,6 +103,25 @@ These are **disabled by default**. Assign your own keys in **Settings > Shortcut
 | Paste | `Ctrl+V` | `Cmd+V` |
 | Paste as move | `Ctrl+Shift+V` | `Cmd+Shift+V` |
 | Delete | `Delete` or `Shift+Delete` | `Delete` or `Shift+Delete` |
+| Rename | `F2` | `F2` |
+| Properties | `Ctrl+I` | `Cmd+I` |
+| New folder | `Ctrl+Shift+N` | `Cmd+Shift+N` |
+| Show hidden files | `Ctrl+H` | `Shift+Cmd+.` |
+| One pane / two panes | `F3` | `F3` |
+
+`F3` only works in the file panes, so a program in a terminal under them (such as `mc`) still gets it.
+
+---
+
+## Advanced Configuration
+
+| Action | Linux | macOS |
+|--------|-------|-------|
+| Undo | `Ctrl+Z` | `Cmd+Z` |
+| Redo | `Ctrl+Shift+Z` or `Ctrl+Y` | `Cmd+Shift+Z` |
+| Back / Forward (after following a link) | `Alt+Left` / `Alt+Right` | `Alt+Left` / `Alt+Right` |
+
+In the connection editor, `Alt+Up` / `Alt+Down` move the selected authentication method up or down.
 
 ---
 

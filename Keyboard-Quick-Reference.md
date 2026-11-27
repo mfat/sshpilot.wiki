@@ -58,6 +58,10 @@ In the file manager:
 | Cut | `Ctrl+X` (`Cmd+X` on macOS) |
 | Paste | `Ctrl+V` (`Cmd+V` on macOS) |
 | Go to path | `Ctrl+L` (`Cmd+L` on macOS) |
+| One pane / two panes | `F3` |
+| Show hidden files | `Ctrl+H` (`Shift+Cmd+.` on macOS) |
+| Rename | `F2` |
+| Properties | `Ctrl+I` (`Cmd+I` on macOS) |
 
 ---
 
@@ -106,8 +110,10 @@ In the file manager:
 | Action | Shortcut |
 |--------|----------|
 | Toggle sidebar | `F9` (or `Cmd+B` on macOS) |
-| Minimal sidebar | Settings > Interface > Sidebar Mode → Minimal ([Sidebar](Sidebar)) |
-| Plain terminal (auto-hide) | Settings > Interface → When a Terminal Opens → Hide Sidebar ([guide](Plain-Terminal-Mode)) |
+| Peek at hidden sidebar | Rest the pointer on the header's sidebar button |
+| Compact sidebar | Settings → Sidebar → Sidebar Mode → Compact ([Sidebar](Sidebar)) |
+| Plain terminal (auto-hide) | Settings → Sidebar → Hide Sidebar When a Terminal Tab Opens ([guide](Plain-Terminal-Mode)) |
+| Connections / Configuration view | The rail at the window's left edge |
 | Search sidebar | `Ctrl+F` (`Cmd+F` on macOS) |
 | Next / previous tab | `Ctrl+Page Down` / `Ctrl+Page Up` |
 | Move tab left / right | `Ctrl+Shift+Page Up` / `Ctrl+Shift+Page Down` |
@@ -123,14 +129,15 @@ In the file manager:
 
 Right-click any connection in the sidebar for:
 
-- **Open New Connection** -- new terminal tab
-- **Edit Connection** -- change settings
+- **Open in new tab** -- new terminal tab
+- **Edit** -- change settings
 - **Open in Split View** -- add to split view
 - **Run Command on Host** -- execute a remote command
-- **Duplicate Connection** -- copy the connection
+- **Duplicate** -- copy the connection
 - **Copy Address** -- copy hostname to clipboard
 - **Copy SSH Command** -- copy `ssh user@host` to clipboard
-- **Verify Configuration** -- check SSH config
+- **Advanced Configuration** -- this host's block, and what OpenSSH really uses
+- **Dashboard…** -- live server status
 - **Manage Files** -- open SFTP
 - **Copy Key to Server** -- deploy SSH key
 - **Manage authorized_keys…** -- edit remote authorized_keys ([Authorized Keys](Authorized-Keys))

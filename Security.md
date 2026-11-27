@@ -30,7 +30,7 @@ When you check **Save password**, SSH Pilot does not write the secret into its s
 | **pass** | Classic Unix password store protected by your GPG key. |
 | **SSH Agent Only** | Nothing persistent for passwords — authentication relies on keys already in the agent. |
 
-**Automatic** mode picks an available backend (usually the system keyring on Linux desktops). You can lock vaults after inactivity (**Settings > Security > Vault lock timeout**) so cached access does not last forever.
+**Automatic** mode picks an available backend (usually the system keyring on Linux desktops). You can lock vaults after inactivity (**Settings > Security & Credentials > Vault lock timeout**) so cached access does not last forever.
 
 SSH Pilot also keeps **connection metadata** (nickname, host, user) separate from **secret values**. Normal APIs and UI lists show hosts and status — not decrypted passwords.
 

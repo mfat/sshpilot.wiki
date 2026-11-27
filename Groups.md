@@ -65,18 +65,22 @@ Every group can have its own color. Colors help you visually distinguish groups 
 
 ### Color display modes
 
-Choose how group colors appear in the sidebar. Go to **Settings > Groups > Group Appearance > Sidebar Group Colors**:
+Choose how group colors appear in the sidebar in **Settings → Appearance → Group Appearance → Sidebar Group Colors**:
 
 | Mode | Description |
 |------|-------------|
+| **Colored Grips** | The row's drag grip is drawn in the group's color (default for new installs) |
 | **Colored Rows** | The entire group header row gets a colored background |
 | **Color Badges** | A small colored badge appears next to the group name |
 | **Accent Bars** | A thin colored bar appears on the left edge of the row |
 | **Color Dots** | A small colored dot appears next to the group name |
+| **Colored Text** | The group name is written in its color |
+
+With **Colored Grips** and **Settings → Sidebar → Display Drag Handles** turned off, the color shows as dots instead.
 
 ### Color settings
 
-In **Settings > Groups > Group Appearance**:
+Also in **Settings → Appearance → Group Appearance**:
 
 | Setting | Description |
 |---------|-------------|
@@ -86,14 +90,9 @@ In **Settings > Groups > Group Appearance**:
 
 ---
 
-## Group Layout
+## Row Style
 
-Choose how grouped connections appear in the sidebar. Go to **Settings > Groups > Group Layout**:
-
-| Mode | Description |
-|------|-------------|
-| **Fullwidth** | Group header spans full width; only the content is indented |
-| **Nested** | The entire group header card shifts right to show nesting |
+**Settings → Sidebar → Row Style** draws rows as **Cards** or **Flat**. **Sidebar Mode → Compact** shows a title-only flat list.
 
 ---
 

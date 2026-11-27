@@ -1,6 +1,8 @@
 # Installation
 
-SSH Pilot is available for all major Linux distributions and macOS. Choose the method that works best for your system.
+SSH Pilot is available for all major Linux distributions, macOS and Windows. Choose the method that works best for your system.
+
+Check the [system requirements](Home#system-requirements) first.
 
 ---
 
@@ -64,6 +66,14 @@ dnf install sshpilot
 3. Run `sudo dnf install sshpilot`
 4. SSH Pilot is now installed
 
+**A downloaded `.rpm` file:** the `.rpm` files on the Releases page are not signed. Install one with dnf, which also pulls in its dependencies:
+
+```bash
+sudo dnf install ./sshpilot-*.rpm
+```
+
+Plain `rpm -i` refuses it on Fedora 45 and later ("does not verify: no signature").
+
 ---
 
 ## Flatpak (All Linux Distributions)
@@ -76,7 +86,23 @@ flatpak install flathub io.github.mfat.sshpilot
 
 Or install it graphically from [Flathub](https://flathub.org/en/apps/io.github.mfat.sshpilot).
 
-**Note:** The Flatpak version runs in a sandbox. Some features like external terminal integration may behave slightly differently.
+**Note:** The Flatpak version runs in a sandbox. Some features like external terminal integration may behave slightly differently, and the file manager can only see the local folders you give it access to.
+
+---
+
+## AppImage (any Linux distribution, x86-64)
+
+A single self-contained file. It includes everything SSH Pilot needs (GTK 4, libadwaita, VTE, WebKitGTK, the RDP tab) and uses your system's `ssh`.
+
+1. Download `sshpilot-<version>-linux-x86_64.AppImage` from the [Releases page](https://github.com/mfat/sshpilot/releases/)
+2. Make it executable and run it:
+
+```bash
+chmod +x sshpilot-*-linux-x86_64.AppImage
+./sshpilot-*-linux-x86_64.AppImage
+```
+
+There are no automatic updates: download a new file when a release comes out. The AppImage needs FUSE 3, which every supported distribution ships. Without it, run the file with `--appimage-extract-and-run`.
 
 ---
 
@@ -102,14 +128,14 @@ Replace `yay` with your AUR helper of choice (e.g., `paru`).
 
 SSH Pilot supports macOS 14 (Sonoma) and later.
 
-### Option 1 -- Homebrew 
+### Option 1 -- Homebrew
 
 ```bash
 brew tap mfat/sshpilot
 brew install sshpilot
 ```
 
-This installs all required GTK4 dependencies automatically. The first install may take a few minutes as it compiles dependencies.
+This installs all required GTK4 dependencies automatically. The first install may take a few minutes as it compiles dependencies. The same formula works with Homebrew on Linux.
 
 ### Option 2 -- DMG Installer (Recommended)
 
@@ -120,8 +146,40 @@ This installs all required GTK4 dependencies automatically. The first install ma
 
 ### macOS Notes
 
-- On macOS, SSH Pilot uses the VTE terminal backend (PyXterm.js is not available on macOS)
+- On macOS, the xterm.js terminal backend is not available; SSH Pilot uses VTE (gtkghostty is offered as an experimental alternative)
 - You may need to allow the app in **System Settings > Privacy & Security** on first launch and after each update.
+
+---
+
+## Windows
+
+SSH Pilot runs on Windows 10 (version 1809 or later) and Windows 11, 64-bit. Windows support is newer than Linux and macOS support: please [report](https://github.com/mfat/sshpilot/issues) anything that does not work.
+
+### Option 1 -- Installer (Recommended)
+
+1. Download `SSHPilot-<version>-windows-x64-setup.exe` from the [Releases page](https://github.com/mfat/sshpilot/releases/)
+2. Run it. It installs for your user only and needs no administrator rights.
+3. Start **SSH Pilot** from the Start menu
+
+The installer is code-signed.
+
+### Option 2 -- Portable
+
+*Available from the first release after 6.5.1.*
+
+1. Download `SSHPilot-<version>-windows-x64-portable.zip`
+2. Unpack it anywhere, for example on a USB stick
+3. Run `sshPilot.exe`
+
+The portable build adds no Start-menu shortcut, no entry in Apps and no registry keys. Your settings are still kept in your user profile, as with the installed app. It is not signed, so Windows may warn you the first time you run it.
+
+### Windows Notes
+
+- SSH Pilot uses the OpenSSH client built into Windows (`C:\Windows\System32\OpenSSH\ssh.exe`). If it is missing, add **OpenSSH Client** under **Optional features** in Windows Settings.
+- Local terminal tabs can run PowerShell 7, Windows PowerShell, Command Prompt or WSL (**Settings → Terminal → Local Shell**).
+- Passwords are stored in the Windows Credential Manager by default; KeePass is also available.
+- Serial connections use PuTTY's `plink`. RDP uses FreeRDP 3 or Windows' own Remote Desktop client.
+- Not available on Windows: the xterm.js terminal backend and SSH connection multiplexing.
 
 ---
 
