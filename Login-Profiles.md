@@ -148,6 +148,9 @@ You can assign a login profile to an entire group so that every server in that g
 SSH Pilot is designed around your `~/.ssh/config` as the source of truth:
 
 ### Direct Config Rendering
+
+(How profile lines combine with the rest of your configuration: [Configuration Precedence](Configuration-Precedence).)
+
 When you assign a login profile to a connection, SSH Pilot compiles the effective profile options (such as `User`, `IdentityFile`, `IdentitiesOnly`, `PKCS11Provider`, and extra directives) directly into the connection's `Host` block in `~/.ssh/config`. 
 
 This means:

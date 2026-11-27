@@ -90,6 +90,7 @@ A `Match exec` block runs a command to decide whether it applies. SSH Pilot neve
 
 ## Related
 
+- [Configuration Precedence](Configuration-Precedence): which value wins, and why
 - [Connections](Connections): the connection editor, for one host at a time
 - [Main Window](Main-Window): the rail and the two views
 - [Isolated Mode](Isolated-Mode): SSH Pilot's own configuration instead of `~/.ssh/config`

@@ -74,6 +74,7 @@ This means you can seamlessly switch between SSH Pilot and the commandline, whil
 - [Sidebar](Sidebar) -- The connection list and its settings
 - [Connections](Connections) -- Create, edit, and organize your servers
 - [Advanced Configuration](Advanced-Configuration) -- Host patterns, Match blocks and the effective configuration
+- [Configuration Precedence](Configuration-Precedence) -- Which value wins when an option is set in several places
 - [Login Profiles](Login-Profiles) -- Reusable authentication bundles for servers and groups
 - [Commands & Port Knocking](Connection-Commands) -- Pre-connect hooks, port knocking, local & remote commands
 - [Groups](Groups) -- Color-coded folders and nested groups

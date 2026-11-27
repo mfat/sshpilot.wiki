@@ -142,7 +142,7 @@ If the error says your settings leave out every login method the server accepts,
 
 ### A setting I changed has no effect
 
-OpenSSH uses the **first** value it finds for most options, so an earlier block (often `Host *` or an included file) can win over the connection's own line. The connection editor marks such fields and names the line that wins. Open [Advanced Configuration](Advanced-Configuration) to see every block in order and move or edit the one that decides.
+OpenSSH uses the **first** value it finds for most options, so an earlier block (often `Host *` or an included file) can win over the connection's own line. The connection editor marks such fields and names the line that wins. Open [Advanced Configuration](Advanced-Configuration) to see every block in order and move or edit the one that decides. See [Configuration Precedence](Configuration-Precedence) for the full rules.
 
 ---
 

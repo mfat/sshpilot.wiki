@@ -97,7 +97,7 @@ Options set here are added to **every** SSH command, on top of your SSH configur
 | **Legacy device compatibility** | Allow the older, weaker algorithms some old network devices need |
 | **SSH Verbosity (-v)** / **Enable SSH Debug Logging** | More detail for troubleshooting |
 
-**Reset Advanced SSH Settings** restores the defaults. The connection editor and [Advanced Configuration](Advanced-Configuration) show when one of these options overrides a host's own setting.
+**Reset Advanced SSH Settings** restores the defaults. How these combine with your configuration: [Configuration Precedence](Configuration-Precedence). The connection editor and [Advanced Configuration](Advanced-Configuration) show when one of these options overrides a host's own setting.
 
 ---
 

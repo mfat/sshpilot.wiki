@@ -32,7 +32,7 @@ SSH Pilot reads your existing `~/.ssh/config` file to discover servers. When you
 
 Right-click the connection and choose **Edit**, change what you need, and click **Save**.
 
-The editor checks every change with OpenSSH before saving. It shows what a connection would really use, including settings it **inherits** from other blocks such as `Host *` or an included file. If a value you set here has no effect, because an earlier block sets it first, the field says so and names the line that wins. Your edit is kept; SSH Pilot never moves or rewrites other blocks for you. To change those other blocks, follow the **Advanced Configuration** button on the notice.
+The editor checks every change with OpenSSH before saving. It shows what a connection would really use, including settings it **inherits** from other blocks such as `Host *` or an included file. If a value you set here has no effect, because an earlier block sets it first, the field says so and names the line that wins. Your edit is kept; SSH Pilot never moves or rewrites other blocks for you. To change those other blocks, follow the **Advanced Configuration** button on the notice. [Configuration Precedence](Configuration-Precedence) explains the rules.
 
 **Shared Host lines.** If a block names several hosts (`Host web1 web2`), the editor says so and offers **Edit for All** or **Edit Separately**. Separately gives this host a block of its own.
 

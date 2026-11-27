@@ -5,6 +5,7 @@
 - [Sidebar](Sidebar)
 - [Connections](Connections)
 - [Advanced Configuration](Advanced-Configuration)
+- [Configuration Precedence](Configuration-Precedence)
 - [Login Profiles](Login-Profiles)
 - [Commands & Port Knocking](Connection-Commands)
 - [Groups](Groups)
